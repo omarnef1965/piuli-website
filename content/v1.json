@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-12-01.2",
+  "version": "2026-12-01.3",
   "collections": [
     {
       "id": "c3v0",
@@ -1491,12 +1491,13 @@
           "introAudio": {
             "url": "https://piuli.app/voices/twelve-seeds/action.v3.m4a",
             "seconds": 12.4
-          }
+          },
+          "clue": "Try or do"
         },
         {
           "id": "choice",
           "word": "Choice",
-          "person": "An old story",
+          "person": "A grandfather and his grandson",
           "channel": "Anasazi Foundation",
           "title": "The two wolves",
           "youtubeId": "x95_BTeanI8",
@@ -1587,7 +1588,8 @@
           "introAudio": {
             "url": "https://piuli.app/voices/twelve-seeds/freedom.v3.m4a",
             "seconds": 12.1
-          }
+          },
+          "clue": "Family's only cow"
         },
         {
           "id": "leadership",
