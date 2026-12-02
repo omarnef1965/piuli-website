@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-11-27.3",
+  "version": "2026-12-01.2",
   "collections": [
     {
       "id": "c3v0",
@@ -29,7 +29,12 @@
           },
           "clue": "Two sets down",
           "glyph": [
-            "M 12 4.5 c 1.5 3.5 5 5.5 5 10 a 5 5 0 0 1 -10 0 c 0 -2.5 1.4 -3.8 2.4 -5 0.3 1.8 1 2.7 2.1 3.2 C 11.3 10.3 11 7.5 12 4.5 z"
+            "M10.2 4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0-3.6 0",
+            "M12 5.8V20.6",
+            "M7.6 9.2H16.4",
+            "M4.6 14.4C5 18.4 8.4 20.8 12 20.8C15.6 20.8 19 18.4 19.4 14.4",
+            "M2.8 16.2L4.6 14.4L6.6 15.8",
+            "M21.2 16.2L19.4 14.4L17.4 15.8"
           ],
           "live": true,
           "introAudio": {
@@ -1336,7 +1341,10 @@
           },
           "clue": "Floor volleyball",
           "glyph": [
-            "M12 12c-2-2.7-3.6-4-5.5-4a4 4 0 0 0 0 8c1.9 0 3.5-1.3 5.5-4s3.6-4 5.5-4a4 4 0 0 1 0 8c-1.9 0-3.5-1.3-5.5-4z"
+            "M4.82 14.74 L15.86 9.73 L13.74 5.87 L3.58 12.46 Z",
+            "M16.05 10.08 L17.10 9.50 L14.60 4.94 L13.55 5.52 Z",
+            "M10.00 12.60 L6.4 21 M10.00 12.60 L10 21 M10.00 12.60 L13.6 21",
+            "M20.6 1.6l.5 1.4 1.4.5-1.4.5-.5 1.4-.5-1.4-1.4-.5 1.4-.5z"
           ],
           "live": true
         },
@@ -1500,9 +1508,9 @@
           ],
           "intro": "Choice. A critique. A compliment. Both wait for our response. Who decides it? Listen to an old story.",
           "quote": {
-            "text": "Everything can be taken from a man but one thing: the last of the human freedoms—to choose one’s attitude in any given set of circumstances, to choose one’s own way.",
-            "by": "Viktor Frankl",
-            "source": "Man’s Search for Meaning"
+            "text": "I am not a product of my circumstances. I am a product of my decisions.",
+            "by": "Stephen R. Covey",
+            "source": "The 7 Habits of Highly Effective People, 1989"
           },
           "clue": "Two wolves",
           "glyph": [
@@ -1557,8 +1565,13 @@
           "person": "A monk and a cow",
           "channel": "Piuli",
           "title": "A Piuli Story",
-          "youtubeId": null,
-          "segments": [],
+          "youtubeId": "KESSK2m4kvg",
+          "segments": [
+            {
+              "start": 0,
+              "end": 218
+            }
+          ],
           "intro": "Freedom. Like a railing, something holds us steady. Nothing changes. Nothing improves. What happens without it?",
           "quote": {
             "text": "A ship in harbor is safe, but that is not what ships are built for.",
@@ -1570,7 +1583,7 @@
             "M14.00 8.12Q15.65 4.75 17.75 8.57Q19.85 4.75 21.50 8.12",
             "M14.50 16.90Q15.82 14.20 17.50 17.26Q19.18 14.20 20.50 16.90"
           ],
-          "live": false,
+          "live": true,
           "introAudio": {
             "url": "https://piuli.app/voices/twelve-seeds/freedom.v3.m4a",
             "seconds": 12.1
