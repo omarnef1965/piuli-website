@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-12-01.4",
+  "version": "2026-12-02.1",
   "collections": [
     {
       "id": "c3v0",
@@ -1455,6 +1455,420 @@
       ]
     },
     {
+      "id": "c17v0",
+      "name": "Quiet Heroes",
+      "icon": "flag",
+      "status": "active",
+      "tagline": "Twelve humans who refused to stand by.",
+      "intro": "Quiet Heroes. War. Hate. Hunger. Poverty. Isolation. Shame. They did not choose these hardships. Many around them looked away. These twelve humans did not. With no power, no fame, and often alone, they chose to be part of the solution. Here are their stories.",
+      "introAudio": {
+        "url": "https://piuli.app/voices/quiet-heroes/welcome.v1.m4a",
+        "seconds": 29.9
+      },
+      "items": [
+        {
+          "id": "bravery",
+          "word": "Bravery",
+          "person": "Irena Sendler",
+          "channel": "TED-Ed",
+          "title": "How one person saved over 2,000 children from the Nazis - Iseult Gillespie",
+          "youtubeId": "LxZkdQfgot8",
+          "segments": [
+            {
+              "start": 7,
+              "end": 157
+            },
+            {
+              "start": 225,
+              "end": 353
+            }
+          ],
+          "intro": "Bravery. Warsaw, 1942. Behind the ghetto walls, children were dying. Irena Sendler secretly smuggled them out, one by one.",
+          "quote": {
+            "text": "Heroes do extraordinary things. What I did was not an extraordinary thing. It was normal.",
+            "by": "Irena Sendler",
+            "source": "The Independent, 2008"
+          },
+          "clue": "Irena Sendler",
+          "glyph": [
+            "M12 3l7 2.6v5.6c0 4.6-3 8.1-7 9.8c-4-1.7-7-5.2-7-9.8V5.6z"
+          ],
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/quiet-heroes/bravery.v1.m4a",
+            "seconds": 18.4
+          }
+        },
+        {
+          "id": "compassion",
+          "word": "Compassion",
+          "person": "Abdul Sattar Edhi",
+          "channel": "VICE",
+          "title": "Pakistan's Real Life Superhero with Suroosh Alvi",
+          "youtubeId": "XiMv95Z-bow",
+          "segments": [
+            {
+              "start": 0,
+              "end": 298
+            }
+          ],
+          "intro": "Compassion. Abandoned babies, the sick, the forgotten dead. Abdul Sattar Edhi refused no one, and built Pakistan's hope.",
+          "quote": {
+            "text": "My religion is humanitarianism, which is the basis of every religion in the world.",
+            "by": "Abdul Sattar Edhi",
+            "source": "Pakistaniaat, 2011"
+          },
+          "clue": "Abdul Sattar Edhi",
+          "glyph": [
+            "M4.5 11.5h15l-1.6 6.4a2 2 0 0 1-1.9 1.5H8a2 2 0 0 1-1.9-1.5z",
+            "M6.4 11.5V9.4a5.6 5.6 0 0 1 11.2 0v2.1",
+            "M10 11.5a2 2 0 0 1 4 0",
+            "M2.8 20.3c4 2.1 14.4 2.1 18.4 0",
+            "M8.8 19.4l-.5 1.8",
+            "M15.2 19.4l.5 1.8"
+          ],
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/quiet-heroes/compassion.v1.m4a",
+            "seconds": 14.8
+          }
+        },
+        {
+          "id": "conscience",
+          "word": "Conscience",
+          "person": "Mbaye Diagne",
+          "channel": "BBC News",
+          "title": "The man who saved 600 people during Rwanda genocide - BBC News",
+          "youtubeId": "Lfh8BspBIK0",
+          "segments": [
+            {
+              "start": 0,
+              "end": 136
+            }
+          ],
+          "intro": "Conscience. Rwanda, 1994. First, hate on the radio. Then, the killing. Unarmed, following his heart, Mbaye Diagne saved hundreds.",
+          "quote": {
+            "text": "We must take sides. Neutrality helps the oppressor, never the victim.",
+            "by": "Elie Wiesel",
+            "source": "Nobel acceptance speech, 1986"
+          },
+          "clue": "Mbaye Diagne",
+          "glyph": [
+            "M7 8.6a5 6.4 0 1 0 10 0a5 6.4 0 1 0-10 0",
+            "M12 15v3.4",
+            "M7.6 20.4c1.2-1.6 7.6-1.6 8.8 0",
+            "M4.5 21.4h15",
+            "M10.2 7.2a2.2 2.2 0 0 1 1.4-1.8"
+          ],
+          "live": false,
+          "introAudio": {
+            "url": "https://piuli.app/voices/quiet-heroes/conscience.v1.m4a",
+            "seconds": 16.3
+          }
+        },
+        {
+          "id": "dedication",
+          "word": "Dedication",
+          "person": "Arunachalam Muruganantham",
+          "channel": "Al Jazeera English",
+          "title": "Arunachalam Muruganantham: India's Menstruation Man | AJ Shorts",
+          "youtubeId": "maYFoZVvDiM",
+          "segments": [
+            {
+              "start": 0,
+              "end": 290
+            }
+          ],
+          "intro": "Dedication. His wife couldn't afford what she needed. For years, people mocked him. Arunachalam Muruganantham found a solution for millions.",
+          "quote": {
+            "text": "You cannot control the weather. You can control you.",
+            "by": "Ralph Marston",
+            "source": "The Daily Motivator, “You can control you”, 2017"
+          },
+          "clue": "Muruganantham",
+          "glyph": [
+            "M9.5 3h5",
+            "M10.5 3v6L5 19.2A1.2 1.2 0 0 0 6 21h12a1.2 1.2 0 0 0 1-1.8L13.5 9V3",
+            "M7.6 15h8.8",
+            "M11 18.2h.01",
+            "M14 17.4h.01"
+          ],
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/quiet-heroes/dedication.v1.m4a",
+            "seconds": 15.1
+          }
+        },
+        {
+          "id": "empowerment",
+          "word": "Empowerment",
+          "person": "Muhammad Yunus",
+          "channel": "Muhammad Yunus",
+          "title": "Grameen Bank at a Glance",
+          "youtubeId": "MgYes4bA7oM",
+          "segments": [
+            {
+              "start": 27.5,
+              "end": 326
+            }
+          ],
+          "intro": "Empowerment. Poor villagers needed tiny loans to start small businesses. Every bank said no. Muhammad Yunus pioneered modern microcredit.",
+          "quote": {
+            "text": "In a poverty-free world, the only place you would be able to see poverty is in the poverty museums.",
+            "by": "Muhammad Yunus",
+            "source": "Nobel lecture, 2006"
+          },
+          "clue": "Muhammad Yunus",
+          "glyph": [
+            "M3 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0",
+            "M11 12h10",
+            "M17 12v3",
+            "M20.5 12v2.5"
+          ],
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/quiet-heroes/empowerment.v1.m4a",
+            "seconds": 15.7
+          }
+        },
+        {
+          "id": "ingenuity",
+          "word": "Ingenuity",
+          "person": "William Kamkwamba",
+          "channel": "TED",
+          "title": "William Kamkwamba: How I harnessed the wind",
+          "youtubeId": "crjU5hu2fag",
+          "segments": [
+            {
+              "start": 11,
+              "end": 115
+            },
+            {
+              "start": 128,
+              "end": 320
+            }
+          ],
+          "intro": "Ingenuity. Famine forced William Kamkwamba, fourteen, out of school. With a library book and scrap, he brought electricity home.",
+          "quote": {
+            "text": "Trust yourself and believe. Whatever happens, don't give up.",
+            "by": "William Kamkwamba",
+            "source": "TED, 2009"
+          },
+          "clue": "William Kamkwamba",
+          "glyph": [
+            "M15.58 8.65 L15.58 9.75 L13.78 10.65 L13.46 11.41 L14.10 13.32 L13.32 14.10 L11.41 13.46 L10.65 13.78 L9.75 15.58 L8.65 15.58 L7.75 13.78 L6.99 13.46 L5.08 14.10 L4.30 13.32 L4.94 11.41 L4.62 10.65 L2.82 9.75 L2.82 8.65 L4.62 7.75 L4.94 6.99 L4.30 5.08 L5.08 4.30 L6.99 4.94 L7.75 4.62 L8.65 2.82 L9.75 2.82 L10.65 4.62 L11.41 4.94 L13.32 4.30 L14.10 5.08 L13.46 6.99 L13.78 7.75 Z",
+            "M7.40 9.20a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0",
+            "M21.57 16.89 L21.57 17.91 L20.14 18.67 L19.77 19.31 L19.82 20.93 L18.95 21.44 L17.57 20.58 L16.83 20.58 L15.45 21.44 L14.58 20.93 L14.63 19.31 L14.26 18.67 L12.83 17.91 L12.83 16.89 L14.26 16.13 L14.63 15.49 L14.58 13.87 L15.45 13.36 L16.83 14.22 L17.57 14.22 L18.95 13.36 L19.82 13.87 L19.77 15.49 L20.14 16.13 Z",
+            "M16.00 17.40a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+          ],
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/quiet-heroes/ingenuity.v1.m4a",
+            "seconds": 14.9
+          }
+        },
+        {
+          "id": "initiative",
+          "word": "Initiative",
+          "person": "Nicholas Winton",
+          "channel": "Menemsha Films",
+          "title": "60 Minutes: Sir Nicholas Winton \"Saving the Children\"",
+          "youtubeId": "c0aoifNziKQ",
+          "segments": [
+            {
+              "start": 613,
+              "end": 913
+            }
+          ],
+          "intro": "Initiative. 1938. A London stockbroker skips his ski holiday to go to Prague. Nicholas Winton quietly saves hundreds of children.",
+          "quote": {
+            "text": "If something is not impossible, there must be a way of doing it.",
+            "by": "Nicholas Winton",
+            "source": "his motto (Radio Prague, CBS)"
+          },
+          "clue": "Nicholas Winton",
+          "glyph": [
+            "M8 13V6.5a1.25 1.25 0 0 1 2.5 0V11",
+            "M10.5 11V4.5a1.25 1.25 0 0 1 2.5 0V11",
+            "M13 11V5.5a1.25 1.25 0 0 1 2.5 0V11.5",
+            "M15.5 11.5V8a1.25 1.25 0 0 1 2.5 0v6.5c0 4-2.6 7-6.5 7c-2.6 0-4.2-1.3-5.4-3.4L4.2 14a1.3 1.3 0 0 1 2.2-1.3L8 15"
+          ],
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/quiet-heroes/initiative.v1.m4a",
+            "seconds": 15.8
+          }
+        },
+        {
+          "id": "peace",
+          "word": "Peace",
+          "person": "Leymah Gbowee",
+          "channel": "Dogwoof",
+          "title": "Pray the Devil Back to Hell - Trailer",
+          "youtubeId": "8Y6XwgHY3P4",
+          "segments": [
+            {
+              "start": 0,
+              "end": 122
+            }
+          ],
+          "intro": "Peace. Liberia, fourteen years of war. Christian and Muslim women united. Leymah Gbowee led them until the killing stopped.",
+          "quote": {
+            "text": "We succeeded when no one thought we would.",
+            "by": "Leymah Gbowee",
+            "source": "Nobel lecture, 2011"
+          },
+          "clue": "Leymah Gbowee",
+          "glyph": [
+            "M2.4 12.4C3.4 10.6 5.6 10.1 7.3 11.2C9.4 12.6 12.4 14.2 15.2 15.3L15.4 17.7C12.4 19.9 7.9 19.6 5.8 16.4C4.7 14.8 3.8 13.6 2.4 12.4z",
+            "M15.2 15.3L20.4 14.4Q21.6 15.4 20.9 16.5Q22.3 17.3 21.3 18.6Q21.9 20 20.3 20.5L15.4 17.7",
+            "M8.44 11.93C8.64 7.4 12.4 3.8 18.6 2.6C18.1 4.4 17.1 5.1 15.9 5.3C16.5 6.5 15.7 7.6 14.5 7.6C14.9 9 14.1 10 12.9 10C13.5 11.3 13.4 12.6 11.98 13.87",
+            "M7.69 11.45C6.89 7.6 8.2 4 11.2 2.2C11.6 4.4 10.75 6.54 9.55 8.14",
+            "M4.7 12h.01"
+          ],
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/quiet-heroes/peace.v1.m4a",
+            "seconds": 14.0
+          }
+        },
+        {
+          "id": "respect",
+          "word": "Respect",
+          "person": "Bunker Roy",
+          "channel": "TED",
+          "title": "Bunker Roy: Learning from a barefoot movement",
+          "youtubeId": "6qqqVwM6bMM",
+          "segments": [
+            {
+              "start": 811,
+              "end": 1110
+            }
+          ],
+          "intro": "Respect. An elite education, a bright future ahead. Bunker Roy chose the villages, and trusted the poorest to become engineers.",
+          "quote": {
+            "text": "One lesson we learned in India was men are untrainable. Men are restless, men are ambitious and they all want a certificate.",
+            "by": "Bunker Roy",
+            "source": "NPR TED Radio Hour, 2014"
+          },
+          "clue": "Bunker Roy",
+          "glyph": [
+            "M10 9.5a5 5 0 0 1 10 0c0 3-2.4 4.2-3.4 6c-.8 1.5-1.2 4.5-3.8 4.5c-1.8 0-2.9-1.3-2.9-2.6",
+            "M12.9 9.8a2.1 2.1 0 0 1 4.2 0c0 1.5-1.6 2.1-1.6 3.6",
+            "M2.4 10.3c.7 1.1.7 2.5 0 3.6",
+            "M5.2 7.8c1.8 2.6 1.8 6 0 8.6"
+          ],
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/quiet-heroes/respect.v1.m4a",
+            "seconds": 14.0
+          }
+        },
+        {
+          "id": "stewardship",
+          "word": "Stewardship",
+          "person": "Wangari Maathai",
+          "channel": "Ecosia",
+          "title": "Prof. Wangari Maathai at 80: Tree planter, Nobel Prize laureate, revolutionary",
+          "youtubeId": "yC9wZTJmDqA",
+          "segments": [
+            {
+              "start": 0,
+              "end": 293.5
+            }
+          ],
+          "intro": "Stewardship. Kenya's forests were disappearing, and with them, water and firewood. Wangari Maathai led women to plant millions of trees.",
+          "quote": {
+            "text": "Anybody can dig a hole and put a tree inside and water it and nurture it.",
+            "by": "Wangari Maathai",
+            "source": "Sierra magazine interview, March/April 2005"
+          },
+          "clue": "Wangari Maathai",
+          "glyph": [
+            "M3.5 10h9l-1 10.5H4.5z",
+            "M4.3 10c.5-3.6 6.4-3.6 6.9 0",
+            "M11.7 18.4L18.6 10.2",
+            "M12.3 14.4L17.2 9",
+            "M16.4 7.2l3.6 3.6",
+            "M21.6 13v1.2",
+            "M19.8 14.4v1.2",
+            "M21.9 16.4v1.2"
+          ],
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/quiet-heroes/stewardship.v1.m4a",
+            "seconds": 14.5
+          }
+        },
+        {
+          "id": "willpower",
+          "word": "Willpower",
+          "person": "Dashrath Manjhi",
+          "channel": "Lingportal Online School of English",
+          "title": "Mountain Man - 22 years of digging - Learn English with Story",
+          "youtubeId": "d18iQ5Qs5PU",
+          "segments": [
+            {
+              "start": 31,
+              "end": 331
+            }
+          ],
+          "intro": "Willpower. His wife fell on the hill. Isolated. Help was too far. Dashrath Manjhi relentlessly built the unimaginable connection.",
+          "quote": {
+            "text": "What can one man with a hammer do against a huge mountain?",
+            "by": "the villagers of Gahlour",
+            "source": "as told in the video"
+          },
+          "clue": "Dashrath Manjhi",
+          "glyph": [
+            "M1.1 17.8 L10.9 5.5",
+            "M15.56 10.08 Q12.38 3.66 5.44 1.92 Q11.13 5.22 15.56 10.08 Z",
+            "M10.6 21.4 L11.5 17.3 Q11.8 16 12.7 15.1 L14.3 13.5 Q15.2 12.6 16.4 12.8 L18.4 13 Q19.6 13.2 20.3 14.3 L21.5 16.2 Q22 17 22 18 L22 21.4 Z",
+            "M17.6 10.4l1-1.3",
+            "M19 11.8l1.5-.6"
+          ],
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/quiet-heroes/willpower.v1.m4a",
+            "seconds": 15.2
+          }
+        },
+        {
+          "id": "zeal",
+          "word": "Zeal",
+          "person": "Jadav Payeng",
+          "channel": "William D McMaster",
+          "title": "Forest Man",
+          "youtubeId": "HkZDSqyE1do",
+          "segments": [
+            {
+              "start": 441,
+              "end": 737
+            }
+          ],
+          "intro": "Zeal. Floods had left a sandbar bare, with no shade. Every day for decades, Jadav Payeng planted a forest.",
+          "quote": {
+            "text": "In the grief of those dead snakes, I created this forest.",
+            "by": "Jadav Payeng",
+            "source": "NPR, 2017"
+          },
+          "clue": "Jadav Payeng",
+          "glyph": [
+            "M2.5 21 L21.5 21",
+            "M13.6 21 Q17 17.4 20.4 21",
+            "M 17.03 3.47 L 20.66 5.16",
+            "M 18.85 4.32 L 15.38 11.75",
+            "M 12.30 10.31 L 18.46 13.19 L 16.94 16.45 Q 15.67 19.17 11.92 19.18 Q 9.51 16.29 10.78 13.58 Z"
+          ],
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/quiet-heroes/zeal.v1.m4a",
+            "seconds": 13.0
+          }
+        }
+      ]
+    },
+    {
       "id": "c1v0",
       "name": "Twelve Seeds",
       "icon": "sprout",
@@ -2269,420 +2683,6 @@
       "icon": "bulb",
       "status": "coming",
       "items": []
-    },
-    {
-      "id": "c17v0",
-      "name": "Quiet Heroes",
-      "icon": "flag",
-      "status": "active",
-      "tagline": "Twelve humans who refused to stand by.",
-      "intro": "Quiet Heroes. War. Hate. Hunger. Poverty. Isolation. Shame. They did not choose these hardships. Many around them looked away. These twelve humans did not. With no power, no fame, and often alone, they chose to be part of the solution. Here are their stories.",
-      "introAudio": {
-        "url": "https://piuli.app/voices/quiet-heroes/welcome.v1.m4a",
-        "seconds": 29.9
-      },
-      "items": [
-        {
-          "id": "empowerment",
-          "word": "Empowerment",
-          "person": "Muhammad Yunus",
-          "channel": "Muhammad Yunus",
-          "title": "Grameen Bank at a Glance",
-          "youtubeId": "MgYes4bA7oM",
-          "segments": [
-            {
-              "start": 27.5,
-              "end": 326
-            }
-          ],
-          "intro": "Empowerment. Poor villagers needed tiny loans to start small businesses. Every bank said no. Muhammad Yunus pioneered modern microcredit.",
-          "quote": {
-            "text": "In a poverty-free world, the only place you would be able to see poverty is in the poverty museums.",
-            "by": "Muhammad Yunus",
-            "source": "Nobel lecture, 2006"
-          },
-          "clue": "Muhammad Yunus",
-          "glyph": [
-            "M3 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0",
-            "M11 12h10",
-            "M17 12v3",
-            "M20.5 12v2.5"
-          ],
-          "live": true,
-          "introAudio": {
-            "url": "https://piuli.app/voices/quiet-heroes/empowerment.v1.m4a",
-            "seconds": 15.7
-          }
-        },
-        {
-          "id": "stewardship",
-          "word": "Stewardship",
-          "person": "Wangari Maathai",
-          "channel": "Ecosia",
-          "title": "Prof. Wangari Maathai at 80: Tree planter, Nobel Prize laureate, revolutionary",
-          "youtubeId": "yC9wZTJmDqA",
-          "segments": [
-            {
-              "start": 0,
-              "end": 293.5
-            }
-          ],
-          "intro": "Stewardship. Kenya's forests were disappearing, and with them, water and firewood. Wangari Maathai led women to plant millions of trees.",
-          "quote": {
-            "text": "Anybody can dig a hole and put a tree inside and water it and nurture it.",
-            "by": "Wangari Maathai",
-            "source": "Sierra magazine interview, March/April 2005"
-          },
-          "clue": "Wangari Maathai",
-          "glyph": [
-            "M3.5 10h9l-1 10.5H4.5z",
-            "M4.3 10c.5-3.6 6.4-3.6 6.9 0",
-            "M11.7 18.4L18.6 10.2",
-            "M12.3 14.4L17.2 9",
-            "M16.4 7.2l3.6 3.6",
-            "M21.6 13v1.2",
-            "M19.8 14.4v1.2",
-            "M21.9 16.4v1.2"
-          ],
-          "live": true,
-          "introAudio": {
-            "url": "https://piuli.app/voices/quiet-heroes/stewardship.v1.m4a",
-            "seconds": 14.5
-          }
-        },
-        {
-          "id": "initiative",
-          "word": "Initiative",
-          "person": "Nicholas Winton",
-          "channel": "Menemsha Films",
-          "title": "60 Minutes: Sir Nicholas Winton \"Saving the Children\"",
-          "youtubeId": "c0aoifNziKQ",
-          "segments": [
-            {
-              "start": 613,
-              "end": 913
-            }
-          ],
-          "intro": "Initiative. 1938. A London stockbroker skips his ski holiday to go to Prague. Nicholas Winton quietly saves hundreds of children.",
-          "quote": {
-            "text": "If something is not impossible, there must be a way of doing it.",
-            "by": "Nicholas Winton",
-            "source": "his motto (Radio Prague, CBS)"
-          },
-          "clue": "Nicholas Winton",
-          "glyph": [
-            "M8 13V6.5a1.25 1.25 0 0 1 2.5 0V11",
-            "M10.5 11V4.5a1.25 1.25 0 0 1 2.5 0V11",
-            "M13 11V5.5a1.25 1.25 0 0 1 2.5 0V11.5",
-            "M15.5 11.5V8a1.25 1.25 0 0 1 2.5 0v6.5c0 4-2.6 7-6.5 7c-2.6 0-4.2-1.3-5.4-3.4L4.2 14a1.3 1.3 0 0 1 2.2-1.3L8 15"
-          ],
-          "live": true,
-          "introAudio": {
-            "url": "https://piuli.app/voices/quiet-heroes/initiative.v1.m4a",
-            "seconds": 15.8
-          }
-        },
-        {
-          "id": "bravery",
-          "word": "Bravery",
-          "person": "Irena Sendler",
-          "channel": "TED-Ed",
-          "title": "How one person saved over 2,000 children from the Nazis - Iseult Gillespie",
-          "youtubeId": "LxZkdQfgot8",
-          "segments": [
-            {
-              "start": 7,
-              "end": 157
-            },
-            {
-              "start": 225,
-              "end": 353
-            }
-          ],
-          "intro": "Bravery. Warsaw, 1942. Behind the ghetto walls, children were dying. Irena Sendler secretly smuggled them out, one by one.",
-          "quote": {
-            "text": "Heroes do extraordinary things. What I did was not an extraordinary thing. It was normal.",
-            "by": "Irena Sendler",
-            "source": "The Independent, 2008"
-          },
-          "clue": "Irena Sendler",
-          "glyph": [
-            "M12 3l7 2.6v5.6c0 4.6-3 8.1-7 9.8c-4-1.7-7-5.2-7-9.8V5.6z"
-          ],
-          "live": true,
-          "introAudio": {
-            "url": "https://piuli.app/voices/quiet-heroes/bravery.v1.m4a",
-            "seconds": 18.4
-          }
-        },
-        {
-          "id": "conscience",
-          "word": "Conscience",
-          "person": "Mbaye Diagne",
-          "channel": "BBC News",
-          "title": "The man who saved 600 people during Rwanda genocide - BBC News",
-          "youtubeId": "Lfh8BspBIK0",
-          "segments": [
-            {
-              "start": 0,
-              "end": 136
-            }
-          ],
-          "intro": "Conscience. Rwanda, 1994. First, hate on the radio. Then, the killing. Unarmed, following his heart, Mbaye Diagne saved hundreds.",
-          "quote": {
-            "text": "We must take sides. Neutrality helps the oppressor, never the victim.",
-            "by": "Elie Wiesel",
-            "source": "Nobel acceptance speech, 1986"
-          },
-          "clue": "Mbaye Diagne",
-          "glyph": [
-            "M7 8.6a5 6.4 0 1 0 10 0a5 6.4 0 1 0-10 0",
-            "M12 15v3.4",
-            "M7.6 20.4c1.2-1.6 7.6-1.6 8.8 0",
-            "M4.5 21.4h15",
-            "M10.2 7.2a2.2 2.2 0 0 1 1.4-1.8"
-          ],
-          "live": false,
-          "introAudio": {
-            "url": "https://piuli.app/voices/quiet-heroes/conscience.v1.m4a",
-            "seconds": 16.3
-          }
-        },
-        {
-          "id": "zeal",
-          "word": "Zeal",
-          "person": "Jadav Payeng",
-          "channel": "William D McMaster",
-          "title": "Forest Man",
-          "youtubeId": "HkZDSqyE1do",
-          "segments": [
-            {
-              "start": 441,
-              "end": 737
-            }
-          ],
-          "intro": "Zeal. Floods had left a sandbar bare, with no shade. Every day for decades, Jadav Payeng planted a forest.",
-          "quote": {
-            "text": "In the grief of those dead snakes, I created this forest.",
-            "by": "Jadav Payeng",
-            "source": "NPR, 2017"
-          },
-          "clue": "Jadav Payeng",
-          "glyph": [
-            "M2.5 21 L21.5 21",
-            "M13.6 21 Q17 17.4 20.4 21",
-            "M 17.03 3.47 L 20.66 5.16",
-            "M 18.85 4.32 L 15.38 11.75",
-            "M 12.30 10.31 L 18.46 13.19 L 16.94 16.45 Q 15.67 19.17 11.92 19.18 Q 9.51 16.29 10.78 13.58 Z"
-          ],
-          "live": true,
-          "introAudio": {
-            "url": "https://piuli.app/voices/quiet-heroes/zeal.v1.m4a",
-            "seconds": 13.0
-          }
-        },
-        {
-          "id": "willpower",
-          "word": "Willpower",
-          "person": "Dashrath Manjhi",
-          "channel": "Lingportal Online School of English",
-          "title": "Mountain Man - 22 years of digging - Learn English with Story",
-          "youtubeId": "d18iQ5Qs5PU",
-          "segments": [
-            {
-              "start": 31,
-              "end": 331
-            }
-          ],
-          "intro": "Willpower. His wife fell on the hill. Isolated. Help was too far. Dashrath Manjhi relentlessly built the unimaginable connection.",
-          "quote": {
-            "text": "What can one man with a hammer do against a huge mountain?",
-            "by": "the villagers of Gahlour",
-            "source": "as told in the video"
-          },
-          "clue": "Dashrath Manjhi",
-          "glyph": [
-            "M1.1 17.8 L10.9 5.5",
-            "M15.56 10.08 Q12.38 3.66 5.44 1.92 Q11.13 5.22 15.56 10.08 Z",
-            "M10.6 21.4 L11.5 17.3 Q11.8 16 12.7 15.1 L14.3 13.5 Q15.2 12.6 16.4 12.8 L18.4 13 Q19.6 13.2 20.3 14.3 L21.5 16.2 Q22 17 22 18 L22 21.4 Z",
-            "M17.6 10.4l1-1.3",
-            "M19 11.8l1.5-.6"
-          ],
-          "live": true,
-          "introAudio": {
-            "url": "https://piuli.app/voices/quiet-heroes/willpower.v1.m4a",
-            "seconds": 15.2
-          }
-        },
-        {
-          "id": "ingenuity",
-          "word": "Ingenuity",
-          "person": "William Kamkwamba",
-          "channel": "TED",
-          "title": "William Kamkwamba: How I harnessed the wind",
-          "youtubeId": "crjU5hu2fag",
-          "segments": [
-            {
-              "start": 11,
-              "end": 115
-            },
-            {
-              "start": 128,
-              "end": 320
-            }
-          ],
-          "intro": "Ingenuity. Famine forced William Kamkwamba, fourteen, out of school. With a library book and scrap, he brought electricity home.",
-          "quote": {
-            "text": "Trust yourself and believe. Whatever happens, don't give up.",
-            "by": "William Kamkwamba",
-            "source": "TED, 2009"
-          },
-          "clue": "William Kamkwamba",
-          "glyph": [
-            "M15.58 8.65 L15.58 9.75 L13.78 10.65 L13.46 11.41 L14.10 13.32 L13.32 14.10 L11.41 13.46 L10.65 13.78 L9.75 15.58 L8.65 15.58 L7.75 13.78 L6.99 13.46 L5.08 14.10 L4.30 13.32 L4.94 11.41 L4.62 10.65 L2.82 9.75 L2.82 8.65 L4.62 7.75 L4.94 6.99 L4.30 5.08 L5.08 4.30 L6.99 4.94 L7.75 4.62 L8.65 2.82 L9.75 2.82 L10.65 4.62 L11.41 4.94 L13.32 4.30 L14.10 5.08 L13.46 6.99 L13.78 7.75 Z",
-            "M7.40 9.20a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0",
-            "M21.57 16.89 L21.57 17.91 L20.14 18.67 L19.77 19.31 L19.82 20.93 L18.95 21.44 L17.57 20.58 L16.83 20.58 L15.45 21.44 L14.58 20.93 L14.63 19.31 L14.26 18.67 L12.83 17.91 L12.83 16.89 L14.26 16.13 L14.63 15.49 L14.58 13.87 L15.45 13.36 L16.83 14.22 L17.57 14.22 L18.95 13.36 L19.82 13.87 L19.77 15.49 L20.14 16.13 Z",
-            "M16.00 17.40a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
-          ],
-          "live": true,
-          "introAudio": {
-            "url": "https://piuli.app/voices/quiet-heroes/ingenuity.v1.m4a",
-            "seconds": 14.9
-          }
-        },
-        {
-          "id": "respect",
-          "word": "Respect",
-          "person": "Bunker Roy",
-          "channel": "TED",
-          "title": "Bunker Roy: Learning from a barefoot movement",
-          "youtubeId": "6qqqVwM6bMM",
-          "segments": [
-            {
-              "start": 811,
-              "end": 1110
-            }
-          ],
-          "intro": "Respect. An elite education, a bright future ahead. Bunker Roy chose the villages, and trusted the poorest to become engineers.",
-          "quote": {
-            "text": "One lesson we learned in India was men are untrainable. Men are restless, men are ambitious and they all want a certificate.",
-            "by": "Bunker Roy",
-            "source": "NPR TED Radio Hour, 2014"
-          },
-          "clue": "Bunker Roy",
-          "glyph": [
-            "M10 9.5a5 5 0 0 1 10 0c0 3-2.4 4.2-3.4 6c-.8 1.5-1.2 4.5-3.8 4.5c-1.8 0-2.9-1.3-2.9-2.6",
-            "M12.9 9.8a2.1 2.1 0 0 1 4.2 0c0 1.5-1.6 2.1-1.6 3.6",
-            "M2.4 10.3c.7 1.1.7 2.5 0 3.6",
-            "M5.2 7.8c1.8 2.6 1.8 6 0 8.6"
-          ],
-          "live": true,
-          "introAudio": {
-            "url": "https://piuli.app/voices/quiet-heroes/respect.v1.m4a",
-            "seconds": 14.0
-          }
-        },
-        {
-          "id": "compassion",
-          "word": "Compassion",
-          "person": "Abdul Sattar Edhi",
-          "channel": "VICE",
-          "title": "Pakistan's Real Life Superhero with Suroosh Alvi",
-          "youtubeId": "XiMv95Z-bow",
-          "segments": [
-            {
-              "start": 0,
-              "end": 298
-            }
-          ],
-          "intro": "Compassion. Abandoned babies, the sick, the forgotten dead. Abdul Sattar Edhi refused no one, and built Pakistan's hope.",
-          "quote": {
-            "text": "My religion is humanitarianism, which is the basis of every religion in the world.",
-            "by": "Abdul Sattar Edhi",
-            "source": "Pakistaniaat, 2011"
-          },
-          "clue": "Abdul Sattar Edhi",
-          "glyph": [
-            "M4.5 11.5h15l-1.6 6.4a2 2 0 0 1-1.9 1.5H8a2 2 0 0 1-1.9-1.5z",
-            "M6.4 11.5V9.4a5.6 5.6 0 0 1 11.2 0v2.1",
-            "M10 11.5a2 2 0 0 1 4 0",
-            "M2.8 20.3c4 2.1 14.4 2.1 18.4 0",
-            "M8.8 19.4l-.5 1.8",
-            "M15.2 19.4l.5 1.8"
-          ],
-          "live": true,
-          "introAudio": {
-            "url": "https://piuli.app/voices/quiet-heroes/compassion.v1.m4a",
-            "seconds": 14.8
-          }
-        },
-        {
-          "id": "dedication",
-          "word": "Dedication",
-          "person": "Arunachalam Muruganantham",
-          "channel": "Al Jazeera English",
-          "title": "Arunachalam Muruganantham: India's Menstruation Man | AJ Shorts",
-          "youtubeId": "maYFoZVvDiM",
-          "segments": [
-            {
-              "start": 0,
-              "end": 290
-            }
-          ],
-          "intro": "Dedication. His wife couldn't afford what she needed. For years, people mocked him. Arunachalam Muruganantham found a solution for millions.",
-          "quote": {
-            "text": "You cannot control the weather. You can control you.",
-            "by": "Ralph Marston",
-            "source": "The Daily Motivator, “You can control you”, 2017"
-          },
-          "clue": "Muruganantham",
-          "glyph": [
-            "M9.5 3h5",
-            "M10.5 3v6L5 19.2A1.2 1.2 0 0 0 6 21h12a1.2 1.2 0 0 0 1-1.8L13.5 9V3",
-            "M7.6 15h8.8",
-            "M11 18.2h.01",
-            "M14 17.4h.01"
-          ],
-          "live": true,
-          "introAudio": {
-            "url": "https://piuli.app/voices/quiet-heroes/dedication.v1.m4a",
-            "seconds": 15.1
-          }
-        },
-        {
-          "id": "peace",
-          "word": "Peace",
-          "person": "Leymah Gbowee",
-          "channel": "Dogwoof",
-          "title": "Pray the Devil Back to Hell - Trailer",
-          "youtubeId": "8Y6XwgHY3P4",
-          "segments": [
-            {
-              "start": 0,
-              "end": 122
-            }
-          ],
-          "intro": "Peace. Liberia, fourteen years of war. Christian and Muslim women united. Leymah Gbowee led them until the killing stopped.",
-          "quote": {
-            "text": "We succeeded when no one thought we would.",
-            "by": "Leymah Gbowee",
-            "source": "Nobel lecture, 2011"
-          },
-          "clue": "Leymah Gbowee",
-          "glyph": [
-            "M2.4 12.4C3.4 10.6 5.6 10.1 7.3 11.2C9.4 12.6 12.4 14.2 15.2 15.3L15.4 17.7C12.4 19.9 7.9 19.6 5.8 16.4C4.7 14.8 3.8 13.6 2.4 12.4z",
-            "M15.2 15.3L20.4 14.4Q21.6 15.4 20.9 16.5Q22.3 17.3 21.3 18.6Q21.9 20 20.3 20.5L15.4 17.7",
-            "M8.44 11.93C8.64 7.4 12.4 3.8 18.6 2.6C18.1 4.4 17.1 5.1 15.9 5.3C16.5 6.5 15.7 7.6 14.5 7.6C14.9 9 14.1 10 12.9 10C13.5 11.3 13.4 12.6 11.98 13.87",
-            "M7.69 11.45C6.89 7.6 8.2 4 11.2 2.2C11.6 4.4 10.75 6.54 9.55 8.14",
-            "M4.7 12h.01"
-          ],
-          "live": true,
-          "introAudio": {
-            "url": "https://piuli.app/voices/quiet-heroes/peace.v1.m4a",
-            "seconds": 14.0
-          }
-        }
-      ]
     }
   ]
 }
