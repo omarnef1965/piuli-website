@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-12-03.2",
+  "version": "2026-12-03.3",
   "collections": [
     {
       "id": "c3v0",
@@ -644,7 +644,6 @@
             "url": "https://piuli.app/voices/courageous-voices/living.v1.m4a",
             "seconds": 12.0
           },
-          "captions": true,
           "glyph": [
             "M2 12h5l1.8-3.5 2.6 9 2.8-12 2 6.5H22"
           ]
@@ -765,7 +764,7 @@
           ],
           "intro": "Understanding. 2024. Israelis and Palestinians, at war again. At a peace rally, Yuval Noah Harari challenges his people to think differently.",
           "quote": {
-            "text": "We suffer not from a narrowness of land, but from a narrowness of mind.",
+            "text": "We suffer not from the narrowness of the land, but from the narrowness of the mind.",
             "by": "Yuval Noah Harari",
             "source": "Peace rally, Tel Aviv, 2024"
           },
