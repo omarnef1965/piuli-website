@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-12-03.1",
+  "version": "2026-12-03.2",
   "collections": [
     {
       "id": "c3v0",
@@ -448,7 +448,12 @@
           "introAudio": {
             "url": "https://piuli.app/voices/courageous-voices/education.v1.m4a",
             "seconds": 13.6
-          }
+          },
+          "glyph": [
+            "M2 9l10-4.5L22 9l-10 4.5z",
+            "M6.5 11.2v4.6c0 1.6 2.5 2.9 5.5 2.9s5.5-1.3 5.5-2.9v-4.6",
+            "M20 9.6v5.6"
+          ]
         },
         {
           "id": "equality",
@@ -474,7 +479,11 @@
           "introAudio": {
             "url": "https://piuli.app/voices/courageous-voices/equality.v1.m4a",
             "seconds": 13.6
-          }
+          },
+          "glyph": [
+            "M7.5 9.5h9",
+            "M7.5 14.5h9"
+          ]
         },
         {
           "id": "forgiveness",
@@ -500,7 +509,13 @@
           "introAudio": {
             "url": "https://piuli.app/voices/courageous-voices/forgiveness.v1.m4a",
             "seconds": 15.1
-          }
+          },
+          "glyph": [
+            "M6 11.5h12a1 1 0 0 1 1 1v7.5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-7.5a1 1 0 0 1 1-1z",
+            "M8 11.5V6.5a4 4 0 0 1 8 0v1.5",
+            "M11 15.2a1 1 0 1 0 2 0a1 1 0 1 0-2 0",
+            "M12 16.2v1.8"
+          ]
         },
         {
           "id": "gratitude",
@@ -526,7 +541,11 @@
           "introAudio": {
             "url": "https://piuli.app/voices/courageous-voices/gratitude.v1.m4a",
             "seconds": 15.5
-          }
+          },
+          "glyph": [
+            "M4.5 6h15a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 16.5v-9A1.5 1.5 0 0 1 4.5 6z",
+            "M3.5 7l8.5 6.2L20.5 7"
+          ]
         },
         {
           "id": "kindness",
@@ -552,7 +571,13 @@
           "introAudio": {
             "url": "https://piuli.app/voices/courageous-voices/kindness.v1.m4a",
             "seconds": 13.3
-          }
+          },
+          "glyph": [
+            "M2.5 12a9.5 8 0 0 1 19 0",
+            "M2.5 12c1.6-1.3 3.2-1.3 4.75 0c1.6-1.3 3.2-1.3 4.75 0c1.6-1.3 3.2-1.3 4.75 0c1.6-1.3 3.2-1.3 4.75 0",
+            "M12 12v7.2a1.8 1.8 0 0 1-3.6 0",
+            "M12 4V2.8"
+          ]
         },
         {
           "id": "liberty",
@@ -578,7 +603,17 @@
           "introAudio": {
             "url": "https://piuli.app/voices/courageous-voices/liberty.v1.m4a",
             "seconds": 14.1
-          }
+          },
+          "glyph": [
+            "M4 21V9.5a6 6 0 0 1 12 0V12.8",
+            "M7 21V9.5c0-2.6 1-4.6 3-6",
+            "M13 12.8V9.5c0-2.6-1-4.6-3-6",
+            "M10 21V3.5",
+            "M9.1 2.4a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0",
+            "M17 14h4.6v7H17z",
+            "M19.3 14v7",
+            "M2.5 21h13.6M4 12.8h12"
+          ]
         },
         {
           "id": "living",
@@ -609,7 +644,10 @@
             "url": "https://piuli.app/voices/courageous-voices/living.v1.m4a",
             "seconds": 12.0
           },
-          "captions": true
+          "captions": true,
+          "glyph": [
+            "M2 12h5l1.8-3.5 2.6 9 2.8-12 2 6.5H22"
+          ]
         },
         {
           "id": "quest",
@@ -635,7 +673,15 @@
           "introAudio": {
             "url": "https://piuli.app/voices/courageous-voices/quest.v1.m4a",
             "seconds": 13.3
-          }
+          },
+          "glyph": [
+            "M6.5 11a5.5 6 0 0 1 11 0v9.5a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1z",
+            "M10 5.3c.3-2.3 3.7-2.3 4 0",
+            "M6.5 14H5.6a.6.6 0 0 0-.6.6v6.3a.6.6 0 0 0 .6.6h.9",
+            "M17.5 14h.9a.6.6 0 0 1 .6.6v6.3a.6.6 0 0 1-.6.6h-.9",
+            "M9.5 13h5a1 1 0 0 1 1 1v5.2a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1V14a1 1 0 0 1 1-1z",
+            "M10.2 14.8h3.6"
+          ]
         },
         {
           "id": "solidarity-cv",
@@ -665,7 +711,11 @@
           "introAudio": {
             "url": "https://piuli.app/voices/courageous-voices/solidarity.v1.m4a",
             "seconds": 12.2
-          }
+          },
+          "glyph": [
+            "M4 8l3.12 0.00a1.52 1.52 0 1 1 1.76 0.00l3.12 0.00l0.00 3.12a1.52 1.52 0 1 1 0.00 1.76l0.00 3.12l-3.12 0.00a1.52 1.52 0 1 0 -1.76 0.00l-3.12 0.00l0.00 -3.12a1.52 1.52 0 1 1 0.00 -1.76l0.00 -3.12z",
+            "M12 8l3.12 0.00a1.52 1.52 0 1 1 1.76 0.00l3.12 0.00l0.00 3.12a1.52 1.52 0 1 1 0.00 1.76l0.00 3.12l-3.12 0.00a1.52 1.52 0 1 1 -1.76 0.00l-3.12 0.00l0.00 -3.12a1.52 1.52 0 1 0 0.00 -1.76l0.00 -3.12z"
+          ]
         },
         {
           "id": "spirit",
@@ -691,7 +741,14 @@
           "introAudio": {
             "url": "https://piuli.app/voices/courageous-voices/spirit.v1.m4a",
             "seconds": 14.0
-          }
+          },
+          "glyph": [
+            "M12 2.5c3 2.5 4 6 4 9.5v4.5H8V12c0-3.5 1-7 4-9.5z",
+            "M10.8 9a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0-2.4 0",
+            "M8 12.5l-2.5 3v3L8 16.5",
+            "M16 12.5l2.5 3v3L16 16.5",
+            "M10.5 19l1.5 2.8 1.5-2.8"
+          ]
         },
         {
           "id": "understanding",
@@ -717,7 +774,11 @@
           "introAudio": {
             "url": "https://piuli.app/voices/courageous-voices/understanding.v1.m4a",
             "seconds": 15.7
-          }
+          },
+          "glyph": [
+            "M4.5 3.5h8a1.5 1.5 0 0 1 1.5 1.5v4.5a1.5 1.5 0 0 1-1.5 1.5H8l-3 2.5V11h-.5A1.5 1.5 0 0 1 3 9.5V5a1.5 1.5 0 0 1 1.5-1.5z",
+            "M16.5 9.5h3a1.5 1.5 0 0 1 1.5 1.5v4.5a1.5 1.5 0 0 1-1.5 1.5H19v2.5l-3-2.5h-4.5a1.5 1.5 0 0 1-1.5-1.5v-2"
+          ]
         },
         {
           "id": "youth",
@@ -743,7 +804,17 @@
           "introAudio": {
             "url": "https://piuli.app/voices/courageous-voices/youth.v1.m4a",
             "seconds": 15.2
-          }
+          },
+          "glyph": [
+            "M2.2 16a3.8 3.8 0 1 0 7.6 0a3.8 3.8 0 1 0-7.6 0",
+            "M14.2 16a3.8 3.8 0 1 0 7.6 0a3.8 3.8 0 1 0-7.6 0",
+            "M6 16l3.5-6.5H16",
+            "M6 16h5.5l-2-6.5",
+            "M11.5 16L16 9.5l2 6.5",
+            "M8.2 8.6h2.6",
+            "M9.5 9.5l-.3-.9",
+            "M16 9.5l-.6-2.4h2"
+          ]
         }
       ]
     },
