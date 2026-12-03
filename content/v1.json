@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-12-02.1",
+  "version": "2026-12-03.1",
   "collections": [
     {
       "id": "c3v0",
@@ -411,6 +411,341 @@
         "url": "https://piuli.app/voices/champions/welcome.v1.m4a",
         "seconds": 28.0
       }
+    },
+    {
+      "id": "c14v0",
+      "name": "Courageous Voices",
+      "icon": "mic",
+      "status": "active",
+      "tagline": "Twelve voices that spoke up anyway.",
+      "intro": "Courageous Voices. Prison, threats, and illness. Exile, mockery, and pressure. Each of these twelve people knew there was a price for speaking. Staying quiet was easier, but it was not an option. Here are their voices.",
+      "introAudio": {
+        "url": "https://piuli.app/voices/courageous-voices/welcome.v1.m4a",
+        "seconds": 22.2
+      },
+      "items": [
+        {
+          "id": "education",
+          "word": "Education",
+          "person": "Malala Yousafzai",
+          "channel": "ABC News",
+          "title": "Malala Yousafzai, 16, and Her Miraculous Story of Surviving Being Shot by the Taliban",
+          "youtubeId": "CXvs1vwiD0M",
+          "segments": [
+            {
+              "start": 26,
+              "end": 280
+            }
+          ],
+          "intro": "Education. Pakistan, 2009. In her town, girls were banned from school. Malala spoke up, and almost paid with her life.",
+          "quote": {
+            "text": "One child, one teacher, one book and one pen can change the world.",
+            "by": "Malala Yousafzai",
+            "source": "UN speech, 2013"
+          },
+          "clue": "Student Malala Yousafzai",
+          "live": false,
+          "introAudio": {
+            "url": "https://piuli.app/voices/courageous-voices/education.v1.m4a",
+            "seconds": 13.6
+          }
+        },
+        {
+          "id": "equality",
+          "word": "Equality",
+          "person": "Martin Luther King Jr.",
+          "channel": "HISTORY",
+          "title": "Martin Luther King, Jr.'s \"I Have A Dream\" Speech | History",
+          "youtubeId": "_IB0i6bJIjw",
+          "segments": [
+            {
+              "start": 0,
+              "end": 286
+            }
+          ],
+          "intro": "Equality. Washington, 1963. A quarter of a million people gather. Martin Luther King shares his dream for the United States.",
+          "quote": {
+            "text": "I have a dream that my four little children will one day live in a nation where they will not be judged by the color of their skin but by the content of their character.",
+            "by": "Martin Luther King Jr.",
+            "source": "I Have a Dream, 1963"
+          },
+          "clue": "Martin Luther King",
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/courageous-voices/equality.v1.m4a",
+            "seconds": 13.6
+          }
+        },
+        {
+          "id": "forgiveness",
+          "word": "Forgiveness",
+          "person": "Nelson Mandela",
+          "channel": "BBC News",
+          "title": "MANDELA 'BACK' IN HIS ROBBEN ISLAND CELL - BBC NEWS",
+          "youtubeId": "SPM6lhs6EU8",
+          "segments": [
+            {
+              "start": 0,
+              "end": 101
+            }
+          ],
+          "intro": "Forgiveness. In prison for twenty-seven years, he later became president. Nelson Mandela walks back into his old cell, without hate.",
+          "quote": {
+            "text": "A man who takes away another man's freedom is a prisoner of hatred.",
+            "by": "Nelson Mandela",
+            "source": "Long Walk to Freedom, 1994"
+          },
+          "clue": "President Nelson Mandela",
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/courageous-voices/forgiveness.v1.m4a",
+            "seconds": 15.1
+          }
+        },
+        {
+          "id": "gratitude",
+          "word": "Gratitude",
+          "person": "Lou Gehrig",
+          "channel": "Smithsonian Channel",
+          "title": "When Lou Gehrig Knew Something Was Wrong",
+          "youtubeId": "Lb6cDbby5ro",
+          "segments": [
+            {
+              "start": 0,
+              "end": 104
+            }
+          ],
+          "intro": "Gratitude. 1939. A baseball legend learns his illness has no cure. Lou Gehrig faces the crowd, and simply thanks them.",
+          "quote": {
+            "text": "Today I consider myself the luckiest man on the face of the earth.",
+            "by": "Lou Gehrig",
+            "source": "Farewell speech, 1939"
+          },
+          "clue": "Player Lou Gehrig",
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/courageous-voices/gratitude.v1.m4a",
+            "seconds": 15.5
+          }
+        },
+        {
+          "id": "kindness",
+          "word": "Kindness",
+          "person": "Charlie Chaplin",
+          "channel": "Charlie Chaplin",
+          "title": "Charlie Chaplin - Final Speech from The Great Dictator",
+          "youtubeId": "J7GY1Xg6X20",
+          "segments": [
+            {
+              "start": 0,
+              "end": 208
+            }
+          ],
+          "intro": "Kindness. 1940. The dictator is winning the war. Charlie Chaplin, the silent clown, finally speaks, for all of us.",
+          "quote": {
+            "text": "More than machinery, we need humanity. More than cleverness, we need kindness and gentleness.",
+            "by": "Charlie Chaplin",
+            "source": "The Great Dictator, 1940"
+          },
+          "clue": "Actor Charlie Chaplin",
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/courageous-voices/kindness.v1.m4a",
+            "seconds": 13.3
+          }
+        },
+        {
+          "id": "liberty",
+          "word": "Liberty",
+          "person": "Ronald Reagan",
+          "channel": "The Heritage Foundation",
+          "title": "Mr. Gorbachev, tear down this wall! | The Heritage Foundation",
+          "youtubeId": "IguMXrgfrg8",
+          "segments": [
+            {
+              "start": 0,
+              "end": 68
+            }
+          ],
+          "intro": "Liberty. 1987. A wall divides Berlin. Against advice, Ronald Reagan stands on the western side, and challenges the Soviet leader.",
+          "quote": {
+            "text": "Mr. Gorbachev, tear down this wall!",
+            "by": "Ronald Reagan",
+            "source": "Berlin, 1987"
+          },
+          "clue": "President Ronald Reagan",
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/courageous-voices/liberty.v1.m4a",
+            "seconds": 14.1
+          }
+        },
+        {
+          "id": "living",
+          "word": "Living",
+          "person": "Randy Pausch",
+          "channel": "Carnegie Mellon University",
+          "title": "Randy Pausch Last Lecture: Achieving Your Childhood Dreams",
+          "youtubeId": "ji5_MqicxSo",
+          "segments": [
+            {
+              "start": 0,
+              "end": 124
+            },
+            {
+              "start": 4408,
+              "end": 4520
+            }
+          ],
+          "intro": "Living. With cancer and only a few months to live, professor Randy Pausch gives one last lecture at his university.",
+          "quote": {
+            "text": "It's not about how to achieve your dreams. It's about how to lead your life.",
+            "by": "Randy Pausch",
+            "source": "The Last Lecture, 2007"
+          },
+          "clue": "Professor Randy Pausch",
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/courageous-voices/living.v1.m4a",
+            "seconds": 12.0
+          },
+          "captions": true
+        },
+        {
+          "id": "quest",
+          "word": "Quest",
+          "person": "Narges Mohammadi",
+          "channel": "Al Jazeera English",
+          "title": "Iran's Mohammadi slams 'tyrannical' regime in Nobel Prize speech from jail",
+          "youtubeId": "woKnTbYfVYk",
+          "segments": [
+            {
+              "start": 0,
+              "end": 118
+            }
+          ],
+          "intro": "Quest. Iran. 2023. Jailed again and again for women's rights. From her cell, Narges Mohammadi speaks for freedom.",
+          "quote": {
+            "text": "Resistance is alive, and the struggle endures.",
+            "by": "Narges Mohammadi",
+            "source": "Nobel Peace Prize lecture, 2023"
+          },
+          "clue": "Leader Narges Mohammadi",
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/courageous-voices/quest.v1.m4a",
+            "seconds": 13.3
+          }
+        },
+        {
+          "id": "solidarity-cv",
+          "word": "Solidarity",
+          "person": "Lech Wałęsa",
+          "channel": "New York Times Opinion",
+          "title": "Lech Walesa: The Shipyard | Peace Films by Errol Morris | The New York Times",
+          "youtubeId": "F_kVbLubBxM",
+          "segments": [
+            {
+              "start": 100,
+              "end": 327
+            },
+            {
+              "start": 674,
+              "end": 702
+            }
+          ],
+          "intro": "Solidarity. Poland, 1980. Fired from his shipyard job, Lech Wałęsa returns to lead a strike that changes the world.",
+          "quote": {
+            "text": "Our efforts and harsh experiences have revealed to the world the value of human solidarity.",
+            "by": "Lech Wałęsa",
+            "source": "Nobel Peace Prize lecture, 1983"
+          },
+          "clue": "Electrician Lech Wałęsa",
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/courageous-voices/solidarity.v1.m4a",
+            "seconds": 12.2
+          }
+        },
+        {
+          "id": "spirit",
+          "word": "Spirit",
+          "person": "Jim Valvano",
+          "channel": "The V Foundation for Cancer Research",
+          "title": "Jim's 1993 ESPY Speech",
+          "youtubeId": "HuoVM9nm42E",
+          "segments": [
+            {
+              "start": 43,
+              "end": 174
+            }
+          ],
+          "intro": "Spirit. 1993. Facing cancer, a basketball coach takes the stage. Jim Valvano makes the whole room laugh, think, and cry.",
+          "quote": {
+            "text": "Cancer can take away all my physical abilities. It cannot touch my mind, it cannot touch my heart, and it cannot touch my soul.",
+            "by": "Jim Valvano",
+            "source": "ESPY speech, 1993"
+          },
+          "clue": "Coach Jim Valvano",
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/courageous-voices/spirit.v1.m4a",
+            "seconds": 14.0
+          }
+        },
+        {
+          "id": "understanding",
+          "word": "Understanding",
+          "person": "Yuval Noah Harari",
+          "channel": "Yuval Noah Harari",
+          "title": "Yuval Noah Harari Speaks Up for Peace | Israeli-Palestinian Rally | 1 July 2024",
+          "youtubeId": "Uncfi9cgZWo",
+          "segments": [
+            {
+              "start": 265,
+              "end": 543
+            }
+          ],
+          "intro": "Understanding. 2024. Israelis and Palestinians, at war again. At a peace rally, Yuval Noah Harari challenges his people to think differently.",
+          "quote": {
+            "text": "We suffer not from a narrowness of land, but from a narrowness of mind.",
+            "by": "Yuval Noah Harari",
+            "source": "Peace rally, Tel Aviv, 2024"
+          },
+          "clue": "Historian Yuval Harari",
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/courageous-voices/understanding.v1.m4a",
+            "seconds": 15.7
+          }
+        },
+        {
+          "id": "youth",
+          "word": "Youth",
+          "person": "Severn Cullis-Suzuki",
+          "channel": "BBC Ideas",
+          "title": "Severn Cullis-Suzuki: The 12-year-old who tried to save the world | BBC Ideas",
+          "youtubeId": "DAyXeXVFSbw",
+          "segments": [
+            {
+              "start": 0,
+              "end": 274.3
+            }
+          ],
+          "intro": "Youth. 1992. Leaders meet to talk about the planet. Twelve-year-old Severn Cullis-Suzuki tells them what they don't want to hear.",
+          "quote": {
+            "text": "If you don't know how to fix it, please stop breaking it!",
+            "by": "Severn Cullis-Suzuki",
+            "source": "Earth Summit, Rio, 1992"
+          },
+          "clue": "Severn Cullis-Suzuki",
+          "live": true,
+          "introAudio": {
+            "url": "https://piuli.app/voices/courageous-voices/youth.v1.m4a",
+            "seconds": 15.2
+          }
+        }
+      ]
     },
     {
       "id": "c12v0",
@@ -2660,13 +2995,6 @@
       "id": "c13v0",
       "name": "Acts of Kindness",
       "icon": "hands",
-      "status": "coming",
-      "items": []
-    },
-    {
-      "id": "c14v0",
-      "name": "Courageous Voices",
-      "icon": "mic",
       "status": "coming",
       "items": []
     },
