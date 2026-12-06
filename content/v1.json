@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-12-03.3",
+  "version": "2026-12-06.1",
   "collections": [
     {
       "id": "c3v0",
@@ -1055,13 +1055,13 @@
           "id": "immortality",
           "word": "Immortality",
           "person": "Photography",
-          "channel": "COOPH",
-          "title": "The history of photography in 5 minutes",
-          "youtubeId": "JoxGEymA8ro",
+          "channel": "Smithsonian National Air and Space Museum",
+          "title": "A Brief History of Photography",
+          "youtubeId": "RGMAZ4DwuH8",
           "segments": [
             {
-              "start": 3,
-              "end": 303
+              "start": 16,
+              "end": 190
             }
           ],
           "intro": "Immortality. A smile, a face, an event: every moment used to fade. Then, a dark box kept it forever.",
@@ -1070,7 +1070,7 @@
             "by": "Dorothea Lange",
             "source": "in an interview"
           },
-          "clue": "Niépce and Daguerre",
+          "clue": "Louis Daguerre",
           "glyph": [
             "M3 8.5a2 2 0 0 1 2-2h2.6l1.6-2.3h5.6l1.6 2.3H19a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z",
             "M8.4 13a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0 -7.2 0"
