@@ -30,7 +30,7 @@
 
   <!-- iPhone or iPad without Piuli -->
   <section id="ios" hidden>
-    <h1>Opening the App Store…</h1>
+    <h1>This link opens in Piuli.</h1>
     <p>No Piuli yet? Download it, then tap the link again.</p>
     <a class="btn" id="storeBtn" href="https://apps.apple.com/app/piuli/id6826094056">Get Piuli on the App Store</a>
   </section>
@@ -63,8 +63,7 @@
   if (!isPiuliLink) { show("missing"); return; }
   if (isIOS) {
     show("ios");
-    // Give people time to read the "tap the link again" line, then go.
-    setTimeout(function () { location.href = STORE; }, 2500);
+    // No automatic jump: Safari would ask "Open this page in App Store?"
   } else {
     show("other");
   }
