@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6826094056">
+<title>Piuli</title>
+<style>
+  :root { --bg:#12142a; --card:#1c1f3d; --gold:#e6b65a; --text:#f3efe6; --soft:#b9b6c9; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f6f1e7; --card:#ffffff; --gold:#a87a1c; --text:#1d1d2b; --soft:#5b5a6b; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+         background:var(--bg); color:var(--text);
+         font:18px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { width:min(420px, 90vw); background:var(--card); border-radius:24px; padding:36px 28px; text-align:center; }
+  .mark { font-size:34px; font-weight:700; color:var(--gold); letter-spacing:.5px; margin:0 0 8px; }
+  h1 { font-size:22px; margin:8px 0 12px; }
+  p { margin:0 0 14px; color:var(--soft); }
+  .btn { display:inline-block; margin-top:10px; padding:14px 22px; border-radius:14px; min-height:44px;
+         background:var(--gold); color:#12142a; font-weight:600; text-decoration:none; }
+  .link { display:inline-block; margin-top:16px; color:var(--gold); text-decoration:none; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <p class="mark">piuli</p>
+
+  <!-- iPhone or iPad without Piuli -->
+  <section id="ios" hidden>
+    <h1>This link opens in Piuli.</h1>
+    <p>No Piuli yet? Download it, then tap the link again.</p>
+    <a class="btn" id="storeBtn" href="https://apps.apple.com/app/piuli/id6826094056">Get Piuli on the App Store</a>
+  </section>
+
+  <!-- Android or computer -->
+  <section id="other" hidden>
+    <h1>Piuli is on iPhone only for now.</h1>
+    <p>Open this link on an iPhone to watch it in Piuli.</p>
+    <a class="btn" href="https://apps.apple.com/app/piuli/id6826094056">See Piuli on the App Store</a>
+  </section>
+
+  <!-- Any other missing page -->
+  <section id="missing" hidden>
+    <h1>This page doesn't exist.</h1>
+    <a class="btn" href="/">Go to piuli.app</a>
+  </section>
+
+  <a class="link" href="/">About Piuli</a>
+</main>
+<script>
+(function () {
+  var STORE = "https://apps.apple.com/app/piuli/id6826094056";
+  var path = location.pathname.toLowerCase();
+  var isPiuliLink = /^\/(w|c)\/[a-z0-9-]+\/?$/.test(path);
+  var ua = navigator.userAgent || "";
+  // iPadOS reports itself as a Mac; touch points tell them apart.
+  var isIOS = /iphone|ipad|ipod/i.test(ua) ||
+              (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  function show(id) { document.getElementById(id).hidden = false; }
+  if (!isPiuliLink) { show("missing"); return; }
+  if (isIOS) {
+    show("ios");
+    // No automatic jump: Safari would ask "Open this page in App Store?"
+  } else {
+    show("other");
+  }
+})();
+</script>
+</body>
+</html>
