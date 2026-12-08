@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["6WX3FJR8DW.app.piuli"],
+        "appID": "6WX3FJR8DW.app.piuli",
+        "components": [
+          { "/": "/w/*", "comment": "One word" },
+          { "/": "/c/*", "comment": "One collection" }
+        ],
+        "paths": ["/w/*", "/c/*"]
+      }
+    ]
+  }
+}
