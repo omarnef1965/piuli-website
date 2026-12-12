@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "2026-12-07.1",
+ "version": "2026-12-11.1",
  "collections": [
   {
    "id": "c3v0",
@@ -3079,8 +3079,399 @@
    "id": "c16v0",
    "name": "Mind Shifts",
    "icon": "bulb",
-   "status": "coming",
-   "items": []
+   "status": "active",
+   "items": [
+    {
+     "id": "aim-high",
+     "word": "Aim high",
+     "person": "Viktor Frankl",
+     "channel": "yecto",
+     "title": "Search for meaning",
+     "youtubeId": "fD1512_XJEw",
+     "segments": [
+      {
+       "start": 0,
+       "end": 261
+      }
+     ],
+     "intro": "Aim high. We expect results from people, and for some reason they underachieve. Viktor Frankl, a Holocaust survivor, challenges it.",
+     "quote": {
+      "text": "When we take people merely as they are, we make them worse; when we treat them as if they were what they should be, we improve them as far as they can be improved.",
+      "by": "Goethe",
+      "source": "Wilhelm Meister's Apprenticeship (Carlyle translation, 1824)"
+     },
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/mind-shifts/aim-high.v1.m4a",
+      "seconds": 14.1
+     },
+     "glyph": [
+      "M5 20V3",
+      "M19 20V3",
+      "M2.5 20.5h5M16.5 20.5h5",
+      "M3.5 10h17",
+      "M3.50 6h.01M5.62 6h.01M7.75 6h.01M9.88 6h.01M12.00 6h.01M14.12 6h.01M16.25 6h.01M18.38 6h.01M20.50 6h.01"
+     ]
+    },
+    {
+     "id": "enough",
+     "word": "Enough",
+     "person": "Jim Rohn",
+     "channel": "Jim Rohn Real Seminars",
+     "title": "How to Fix Your Entire Life in 1 Day (Jim Rohn Seminar)",
+     "youtubeId": "32KUrAdSrgo",
+     "segments": [
+      {
+       "start": 0,
+       "end": 302
+      }
+     ],
+     "intro": "Enough. Something must change, yet we wait. Speaker Jim Rohn describes the day we say: I can no longer tolerate this.",
+     "quote": {
+      "text": "I am sick and tired of being sick and tired.",
+      "by": "Fannie Lou Hamer",
+      "source": "Harlem speech, 1964"
+     },
+     "clue": "Speaker Jim Rohn",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/mind-shifts/enough.v1.m4a",
+      "seconds": 13.9
+     },
+     "glyph": [
+      "M20.50 15.52L15.52 20.50L8.48 20.50L3.50 15.52L3.50 8.48L8.48 3.50L15.52 3.50L20.50 8.48Z",
+      "M6.6 11.2h10.8v1.6H6.6zM6.6 12h10.8"
+     ]
+    },
+    {
+     "id": "fall-forward",
+     "word": "Fall forward",
+     "person": "Denzel Washington",
+     "channel": "Vidbi",
+     "title": "Denzel Washington - University of Pennsylvania",
+     "youtubeId": "JEFbfwg9dek",
+     "segments": [
+      {
+       "start": 429.5,
+       "end": 569
+      },
+      {
+       "start": 702,
+       "end": 848
+      }
+     ],
+     "intro": "Fall forward. Fear of failing stops many of us before we start. Denzel Washington knows that fear, but never let it win.",
+     "quote": {
+      "text": "Results! Why, man, I have gotten a lot of results! I know several thousand things that won't work.",
+      "by": "Thomas Edison",
+      "source": "Edison: His Life and Inventions, 1910"
+     },
+     "clue": "Actor Denzel Washington",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/mind-shifts/fall-forward.v1.m4a",
+      "seconds": 14.6
+     },
+     "glyph": [
+      "M1.20 3.50h.01M2.92 5.27h.01M3.84 7.67h.01M4.54 10.17h.01M5.12 12.67h.01M5.63 15.21h.01M6.08 17.75h.01M6.50 20.30h.01M7.17 17.66h.01M7.99 15.05h.01M9.06 12.56h.01M11.00 10.80h.01M12.93 12.56h.01M14.01 15.05h.01M14.82 17.66h.01M15.50 20.30h.01M16.69 17.80h.01M18.16 15.47h.01",
+      "M23.00 13.32a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 1 1 2.4 0zM21.80 13.32h.01",
+      "M1 22.2h22"
+     ]
+    },
+    {
+     "id": "influence",
+     "word": "Influence",
+     "person": "Steve Jobs",
+     "channel": "Silicon Valley Historical Association",
+     "title": "Steve Jobs Secrets of Life",
+     "youtubeId": "kYfNvmF0Bqw",
+     "segments": [
+      {
+       "start": 7,
+       "end": 99
+      }
+     ],
+     "intro": "Influence. We are told to accept the world and fit in. Steve Jobs did something different, and tells us how.",
+     "quote": {
+      "text": "The people who are crazy enough to think they can change the world are the ones who do.",
+      "by": "Apple",
+      "source": "\"Think Different\" ad, 1997"
+     },
+     "clue": "Entrepreneur Steve Jobs",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/mind-shifts/influence.v1.m4a",
+      "seconds": 12.2
+     },
+     "glyph": [
+      "M2.2 19.5l7.40 -6.12",
+      "M6.6 19.5l4.90 -8.26",
+      "M12.6 19.5V9.90M16.9 19.5V9.90M21.2 19.5V9.90"
+     ]
+    },
+    {
+     "id": "little-things",
+     "word": "Little things",
+     "person": "William McRaven",
+     "channel": "Nate Wylie Studios",
+     "title": "Speech To Change Your Life Today! Admiral McRaven \"Make Your Bed\" Motivational Words Of Wisdom",
+     "youtubeId": "sBAqF00gBGk",
+     "segments": [
+      {
+       "start": 0,
+       "end": 45.5
+      },
+      {
+       "start": 103.5,
+       "end": 355
+      }
+     ],
+     "intro": "Little things. We want to change the world, but where do we start? Navy SEAL William McRaven has a surprising answer.",
+     "quote": {
+      "text": "For the great doesn't happen through impulse alone, and is a succession of little things that are brought together.",
+      "by": "Vincent van Gogh",
+      "source": "Letter to his brother Theo, 1882"
+     },
+     "clue": "Admiral William McRaven",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/mind-shifts/little-things.v1.m4a",
+      "seconds": 12.3
+     },
+     "glyph": [
+      "M3 7v10.5",
+      "M3 14h18v3.5",
+      "M3 11.5h18v2.5",
+      "M5.5 8.5h2.6a1 1 0 0 1 1 1v2H4.5v-2a1 1 0 0 1 1-1z",
+      "M10.5 10.1h10.5v1.4"
+     ]
+    },
+    {
+     "id": "no-regrets",
+     "word": "No regrets",
+     "person": "Jeff Bezos",
+     "channel": "Micky Thompson",
+     "title": "Jeff Bezos - Regret Minimization Framework",
+     "youtubeId": "jwG_qR6XmDQ",
+     "segments": [
+      {
+       "start": 0,
+       "end": 138
+      }
+     ],
+     "intro": "No regrets. At a crossroads, we often take the safe path. Jeff Bezos found a simple test to decide.",
+     "quote": {
+      "text": "Alas for those that never sing, / But die with all their music in them!",
+      "by": "Oliver Wendell Holmes",
+      "source": "\"The Voiceless,\" 1858"
+     },
+     "clue": "Founder Jeff Bezos",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/mind-shifts/no-regrets.v1.m4a",
+      "seconds": 12.1
+     },
+     "glyph": [
+      "M10.9 2.9a1.6 1.6 0 0 1 2.2 0l8 8a1.6 1.6 0 0 1 0 2.2l-8 8a1.6 1.6 0 0 1-2.2 0l-8-8a1.6 1.6 0 0 1 0-2.2z",
+      "M12 16.5v-4L8.9 9M12 12.5L15.1 9",
+      "M8.87 10.30L8.9 9L10.19 9.12M13.81 9.12L15.1 9L15.13 10.30"
+     ]
+    },
+    {
+     "id": "not-yet",
+     "word": "Not yet",
+     "person": "Carol Dweck",
+     "channel": "TED",
+     "title": "The power of believing that you can improve | Carol Dweck | TED",
+     "youtubeId": "_X0mgOOSpLU",
+     "segments": [
+      {
+       "start": 0,
+       "end": 278.5
+      }
+     ],
+     "intro": "Not yet. We fail a test, and decide we're just not good at it. Psychologist Carol Dweck sees it another way.",
+     "quote": {
+      "text": "Failure is only the opportunity more intelligently to begin again.",
+      "by": "Henry Ford",
+      "source": "My Life and Work, 1922"
+     },
+     "clue": "Psychologist Carol Dweck",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/mind-shifts/not-yet.v1.m4a",
+      "seconds": 10.7
+     },
+     "glyph": [
+      "M12 4A8 8 0 1 1 5.07 8.00",
+      "M6.86 5.87h.01M9.26 4.48h.01"
+     ]
+    },
+    {
+     "id": "paradox",
+     "word": "Paradox",
+     "person": "Jeff Olson (The Slight Edge)",
+     "channel": "FightMediocrity",
+     "title": "You Have to Understand This to Become Successful – The Slight Edge by Jeff Olson",
+     "youtubeId": "bi7yB7wH3to",
+     "segments": [
+      {
+       "start": 0,
+       "end": 260
+      }
+     ],
+     "intro": "Paradox. Tiny improvements seem insignificant, so we skip them. Author Jeff Olson explains why, over time, they can change everything.",
+     "quote": {
+      "text": "The height charms us, the steps to it do not; with the summit in our eye, we love to walk along the plain.",
+      "by": "Goethe",
+      "source": "Wilhelm Meister's Apprenticeship (Carlyle translation, 1824)"
+     },
+     "clue": "Author Jeff Olson",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/mind-shifts/paradox.v1.m4a",
+      "seconds": 15.7
+     },
+     "glyph": [
+      "M4.6 12a.8 .8 0 1 1-1.6 0 .8 .8 0 1 1 1.6 0zM3.8 12h.01",
+      "M4.6 12h4.4A12 12 0 0 0 20.5 4",
+      "M9 12A12 12 0 0 1 20.5 20",
+      "M14.5 3.2v3.6M12.7 5h3.6",
+      "M12.7 19h3.6"
+     ]
+    },
+    {
+     "id": "question",
+     "word": "Question",
+     "person": "Simon Sinek",
+     "channel": "Simon Sinek",
+     "title": "The Truth about Being the \"Stupidest\" in the Room | Simon Sinek",
+     "youtubeId": "BkLzo_oNVho",
+     "segments": [
+      {
+       "start": 0,
+       "end": 135
+      }
+     ],
+     "intro": "Question. In a meeting, something isn't clear, but many of us just nod along. Author Simon Sinek does the opposite.",
+     "quote": {
+      "text": "The important thing is not to stop questioning. Curiosity has its own reason for existing.",
+      "by": "Albert Einstein",
+      "source": "LIFE magazine, May 2, 1955"
+     },
+     "clue": "Author Simon Sinek",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/mind-shifts/question.v1.m4a",
+      "seconds": 12.1
+     },
+     "glyph": [
+      "M5 4h14a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-6.5l-3.5 3.5V16H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z",
+      "M10.5 8.4a1.6 1.6 0 1 1 2.2 1.5c-.45.2-.7.55-.7 1v.3",
+      "M12 13.2h.01"
+     ]
+    },
+    {
+     "id": "stamina",
+     "word": "Stamina",
+     "person": "Angela Duckworth",
+     "channel": "TED",
+     "title": "Grit: The Power of Passion and Perseverance | Angela Lee Duckworth | TED",
+     "youtubeId": "H14bBuluwB8",
+     "segments": [
+      {
+       "start": 11,
+       "end": 291
+      }
+     ],
+     "intro": "Stamina. When it gets hard, many of us quit. Psychologist Angela Duckworth found what keeps people going.",
+     "quote": {
+      "text": "Enthusiasm is common. Endurance is rare.",
+      "by": "Angela Duckworth",
+      "source": "Grit, 2016"
+     },
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/mind-shifts/stamina.v1.m4a",
+      "seconds": 10.8
+     },
+     "glyph": [
+      "M4.5 8h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2z",
+      "M21.5 10.8v2.4",
+      "M5.5 10.4h11a.6 .6 0 0 1 .6.6v2a.6 .6 0 0 1-.6.6h-11a.6 .6 0 0 1-.6-.6v-2a.6 .6 0 0 1 .6-.6zM5.7 11.4h10.6M5.7 12.6h10.6"
+     ]
+    },
+    {
+     "id": "talent",
+     "word": "Talent",
+     "person": "Ken Robinson",
+     "channel": "TED",
+     "title": "Do schools kill creativity? | Sir Ken Robinson | TED",
+     "youtubeId": "iG9CE55wbtY",
+     "segments": [
+      {
+       "start": 903,
+       "end": 1159
+      }
+     ],
+     "intro": "Talent. Many of us grow up believing we have no special talent. Educator Ken Robinson invites us to look again.",
+     "quote": {
+      "text": "The Element is the meeting point between natural aptitude and personal passion.",
+      "by": "Ken Robinson",
+      "source": "The Element, 2009"
+     },
+     "clue": "Educator Ken Robinson",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/mind-shifts/talent.v1.m4a",
+      "seconds": 13.2
+     },
+     "glyph": [
+      "M7 5h10l4 5-9 10L3 10z",
+      "M3 10h18",
+      "M9.5 5L8 10l4 10M14.5 5l1.5 5-4 10"
+     ]
+    },
+    {
+     "id": "today",
+     "word": "Today",
+     "person": "Tim Urban",
+     "channel": "TED",
+     "title": "Inside the Mind of a Master Procrastinator | Tim Urban | TED",
+     "youtubeId": "arj7oStGLkU",
+     "segments": [
+      {
+       "start": 595,
+       "end": 820
+      }
+     ],
+     "intro": "Today. Our dreams have no deadline, so we keep postponing them. Writer Tim Urban shows what that really costs.",
+     "quote": {
+      "text": "While we are postponing, life speeds by.",
+      "by": "Seneca",
+      "source": "Letters to Lucilius, Letter 1"
+     },
+     "clue": "Writer Tim Urban",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/mind-shifts/today.v1.m4a",
+      "seconds": 12.3
+     },
+     "glyph": [
+      "M5 5h14a1.5 1.5 0 0 1 1.5 1.5v13.5a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 20V6.5A1.5 1.5 0 0 1 5 5z",
+      "M4.3 6.5h15.4M4.3 7.8h15.4M4.3 8.9h15.4",
+      "M7.2 2.4a.9 .9 0 0 1 1.6 0v3.4a.9 .9 0 0 1-1.6 0zM15.2 2.4a.9 .9 0 0 1 1.6 0v3.4a.9 .9 0 0 1-1.6 0z",
+      "M7.5 12.4h.01M12 12.4h.01M16.5 12.4h.01M7.5 15.7h.01M12 15.7h.01M7.5 19.0h.01M12 19.0h.01M16.5 19.0h.01",
+      "M17.8 15.7a1.3 1.3 0 1 1-2.6 0 1.3 1.3 0 1 1 2.6 0z"
+     ]
+    }
+   ],
+   "tagline": "Twelve ideas to change how we act.",
+   "intro": "Mind Shifts. A new idea can change a life. A teacher, a leader, a thinker brings it to us… and we start to choose differently. Here are twelve ideas. Each one has the potential to change our actions.",
+   "introAudio": {
+    "url": "https://piuli.app/voices/mind-shifts/welcome.v1.m4a",
+    "seconds": 21.2
+   }
   }
  ]
 }
