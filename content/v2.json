@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "2026-12-11.3",
+ "version": "2026-12-13.1",
  "collections": [
   {
    "id": "c3v0",
@@ -41,7 +41,9 @@
       "url": "https://piuli.app/voices/champions/belief.v1.m4a",
       "seconds": 12.0
      },
-     "code": "CH01"
+     "code": "CH01",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "dream",
@@ -73,7 +75,8 @@
       "url": "https://piuli.app/voices/champions/dream.v1.m4a",
       "seconds": 10.1
      },
-     "code": "CH02"
+     "code": "CH02",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "endurance",
@@ -106,7 +109,9 @@
       "url": "https://piuli.app/voices/champions/endurance.v1.m4a",
       "seconds": 11.9
      },
-     "code": "CH03"
+     "code": "CH03",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "excellence",
@@ -138,7 +143,8 @@
       "url": "https://piuli.app/voices/champions/excellence.v1.m4a",
       "seconds": 12.4
      },
-     "code": "CH04"
+     "code": "CH04",
+     "channelUrl": "https://www.youtube.com/@CBCSports"
     },
     {
      "id": "heart",
@@ -190,10 +196,12 @@
        ],
        "channel": "Olympic Games",
        "title": "Every Men's Singles Match Point at the Olympics! | Top Moments",
-       "cc": "english",
-       "transition": "Hours later, Nicolás is back for another final."
+       "cc": "none",
+       "transition": "Hours later, Nicolás is back for another final.",
+       "channelUrl": "https://www.youtube.com/@Olympics"
       }
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "humility",
@@ -234,7 +242,9 @@
       "url": "https://piuli.app/voices/champions/humility.v1.m4a",
       "seconds": 14.2
      },
-     "code": "CH06"
+     "code": "CH06",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "innovation",
@@ -269,7 +279,8 @@
       "url": "https://piuli.app/voices/champions/innovation.v1.m4a",
       "seconds": 14.2
      },
-     "code": "CH07"
+     "code": "CH07",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "joy",
@@ -301,7 +312,8 @@
       "url": "https://piuli.app/voices/champions/joy.v1.m4a",
       "seconds": 13.5
      },
-     "code": "CH08"
+     "code": "CH08",
+     "channelUrl": "https://www.youtube.com/@paralympics"
     },
     {
      "id": "limitless",
@@ -331,7 +343,9 @@
       "url": "https://piuli.app/voices/champions/limitless.v1.m4a",
       "seconds": 12.8
      },
-     "code": "CH09"
+     "code": "CH09",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "roots",
@@ -364,7 +378,9 @@
       "url": "https://piuli.app/voices/champions/roots.v1.m4a",
       "seconds": 9.2
      },
-     "code": "CH10"
+     "code": "CH10",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "simplicity",
@@ -399,7 +415,9 @@
       "url": "https://piuli.app/voices/champions/simplicity.v1.m4a",
       "seconds": 11.0
      },
-     "code": "CH11"
+     "code": "CH11",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "together",
@@ -436,7 +454,9 @@
       "url": "https://piuli.app/voices/champions/together.v1.m4a",
       "seconds": 10.4
      },
-     "code": "CH12"
+     "code": "CH12",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     }
    ],
    "tagline": "Twelve champions. What makes one?",
@@ -495,7 +515,8 @@
       "M20 9.6v5.6"
      ],
      "contentNote": true,
-     "code": "CV01"
+     "code": "CV01",
+     "channelUrl": "https://www.youtube.com/@ABCNews"
     },
     {
      "id": "equality",
@@ -526,7 +547,8 @@
       "M7.5 9.5h9",
       "M7.5 14.5h9"
      ],
-     "code": "CV02"
+     "code": "CV02",
+     "channelUrl": "https://www.youtube.com/@HISTORY"
     },
     {
      "id": "forgiveness",
@@ -560,7 +582,8 @@
       "M12 16.2v1.8"
      ],
      "code": "CV03",
-     "cc": "none"
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@BBCNews"
     },
     {
      "id": "gratitude",
@@ -604,9 +627,11 @@
        "channel": "MLB",
        "title": "Gehrig delivers his famous speech",
        "cc": "english",
-       "transition": "July 4, 1939. Lou steps up to say…"
+       "transition": "July 4, 1939. Lou steps up to say…",
+       "channelUrl": "https://www.youtube.com/@MLB"
       }
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@SmithsonianChannel"
     },
     {
      "id": "kindness",
@@ -639,7 +664,8 @@
       "M12 12v7.2a1.8 1.8 0 0 1-3.6 0",
       "M12 4V2.8"
      ],
-     "code": "CV05"
+     "code": "CV05",
+     "channelUrl": "https://www.youtube.com/@TheChaplinFilms"
     },
     {
      "id": "liberty",
@@ -676,7 +702,8 @@
       "M19.3 14v7",
       "M2.5 21h13.6M4 12.8h12"
      ],
-     "code": "CV06"
+     "code": "CV06",
+     "channelUrl": "https://www.youtube.com/@TheHeritageFoundation"
     },
     {
      "id": "living",
@@ -710,7 +737,8 @@
      "glyph": [
       "M2 12h5l1.8-3.5 2.6 9 2.8-12 2 6.5H22"
      ],
-     "code": "CV07"
+     "code": "CV07",
+     "channelUrl": "https://www.youtube.com/@cmu"
     },
     {
      "id": "quest",
@@ -745,7 +773,8 @@
       "M9.5 13h5a1 1 0 0 1 1 1v5.2a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1V14a1 1 0 0 1 1-1z",
       "M10.2 14.8h3.6"
      ],
-     "code": "CV08"
+     "code": "CV08",
+     "channelUrl": "https://www.youtube.com/@aljazeeraenglish"
     },
     {
      "id": "solidarity-cv",
@@ -781,7 +810,8 @@
       "M12 8l3.12 0.00a1.52 1.52 0 1 1 1.76 0.00l3.12 0.00l0.00 3.12a1.52 1.52 0 1 1 0.00 1.76l0.00 3.12l-3.12 0.00a1.52 1.52 0 1 1 -1.76 0.00l-3.12 0.00l0.00 -3.12a1.52 1.52 0 1 0 0.00 -1.76l0.00 -3.12z"
      ],
      "code": "CV09",
-     "cc": "burned"
+     "cc": "burned",
+     "channelUrl": "https://www.youtube.com/@NYTOpinion"
     },
     {
      "id": "spirit",
@@ -815,7 +845,8 @@
       "M16 12.5l2.5 3v3L16 16.5",
       "M10.5 19l1.5 2.8 1.5-2.8"
      ],
-     "code": "CV10"
+     "code": "CV10",
+     "channelUrl": "https://www.youtube.com/@thevfoundation"
     },
     {
      "id": "understanding",
@@ -846,7 +877,9 @@
       "M4.5 3.5h8a1.5 1.5 0 0 1 1.5 1.5v4.5a1.5 1.5 0 0 1-1.5 1.5H8l-3 2.5V11h-.5A1.5 1.5 0 0 1 3 9.5V5a1.5 1.5 0 0 1 1.5-1.5z",
       "M16.5 9.5h3a1.5 1.5 0 0 1 1.5 1.5v4.5a1.5 1.5 0 0 1-1.5 1.5H19v2.5l-3-2.5h-4.5a1.5 1.5 0 0 1-1.5-1.5v-2"
      ],
-     "code": "CV11"
+     "code": "CV11",
+     "cc": "burned",
+     "channelUrl": "https://www.youtube.com/@YuvalNoahHarari"
     },
     {
      "id": "youth",
@@ -883,7 +916,8 @@
       "M9.5 9.5l-.3-.9",
       "M16 9.5l-.6-2.4h2"
      ],
-     "code": "CV12"
+     "code": "CV12",
+     "channelUrl": "https://www.youtube.com/@bbcideas"
     }
    ],
    "quote": {
@@ -938,7 +972,8 @@
       "url": "https://piuli.app/voices/everyday-gifts/alchemy.v1.m4a",
       "seconds": 12.8
      },
-     "code": "EG01"
+     "code": "EG01",
+     "channelUrl": "https://www.youtube.com/@RealEngineering"
     },
     {
      "id": "clarity",
@@ -972,7 +1007,8 @@
       "url": "https://piuli.app/voices/everyday-gifts/clarity.v1.m4a",
       "seconds": 13.3
      },
-     "code": "EG02"
+     "code": "EG02",
+     "channelUrl": "https://www.youtube.com/@HISTORY"
     },
     {
      "id": "connection",
@@ -1003,7 +1039,8 @@
       "url": "https://piuli.app/voices/everyday-gifts/connection.v1.m4a",
       "seconds": 13.5
      },
-     "code": "EG03"
+     "code": "EG03",
+     "channelUrl": "https://www.youtube.com/@TEDEd"
     },
     {
      "id": "direction",
@@ -1035,7 +1072,8 @@
       "url": "https://piuli.app/voices/everyday-gifts/direction.v1.m4a",
       "seconds": 13.2
      },
-     "code": "EG04"
+     "code": "EG04",
+     "channelUrl": "https://www.youtube.com/@TED"
     },
     {
      "id": "ease",
@@ -1069,7 +1107,8 @@
       "url": "https://piuli.app/voices/everyday-gifts/ease.v1.m4a",
       "seconds": 13.1
      },
-     "code": "EG05"
+     "code": "EG05",
+     "channelUrl": "https://www.youtube.com/@HappyLearningENG"
     },
     {
      "id": "healing",
@@ -1100,7 +1139,8 @@
       "url": "https://piuli.app/voices/everyday-gifts/healing.v1.m4a",
       "seconds": 14.8
      },
-     "code": "EG06"
+     "code": "EG06",
+     "channelUrl": "https://www.youtube.com/@OpenLearn_OU"
     },
     {
      "id": "heritage",
@@ -1132,7 +1172,8 @@
       "url": "https://piuli.app/voices/everyday-gifts/heritage.v1.m4a",
       "seconds": 15.9
      },
-     "code": "EG07"
+     "code": "EG07",
+     "channelUrl": "https://www.youtube.com/@extrahistory"
     },
     {
      "id": "immortality",
@@ -1163,7 +1204,8 @@
       "url": "https://piuli.app/voices/everyday-gifts/immortality.v1.m4a",
       "seconds": 13.6
      },
-     "code": "EG08"
+     "code": "EG08",
+     "channelUrl": "https://www.youtube.com/@airandspace"
     },
     {
      "id": "knowledge",
@@ -1194,7 +1236,8 @@
       "url": "https://piuli.app/voices/everyday-gifts/knowledge.v1.m4a",
       "seconds": 13.2
      },
-     "code": "EG09"
+     "code": "EG09",
+     "channelUrl": "https://www.youtube.com/@TEDEd"
     },
     {
      "id": "nourishment",
@@ -1226,7 +1269,8 @@
       "url": "https://piuli.app/voices/everyday-gifts/nourishment.v1.m4a",
       "seconds": 11.7
      },
-     "code": "EG10"
+     "code": "EG10",
+     "channelUrl": "https://www.youtube.com/@TEDEd"
     },
     {
      "id": "protection",
@@ -1259,7 +1303,8 @@
       "url": "https://piuli.app/voices/everyday-gifts/protection.v1.m4a",
       "seconds": 17.1
      },
-     "code": "EG11"
+     "code": "EG11",
+     "channelUrl": "https://www.youtube.com/@TEDEd"
     },
     {
      "id": "wings",
@@ -1289,7 +1334,8 @@
       "url": "https://piuli.app/voices/everyday-gifts/wings.v1.m4a",
       "seconds": 13.3
      },
-     "code": "EG12"
+     "code": "EG12",
+     "channelUrl": "https://www.youtube.com/@SabinCivil"
     }
    ],
    "quote": {
@@ -1335,7 +1381,9 @@
       "M6.2 5.5A9.8 9.8 0 0 1 17.8 5.5"
      ],
      "live": true,
-     "code": "HG01"
+     "code": "HG01",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@LiveAid"
     },
     {
      "id": "change",
@@ -1366,7 +1414,8 @@
       "M12 8l-1.8-3.5M12 8l1.8-3.5"
      ],
      "live": true,
-     "code": "HG02"
+     "code": "HG02",
+     "channelUrl": "https://www.youtube.com/@britishpathe"
     },
     {
      "id": "courage",
@@ -1391,7 +1440,9 @@
       "M12 21.5c-4.3 0-7-2.8-7-6.7 0-3.9 3.2-5.7 3.5-10.1 2.8 1.7 4.1 4.1 4.1 6.3 1.1-1 1.7-2.2 1.8-3.6 2.4 1.8 4.6 4.6 4.6 7.4 0 3.9-2.7 6.7-7 6.7z"
      ],
      "live": true,
-     "code": "HG03"
+     "code": "HG03",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@NelsonMandelaFoundation"
     },
     {
      "id": "creativity",
@@ -1418,7 +1469,9 @@
       "M10.8 11.4a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0-2.4 0"
      ],
      "live": true,
-     "code": "HG04"
+     "code": "HG04",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@SpaceX"
     },
     {
      "id": "curiosity",
@@ -1444,7 +1497,8 @@
       "M12 19.5v.01"
      ],
      "live": true,
-     "code": "HG05"
+     "code": "HG05",
+     "channelUrl": "https://www.youtube.com/@ABCNewsIndepth"
     },
     {
      "id": "dignity",
@@ -1470,7 +1524,8 @@
       "M7.5 21v-7.5a4.5 4.5 0 0 1 9 0V21"
      ],
      "live": true,
-     "code": "HG06"
+     "code": "HG06",
+     "channelUrl": "https://www.youtube.com/@BBCNews"
     },
     {
      "id": "discovery",
@@ -1496,7 +1551,8 @@
       "M15 15l5.5 5.5"
      ],
      "live": true,
-     "code": "HG07"
+     "code": "HG07",
+     "channelUrl": "https://www.youtube.com/@TEDEd"
     },
     {
      "id": "hope",
@@ -1523,7 +1579,8 @@
       "M6.2 16.4L4.3 15.9 M8.3 13.2L7.1 11.7 M12.0 12.0L12.0 10.0 M15.7 13.2L16.9 11.7 M17.8 16.4L19.7 15.9"
      ],
      "live": true,
-     "code": "HG08"
+     "code": "HG08",
+     "channelUrl": "https://www.youtube.com/@theterryfoxfoundation"
     },
     {
      "id": "love",
@@ -1548,7 +1605,8 @@
       "M12 9.8C10.6 6.2 7.4 5 5.4 6.4S3.4 11.6 5.9 14.3L12 20l6.1-5.7c2.5-2.7 2.5-6.5.5-7.9S13.4 6.2 12 9.8z"
      ],
      "live": true,
-     "code": "HG09"
+     "code": "HG09",
+     "channelUrl": "https://www.youtube.com/@60MinutesAU"
     },
     {
      "id": "mastery",
@@ -1573,7 +1631,8 @@
       "M3 20h5v-5h5v-5h5V5h3"
      ],
      "live": true,
-     "code": "HG10"
+     "code": "HG10",
+     "channelUrl": "https://www.youtube.com/@Nbclearn"
     },
     {
      "id": "perseverance",
@@ -1598,7 +1657,8 @@
       "M3 20l6-8 3 3 5-8 4 13z"
      ],
      "live": true,
-     "code": "HG11"
+     "code": "HG11",
+     "channelUrl": "https://www.youtube.com/@visionvideo"
     },
     {
      "id": "purpose",
@@ -1625,7 +1685,8 @@
       "M11 12a1 1 0 1 0 2 0a1 1 0 1 0-2 0"
      ],
      "live": true,
-     "code": "HG12"
+     "code": "HG12",
+     "channelUrl": "https://www.youtube.com/@stanford"
     }
    ],
    "quote": {
@@ -1634,6 +1695,437 @@
     "by": "Eliud Kipchoge"
    },
    "code": "HG"
+  },
+  {
+   "id": "c15v0",
+   "name": "Inner Wisdom",
+   "icon": "moon",
+   "status": "active",
+   "items": [
+    {
+     "id": "awareness",
+     "word": "Awareness",
+     "person": "Michael Singer",
+     "channel": "OWN",
+     "title": "How to Separate the Voice in Your Head from the Real You | SuperSoul Sunday | OWN",
+     "youtubeId": "3el1Kp7clsA",
+     "segments": [
+      {
+       "start": 0,
+       "end": 274
+      }
+     ],
+     "intro": "Awareness. A voice in our head talks all day, and we believe it. Author Michael Singer helps us step back.",
+     "quote": {
+      "text": "The unexamined life is not worth living.",
+      "by": "Socrates",
+      "source": "Plato, Apology"
+     },
+     "clue": "Author Michael Singer",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/inner-wisdom/awareness.v1.m4a",
+      "seconds": 11.2
+     },
+     "glyph": [
+      "M8 4.5h8a1 1 0 0 1 1 1V15H7V5.5a1 1 0 0 1 1-1z",
+      "M12 4.5V15M7 9.8h10",
+      "M5.5 16.5h13",
+      "M2.5 21h19"
+     ],
+     "code": "IW01",
+     "channelUrl": "https://www.youtube.com/@OWN"
+    },
+    {
+     "id": "dying",
+     "word": "Dying",
+     "person": "Wayne Dyer",
+     "channel": "John Cahill",
+     "title": "Dying to live, The Tao, Wayne Dyer & The Parrot",
+     "youtubeId": "xK1giGbGhy4",
+     "segments": [
+      {
+       "start": 0,
+       "end": 215
+      }
+     ],
+     "intro": "Dying. We fear death, yet live trapped in old habits. Author Wayne Dyer tells us a story of how to escape.",
+     "quote": {
+      "text": "Death is not the greatest loss in life. The greatest loss is what dies inside us while we live.",
+      "by": "Norman Cousins",
+      "source": "Attributed; original source unknown"
+     },
+     "clue": "Author Wayne Dyer",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/inner-wisdom/dying.v1.m4a",
+      "seconds": 12.2
+     },
+     "glyph": [
+      "M3.5 20.5Q7.5 8.5 20 4",
+      "M6.41 14.37A2.79 2.79 0 0 1 3.94 9.57A2.79 2.79 0 0 1 6.41 14.37z M6.41 14.37A2.79 2.79 0 0 1 11.80 14.63A2.79 2.79 0 0 1 6.41 14.37z M10.47 9.57A2.79 2.79 0 0 1 9.33 4.29A2.79 2.79 0 0 1 10.47 9.57z",
+      "M10.47 9.57A2.79 2.79 0 0 1 15.61 11.22A2.79 2.79 0 0 1 10.47 9.57z M15.78 5.86A2.79 2.79 0 0 1 15.96 0.47A2.79 2.79 0 0 1 15.78 5.86z"
+     ],
+     "code": "IW02",
+     "channelUrl": "https://www.youtube.com/@JohnCahillChapel"
+    },
+    {
+     "id": "empathy",
+     "word": "Empathy",
+     "person": "Brené Brown",
+     "channel": "Royal Society of Arts",
+     "title": "Brené Brown on Empathy",
+     "youtubeId": "1Evwgu369Jw",
+     "segments": [
+      {
+       "start": 8,
+       "end": 168
+      }
+     ],
+     "intro": "Empathy. When a friend shares their pain, we look for a silver lining. Researcher Brené Brown shows what truly helps.",
+     "quote": {
+      "text": "What is a weed? A plant whose virtues have not yet been discovered.",
+      "by": "Ralph Waldo Emerson",
+      "source": "\"Fortune of the Republic\", lecture, 1878"
+     },
+     "clue": "Researcher Brené Brown",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/inner-wisdom/empathy.v1.m4a",
+      "seconds": 10.9
+     },
+     "glyph": [
+      "M7 13.5a4 4 0 0 1-.4-8 5.5 5.5 0 0 1 10.6 1.2 3.4 3.4 0 0 1 .3 6.8z",
+      "M10.25 2.42H13.22M9.53 2.84H13.95M8.98 3.26H14.50M8.53 3.68H14.95M8.18 4.10H15.30M7.90 4.52H15.57M7.65 4.94H15.82M7.45 5.36H16.02M6.10 5.78H16.18M5.33 6.20H16.27M4.83 6.62H16.35M4.45 7.04H18.00M4.15 7.46H18.68M3.92 7.88H19.10M3.78 8.30H19.43M3.67 8.72H19.65M3.60 9.14H19.80M3.60 9.56H19.88M3.62 9.98H19.93M3.70 10.40H19.93M3.83 10.82H19.85M4.00 11.24H19.72M4.22 11.66H19.55M4.55 12.08H19.27",
+      "M4.97 12.50H18.93M5.55 12.92H18.40",
+      "M8.3 16l-1.3 3M12.3 16l-1.3 3M16.3 16l-1.3 3",
+      "M9.8 21.2h.01M13.8 21.2h.01M5.8 21.2h.01"
+     ],
+     "code": "IW03",
+     "channelUrl": "https://www.youtube.com/@theroyalsocietyofarts"
+    },
+    {
+     "id": "energy",
+     "word": "Energy",
+     "person": "Sadhguru",
+     "channel": "London Real",
+     "title": "Secrets to a Long Life: Why There Is an Importance to Managing Your Energy - Sadhguru",
+     "youtubeId": "nk3e2KOoYjs",
+     "segments": [
+      {
+       "start": 0,
+       "end": 160
+      }
+     ],
+     "intro": "Energy. What is life? Is it time… minutes, days, years? Jaggi Vasudev, Sadhguru, describes it in two simple measures.",
+     "quote": {
+      "text": "How we spend our days is, of course, how we spend our lives.",
+      "by": "Annie Dillard",
+      "source": "The Writing Life, 1989"
+     },
+     "clue": "Sadhguru Jaggi Vasudev",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/inner-wisdom/energy.v1.m4a",
+      "seconds": 14.8
+     },
+     "glyph": [
+      "M21.00 12.00A9 3.4 0 1 1 3.00 12.00A9 3.4 0 1 1 21.00 12.00z",
+      "M16.50 19.79A9 3.4 60 1 1 7.50 4.21A9 3.4 60 1 1 16.50 19.79z",
+      "M16.50 4.21A9 3.4 -60 1 1 7.50 19.79A9 3.4 -60 1 1 16.50 4.21z",
+      "M12 12h.01"
+     ],
+     "code": "IW04",
+     "channelUrl": "https://www.youtube.com/@LondonRealTV"
+    },
+    {
+     "id": "grace",
+     "word": "Grace",
+     "person": "Ram Dass",
+     "channel": "Baba Ram Dass",
+     "title": "Ram Dass - How To Keep Your Heart Open Through Hell?",
+     "youtubeId": "GjbQCKfp3Zc",
+     "segments": [
+      {
+       "start": 0,
+       "end": 183
+      }
+     ],
+     "intro": "Grace. When life turns cruel, our hearts close to protect us. Psychologist Ram Dass shares how to keep them open.",
+     "quote": {
+      "text": "Your pain is the breaking of the shell that encloses your understanding.",
+      "by": "Kahlil Gibran",
+      "source": "The Prophet, 1923 (\"On Pain\")"
+     },
+     "clue": "Psychologist Ram Dass",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/inner-wisdom/grace.v1.m4a",
+      "seconds": 12.5
+     },
+     "glyph": [
+      "M4 13.5c.5 3.7 3.6 5.6 8.3 5.6 4.6 0 7.7-2 8.2-5.3-2.2.9-4.4 1-6.7.4",
+      "M13.8 14.2C12 11.8 11 9.6 11 7.2c0-2 1.2-3.4 2.9-3.4 1.5 0 2.5 1 2.5 2.4",
+      "M16.4 6.2l2.1.8",
+      "M6.5 14.2c2.3.4 4.5 1.4 6 3",
+      "M2.5 21h19"
+     ],
+     "code": "IW05",
+     "channelUrl": "https://www.youtube.com/@BabaRamDassChannel"
+    },
+    {
+     "id": "happiness",
+     "word": "Happiness",
+     "person": "Matthieu Ricard",
+     "channel": "Study Buddhism",
+     "title": "The Simple Secret to Happiness | Matthieu Ricard",
+     "youtubeId": "qZfPgoodlfs",
+     "segments": [
+      {
+       "start": 0,
+       "end": 74
+      }
+     ],
+     "intro": "Happiness. We chase it in things and success, yet it slips away. Scientist Matthieu Ricard shares a simple secret.",
+     "quote": {
+      "text": "Very little is needed to make a happy life.",
+      "by": "Marcus Aurelius",
+      "source": "Meditations, Book 7"
+     },
+     "clue": "Scientist Matthieu Ricard",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/inner-wisdom/happiness.v1.m4a",
+      "seconds": 12.7
+     },
+     "glyph": [
+      "M5 11h11v4a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z",
+      "M16 12.3h1.5a2.1 2.1 0 0 1 0 4.2H16",
+      "M8 8c-.8-1 .8-2 0-3M11 8c-.8-1 .8-2 0-3M14 8c-.8-1 .8-2 0-3",
+      "M3.5 21.5h14"
+     ],
+     "code": "IW06",
+     "channelUrl": "https://www.youtube.com/@studybuddhism"
+    },
+    {
+     "id": "listen",
+     "word": "Listen",
+     "person": "Thich Nhat Hanh",
+     "channel": "OWN",
+     "title": "Thich Nhat Hanh on Compassionate Listening | SuperSoul Sunday | Oprah Winfrey Network",
+     "youtubeId": "lyUxYflkhzo",
+     "segments": [
+      {
+       "start": 0,
+       "end": 190.5
+      }
+     ],
+     "intro": "Listen. When someone we love is suffering, we rush to fix it or to answer. Teacher Thich Nhat Hanh offers another way.",
+     "quote": {
+      "text": "The reason why we have two ears and only one mouth is that we may listen the more and talk the less.",
+      "by": "Zeno of Citium",
+      "source": "Diogenes Laertius, Lives of the Eminent Philosophers, Book VII (Hicks translation)"
+     },
+     "clue": "Teacher Thich Nhat Hanh",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/inner-wisdom/listen.v1.m4a",
+      "seconds": 12.9
+     },
+     "glyph": [
+      "M16.5 19.5s-6-3.9-6-8.2a3.2 3.2 0 0 1 6-1.5 3.2 3.2 0 0 1 6 1.5c0 4.3-6 8.2-6 8.2z",
+      "M3.2 9.9a3 3 0 0 1 0 4.2",
+      "M6.3 7.4a7.3 7.3 0 0 1 0 9.2"
+     ],
+     "code": "IW07",
+     "channelUrl": "https://www.youtube.com/@OWN"
+    },
+    {
+     "id": "mindfulness",
+     "word": "Mindfulness",
+     "person": "Jon Kabat-Zinn",
+     "channel": "MasterClass",
+     "title": "5-minute Guided Meditation with Jon Kabat-Zinn | MasterClass",
+     "youtubeId": "7WnZisfYMsE",
+     "segments": [
+      {
+       "start": 0,
+       "end": 304
+      }
+     ],
+     "intro": "Mindfulness. Our days run on autopilot, and we rarely stop to breathe. Scientist Jon Kabat-Zinn guides us for five minutes.",
+     "quote": {
+      "text": "My experience is what I agree to attend to.",
+      "by": "William James",
+      "source": "The Principles of Psychology, 1890"
+     },
+     "clue": "Scientist Jon Kabat-Zinn",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/inner-wisdom/mindfulness.v1.m4a",
+      "seconds": 14.2
+     },
+     "glyph": [
+      "M3 20.8h18",
+      "M14.30 18.9a2.3 1.2 0 1 1-4.60 0 2.3 1.2 0 1 1 4.60 0z",
+      "M17.00 15.4a5 1.9 0 1 1-10.00 0 5 1.9 0 1 1 10.00 0z",
+      "M15.60 11.6a3.6 1.6 0 1 1-7.20 0 3.6 1.6 0 1 1 7.20 0z",
+      "M14.10 8.4a2.1 1.2 0 1 1-4.20 0 2.1 1.2 0 1 1 4.20 0z"
+     ],
+     "code": "IW08",
+     "channelUrl": "https://www.youtube.com/@masterclass"
+    },
+    {
+     "id": "now",
+     "word": "Now",
+     "person": "Eckhart Tolle",
+     "channel": "Huberman Lab Clips",
+     "title": "Simple Practice to Quiet Your Mind | Eckhart Tolle & Dr. Andrew Huberman",
+     "youtubeId": "eAsPoar-GX8",
+     "segments": [
+      {
+       "start": 0,
+       "end": 282
+      }
+     ],
+     "intro": "Now. Life unfolds one moment at a time, but we rarely live in this one. Author Eckhart Tolle shows a simple way.",
+     "quote": {
+      "text": "Remember then: there is only one time that is important — Now! It is the most important time because it is the only time when we have any power.",
+      "by": "Leo Tolstoy",
+      "source": "Three Questions, 1903 (Maude translation)"
+     },
+     "clue": "Author Eckhart Tolle",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/inner-wisdom/now.v1.m4a",
+      "seconds": 14.3
+     },
+     "glyph": [
+      "M12 21.5s-6.5-6.3-6.5-11.5a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11.5-6.5 11.5z",
+      "M14.3 10a2.3 2.3 0 1 1-4.6 0 2.3 2.3 0 1 1 4.6 0z"
+     ],
+     "code": "IW09",
+     "channelUrl": "https://www.youtube.com/@HubermanLabClips"
+    },
+    {
+     "id": "own-path",
+     "word": "Own path",
+     "person": "Gabor Maté",
+     "channel": "Phil Borges (Crazywise)",
+     "title": "Gabor Maté – Authenticity vs. Attachment",
+     "youtubeId": "l3bynimi8HQ",
+     "segments": [
+      {
+       "start": 0,
+       "end": 253.9
+      }
+     ],
+     "intro": "Own path. As children, we choose love over being ourselves. Breaking free is one of life's hardest changes. Physician Gabor Maté explains.",
+     "quote": {
+      "text": "I wish I'd had the courage to live a life true to myself, not the life others expected of me.",
+      "by": "Bronnie Ware",
+      "source": "The Top Five Regrets of the Dying, 2011"
+     },
+     "clue": "Physician Gabor Maté",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/inner-wisdom/own-path.v1.m4a",
+      "seconds": 16.6
+     },
+     "glyph": [
+      "M6 4h12l-1.6 16.5H7.6z",
+      "M10.2 4l.9 2.6-1.3 2.8 1.6 3.1-.9 3.3"
+     ],
+     "code": "IW10",
+     "channelUrl": "https://www.youtube.com/@CrazywiseFilm"
+    },
+    {
+     "id": "rainbow",
+     "word": "Rainbow",
+     "person": "Maya Angelou",
+     "channel": "OWN",
+     "title": "Dr. Maya Angelou: Try to Be a Rainbow in Somebody Else's Cloud | SuperSoul Sunday | OWN",
+     "youtubeId": "bUYhsrrZUuc",
+     "segments": [
+      {
+       "start": 0,
+       "end": 99
+      }
+     ],
+     "intro": "Rainbow. Hard days come to everyone, and we wait for someone to lift us. Poet Maya Angelou asks us to be that someone.",
+     "quote": {
+      "text": "My heart leaps up when I behold / A rainbow in the sky.",
+      "by": "William Wordsworth",
+      "source": "\"My Heart Leaps Up\", 1802"
+     },
+     "clue": "Poet Maya Angelou",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/inner-wisdom/rainbow.v1.m4a",
+      "seconds": 13.3
+     },
+     "glyph": [
+      "M21.50 15.08A9 9 0 0 0 4.93 10.12",
+      "M18.67 15.63A6.2 6.2 0 0 0 8.12 10.62",
+      "M1.8 16.6a2.1 2.1 0 0 1 .8-4.1 3.2 3.2 0 0 1 6.1.4 1.9 1.9 0 0 1 .3 3.7z",
+      "M15.6 21.5L20.3 12.5l4.2 9",
+      "M12.6 21.5L15.9 16.2L17.27 18.32",
+      "M1 21.5h23"
+     ],
+     "code": "IW11",
+     "channelUrl": "https://www.youtube.com/@OWN"
+    },
+    {
+     "id": "waking-up",
+     "word": "Waking up",
+     "person": "Alan Watts",
+     "channel": "T&H - Inspiration & Motivation",
+     "title": "The Real You - Alan Watts",
+     "youtubeId": "mMRrCYPxD0I",
+     "segments": [
+      {
+       "start": 0,
+       "end": 223
+      }
+     ],
+     "intro": "Waking up. We often feel small and separate, a 'poor little me.' Philosopher Alan Watts sees something much bigger.",
+     "quote": {
+      "text": "Only that day dawns to which we are awake.",
+      "by": "Henry David Thoreau",
+      "source": "Walden, 1854"
+     },
+     "clue": "Philosopher Alan Watts",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/inner-wisdom/waking-up.v1.m4a",
+      "seconds": 12.2
+     },
+     "glyph": [
+      "M2.5 14.5Q12 9.5 21.5 14.5",
+      "M2.5 14.5Q12 20.5 21.5 14.5",
+      "M9.4 12.3a2.8 2.8 0 1 0 5.2 0",
+      "M12 13.6h.01",
+      "M12 7.2V4M7.2 8.4 5.6 5.8M16.8 8.4l1.6-2.6M3.6 10.6 1.8 9.2M20.4 10.6l1.8-1.4"
+     ],
+     "code": "IW12",
+     "channelUrl": "https://www.youtube.com/@tradgedyandhope"
+    }
+   ],
+   "tagline": "Twelve ideas to explore who we are.",
+   "intro": "Inner Wisdom. For almost four hundred years, many of us have believed: I think, therefore I am. But is the thinking mind all we are? Writers, teachers, and many others invite us to look deeper… Here are twelve ideas to explore who we are.",
+   "introAudio": {
+    "url": "https://piuli.app/voices/inner-wisdom/welcome.v1.m4a",
+    "seconds": 26.4
+   },
+   "quote": {
+    "text": "Know thyself.",
+    "by": "Ancient Greek maxim",
+    "source": "Temple of Apollo at Delphi"
+   },
+   "glyph": [
+    "M20.5 13.3A8.6 8.6 0 1 1 10.7 3.5a6.7 6.7 0 0 0 9.8 9.8z"
+   ],
+   "code": "IW"
   },
   {
    "id": "c16v0",
@@ -1658,7 +2150,7 @@
      "quote": {
       "text": "When we take people merely as they are, we make them worse; when we treat them as if they were what they should be, we improve them as far as they can be improved.",
       "by": "Goethe",
-      "source": "Wilhelm Meister's Apprenticeship (Carlyle translation, 1824)"
+      "source": "Wilhelm Meister's Apprenticeship, 1795–96 (tr. Carlyle)"
      },
      "clue": "Psychiatrist Viktor Frankl",
      "live": true,
@@ -1673,7 +2165,8 @@
       "M3.5 10h17",
       "M3.50 6h.01M5.62 6h.01M7.75 6h.01M9.88 6h.01M12.00 6h.01M14.12 6h.01M16.25 6h.01M18.38 6h.01M20.50 6h.01"
      ],
-     "code": "MS01"
+     "code": "MS01",
+     "channelUrl": "https://www.youtube.com/@yecto"
     },
     {
      "id": "enough",
@@ -1704,7 +2197,8 @@
       "M20.50 15.52L15.52 20.50L8.48 20.50L3.50 15.52L3.50 8.48L8.48 3.50L15.52 3.50L20.50 8.48Z",
       "M6.6 11.2h10.8v1.6H6.6zM6.6 12h10.8"
      ],
-     "code": "MS02"
+     "code": "MS02",
+     "channelUrl": "https://www.youtube.com/@JimRohnReal"
     },
     {
      "id": "fall-forward",
@@ -1740,7 +2234,8 @@
       "M23.00 13.32a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 1 1 2.4 0zM21.80 13.32h.01",
       "M1 22.2h22"
      ],
-     "code": "MS03"
+     "code": "MS03",
+     "channelUrl": "https://www.youtube.com/@Vidbi"
     },
     {
      "id": "influence",
@@ -1772,7 +2267,8 @@
       "M6.6 19.5l4.90 -8.26",
       "M12.6 19.5V9.90M16.9 19.5V9.90M21.2 19.5V9.90"
      ],
-     "code": "MS04"
+     "code": "MS04",
+     "channelUrl": "https://www.youtube.com/@SCVHA"
     },
     {
      "id": "little-things",
@@ -1810,7 +2306,8 @@
       "M5.5 8.5h2.6a1 1 0 0 1 1 1v2H4.5v-2a1 1 0 0 1 1-1z",
       "M10.5 10.1h10.5v1.4"
      ],
-     "code": "MS05"
+     "code": "MS05",
+     "channelUrl": "https://www.youtube.com/@natewyliestudios"
     },
     {
      "id": "no-regrets",
@@ -1842,7 +2339,8 @@
       "M12 16.5v-4L8.9 9M12 12.5L15.1 9",
       "M8.87 10.30L8.9 9L10.19 9.12M13.81 9.12L15.1 9L15.13 10.30"
      ],
-     "code": "MS06"
+     "code": "MS06",
+     "channelUrl": "https://www.youtube.com/@mickythompson"
     },
     {
      "id": "not-yet",
@@ -1873,7 +2371,8 @@
       "M12 4A8 8 0 1 1 5.07 8.00",
       "M6.86 5.87h.01M9.26 4.48h.01"
      ],
-     "code": "MS07"
+     "code": "MS07",
+     "channelUrl": "https://www.youtube.com/@TED"
     },
     {
      "id": "paradox",
@@ -1892,7 +2391,7 @@
      "quote": {
       "text": "The height charms us, the steps to it do not; with the summit in our eye, we love to walk along the plain.",
       "by": "Goethe",
-      "source": "Wilhelm Meister's Apprenticeship (Carlyle translation, 1824)"
+      "source": "Wilhelm Meister's Apprenticeship, 1795–96 (tr. Carlyle)"
      },
      "clue": "Author Jeff Olson",
      "live": true,
@@ -1907,7 +2406,8 @@
       "M14.5 3.2v3.6M12.7 5h3.6",
       "M12.7 19h3.6"
      ],
-     "code": "MS08"
+     "code": "MS08",
+     "channelUrl": "https://www.youtube.com/@FightMediocrity"
     },
     {
      "id": "question",
@@ -1926,7 +2426,7 @@
      "quote": {
       "text": "The important thing is not to stop questioning. Curiosity has its own reason for existing.",
       "by": "Albert Einstein",
-      "source": "LIFE magazine, May 2, 1955"
+      "source": "quoted in LIFE magazine, 1955"
      },
      "clue": "Author Simon Sinek",
      "live": true,
@@ -1939,7 +2439,8 @@
       "M10.5 8.4a1.6 1.6 0 1 1 2.2 1.5c-.45.2-.7.55-.7 1v.3",
       "M12 13.2h.01"
      ],
-     "code": "MS09"
+     "code": "MS09",
+     "channelUrl": "https://www.youtube.com/@SimonSinek"
     },
     {
      "id": "stamina",
@@ -1971,7 +2472,8 @@
       "M21.5 10.8v2.4",
       "M5.5 10.4h11a.6 .6 0 0 1 .6.6v2a.6 .6 0 0 1-.6.6h-11a.6 .6 0 0 1-.6-.6v-2a.6 .6 0 0 1 .6-.6zM5.7 11.4h10.6M5.7 12.6h10.6"
      ],
-     "code": "MS10"
+     "code": "MS10",
+     "channelUrl": "https://www.youtube.com/@TED"
     },
     {
      "id": "talent",
@@ -2003,7 +2505,8 @@
       "M3 10h18",
       "M9.5 5L8 10l4 10M14.5 5l1.5 5-4 10"
      ],
-     "code": "MS11"
+     "code": "MS11",
+     "channelUrl": "https://www.youtube.com/@TED"
     },
     {
      "id": "today",
@@ -2037,7 +2540,8 @@
       "M7.5 12.4h.01M12 12.4h.01M16.5 12.4h.01M7.5 15.7h.01M12 15.7h.01M7.5 19.0h.01M12 19.0h.01M16.5 19.0h.01",
       "M17.8 15.7a1.3 1.3 0 1 1-2.6 0 1.3 1.3 0 1 1 2.6 0z"
      ],
-     "code": "MS12"
+     "code": "MS12",
+     "channelUrl": "https://www.youtube.com/@TED"
     }
    ],
    "tagline": "Twelve ideas to change how we act.",
@@ -2092,7 +2596,8 @@
       "M12 16.6s-3.4-2-3.4-4.6a1.9 1.9 0 0 1 3.4-1.2 1.9 1.9 0 0 1 3.4 1.2c0 2.6-3.4 4.6-3.4 4.6z"
      ],
      "live": true,
-     "code": "MG01"
+     "code": "MG01",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "daring",
@@ -2118,7 +2623,8 @@
       "M 15.39 1.73 L 6.65 12.80 L 10.84 13.93 L 8.01 22.11 L 16.75 11.04 L 12.56 9.91 Z"
      ],
      "live": true,
-     "code": "MG02"
+     "code": "MG02",
+     "channelUrl": "https://www.youtube.com/@CBC"
     },
     {
      "id": "fair-play",
@@ -2148,7 +2654,9 @@
       "M19 7l-3 6h6zM16 13a3 3 0 0 0 6 0"
      ],
      "live": true,
-     "code": "MG03"
+     "code": "MG03",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "family",
@@ -2179,7 +2687,9 @@
       "M10.5 20v-2.5a1.5 1.5 0 0 1 3 0V20"
      ],
      "live": true,
-     "code": "MG04"
+     "code": "MG04",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "grit",
@@ -2206,7 +2716,8 @@
       "M17.5 7H21v3.5"
      ],
      "live": true,
-     "code": "MG05"
+     "code": "MG05",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "humanity",
@@ -2235,7 +2746,8 @@
       "M12 4.5v15"
      ],
      "live": true,
-     "code": "MG06"
+     "code": "MG06",
+     "channelUrl": "https://www.youtube.com/@HISTORY"
     },
     {
      "id": "opportunity",
@@ -2264,7 +2776,8 @@
       "M19.3 12h.01"
      ],
      "live": true,
-     "code": "MG07"
+     "code": "MG07",
+     "channelUrl": "https://www.youtube.com/@paralympics"
     },
     {
      "id": "possibility",
@@ -2293,7 +2806,8 @@
       "M20.6 1.6l.5 1.4 1.4.5-1.4.5-.5 1.4-.5-1.4-1.4-.5 1.4-.5z"
      ],
      "live": true,
-     "code": "MG08"
+     "code": "MG08",
+     "channelUrl": "https://www.youtube.com/@paralympics"
     },
     {
      "id": "resilience",
@@ -2320,7 +2834,8 @@
       "M10 10l1.5 3-2 2.5 1 3.5"
      ],
      "live": true,
-     "code": "MG09"
+     "code": "MG09",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "sharing",
@@ -2347,7 +2862,9 @@
       "M12 3.5v2.5M12 8.5v2.5M12 13v2.5M12 17.5v2.5"
      ],
      "live": true,
-     "code": "MG10"
+     "code": "MG10",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@Olympics"
     },
     {
      "id": "trust",
@@ -2375,7 +2892,8 @@
       "M14.10 12.00A3.9 2.7 0 1 0 21.90 12.00A3.9 2.7 0 1 0 14.10 12.00Z"
      ],
      "live": true,
-     "code": "MG11"
+     "code": "MG11",
+     "channelUrl": "https://www.youtube.com/@RioOlympics-mc6cf"
     },
     {
      "id": "vision",
@@ -2402,7 +2920,9 @@
       "M9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0"
      ],
      "live": true,
-     "code": "MG12"
+     "code": "MG12",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@sothebys"
     }
    ],
    "quote": {
@@ -2456,7 +2976,8 @@
       "url": "https://piuli.app/voices/quiet-heroes/bravery.v1.m4a",
       "seconds": 18.4
      },
-     "code": "QH01"
+     "code": "QH01",
+     "channelUrl": "https://www.youtube.com/@TEDEd"
     },
     {
      "id": "compassion",
@@ -2491,7 +3012,8 @@
       "url": "https://piuli.app/voices/quiet-heroes/compassion.v1.m4a",
       "seconds": 14.8
      },
-     "code": "QH02"
+     "code": "QH02",
+     "channelUrl": "https://www.youtube.com/@VICE"
     },
     {
      "id": "conscience",
@@ -2526,7 +3048,8 @@
       "seconds": 16.3
      },
      "contentNote": true,
-     "code": "QH03"
+     "code": "QH03",
+     "channelUrl": "https://www.youtube.com/@BBCNews"
     },
     {
      "id": "dedication",
@@ -2547,7 +3070,7 @@
       "by": "Ralph Marston",
       "source": "The Daily Motivator, “You can control you”, 2017"
      },
-     "clue": "Muruganantham",
+     "clue": "Arunachalam Muruganantham",
      "glyph": [
       "M9.5 3h5",
       "M10.5 3v6L5 19.2A1.2 1.2 0 0 0 6 21h12a1.2 1.2 0 0 0 1-1.8L13.5 9V3",
@@ -2560,7 +3083,8 @@
       "url": "https://piuli.app/voices/quiet-heroes/dedication.v1.m4a",
       "seconds": 15.1
      },
-     "code": "QH04"
+     "code": "QH04",
+     "channelUrl": "https://www.youtube.com/@aljazeeraenglish"
     },
     {
      "id": "empowerment",
@@ -2593,7 +3117,8 @@
       "url": "https://piuli.app/voices/quiet-heroes/empowerment.v1.m4a",
       "seconds": 15.7
      },
-     "code": "QH05"
+     "code": "QH05",
+     "channelUrl": "https://www.youtube.com/@MuhammadYunus"
     },
     {
      "id": "ingenuity",
@@ -2630,7 +3155,8 @@
       "url": "https://piuli.app/voices/quiet-heroes/ingenuity.v1.m4a",
       "seconds": 14.9
      },
-     "code": "QH06"
+     "code": "QH06",
+     "channelUrl": "https://www.youtube.com/@TED"
     },
     {
      "id": "initiative",
@@ -2663,7 +3189,8 @@
       "url": "https://piuli.app/voices/quiet-heroes/initiative.v1.m4a",
       "seconds": 15.8
      },
-     "code": "QH07"
+     "code": "QH07",
+     "channelUrl": "https://www.youtube.com/@Menemshafilms"
     },
     {
      "id": "peace",
@@ -2697,7 +3224,8 @@
       "url": "https://piuli.app/voices/quiet-heroes/peace.v1.m4a",
       "seconds": 14.0
      },
-     "code": "QH08"
+     "code": "QH08",
+     "channelUrl": "https://www.youtube.com/@dogwoof"
     },
     {
      "id": "respect",
@@ -2730,7 +3258,8 @@
       "url": "https://piuli.app/voices/quiet-heroes/respect.v1.m4a",
       "seconds": 14.0
      },
-     "code": "QH09"
+     "code": "QH09",
+     "channelUrl": "https://www.youtube.com/@TED"
     },
     {
      "id": "stewardship",
@@ -2767,7 +3296,8 @@
       "url": "https://piuli.app/voices/quiet-heroes/stewardship.v1.m4a",
       "seconds": 14.5
      },
-     "code": "QH10"
+     "code": "QH10",
+     "channelUrl": "https://www.youtube.com/@Ecosia"
     },
     {
      "id": "willpower",
@@ -2801,7 +3331,8 @@
       "url": "https://piuli.app/voices/quiet-heroes/willpower.v1.m4a",
       "seconds": 15.2
      },
-     "code": "QH11"
+     "code": "QH11",
+     "channelUrl": "https://www.youtube.com/@lingportal"
     },
     {
      "id": "zeal",
@@ -2835,7 +3366,8 @@
       "url": "https://piuli.app/voices/quiet-heroes/zeal.v1.m4a",
       "seconds": 13.0
      },
-     "code": "QH12"
+     "code": "QH12",
+     "channelUrl": "https://www.youtube.com/@williamdmcmaster6828"
     }
    ],
    "quote": {
@@ -2883,7 +3415,8 @@
       "seconds": 12.4
      },
      "clue": "Try or do",
-     "code": "TS01"
+     "code": "TS01",
+     "channelUrl": "https://www.youtube.com/@piuliapp"
     },
     {
      "id": "choice",
@@ -2919,7 +3452,8 @@
       "url": "https://piuli.app/voices/twelve-seeds/choice.v3.m4a",
       "seconds": 13.5
      },
-     "code": "TS02"
+     "code": "TS02",
+     "channelUrl": "https://www.youtube.com/@AnasaziFoundation"
     },
     {
      "id": "determination",
@@ -2951,7 +3485,8 @@
       "url": "https://piuli.app/voices/twelve-seeds/determination.v3.m4a",
       "seconds": 14.7
      },
-     "code": "TS03"
+     "code": "TS03",
+     "channelUrl": "https://www.youtube.com/@NatGeoAnimals"
     },
     {
      "id": "freedom",
@@ -2983,7 +3518,8 @@
       "seconds": 12.1
      },
      "clue": "Family's only cow",
-     "code": "TS04"
+     "code": "TS04",
+     "channelUrl": "https://www.youtube.com/@piuliapp"
     },
     {
      "id": "leadership",
@@ -3017,7 +3553,8 @@
       "url": "https://piuli.app/voices/twelve-seeds/leadership.v3.m4a",
       "seconds": 12.2
      },
-     "code": "TS05"
+     "code": "TS05",
+     "channelUrl": "https://www.youtube.com/@Seeker"
     },
     {
      "id": "leap",
@@ -3051,7 +3588,9 @@
       "url": "https://piuli.app/voices/twelve-seeds/leap.v3.m4a",
       "seconds": 14.1
      },
-     "code": "TS06"
+     "code": "TS06",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@NatGeo"
     },
     {
      "id": "legacy",
@@ -3082,7 +3621,8 @@
       "url": "https://piuli.app/voices/twelve-seeds/legacy.v3.m4a",
       "seconds": 10.2
      },
-     "code": "TS07"
+     "code": "TS07",
+     "channelUrl": "https://www.youtube.com/@NatGeo"
     },
     {
      "id": "letting-go",
@@ -3117,7 +3657,8 @@
       "seconds": 14.3
      },
      "clue": "Carrying the past",
-     "code": "TS08"
+     "code": "TS08",
+     "channelUrl": "https://www.youtube.com/@piuliapp"
     },
     {
      "id": "patience",
@@ -3151,7 +3692,8 @@
       "seconds": 13.3
      },
      "clue": "Earth's largest grass",
-     "code": "TS09"
+     "code": "TS09",
+     "channelUrl": "https://www.youtube.com/@piuliapp"
     },
     {
      "id": "perspective",
@@ -3183,7 +3725,8 @@
       "url": "https://piuli.app/voices/twelve-seeds/perspective.v3.m4a",
       "seconds": 14.5
      },
-     "code": "TS10"
+     "code": "TS10",
+     "channelUrl": "https://www.youtube.com/@AfterSkool"
     },
     {
      "id": "responsibility",
@@ -3213,7 +3756,8 @@
       "url": "https://piuli.app/voices/twelve-seeds/responsibility.v3.m4a",
       "seconds": 14.2
      },
-     "code": "TS11"
+     "code": "TS11",
+     "channelUrl": "https://www.youtube.com/@getdirty2009dirtthemovie"
     },
     {
      "id": "solidarity",
@@ -3246,7 +3790,9 @@
       "url": "https://piuli.app/voices/twelve-seeds/unity.v1.m4a",
       "seconds": 13.7
      },
-     "code": "TS12"
+     "code": "TS12",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@naturepbs"
     }
    ],
    "introAudio": {
@@ -3297,7 +3843,8 @@
       "url": "https://piuli.app/voices/upbeat-world/adventure.v3.m4a",
       "seconds": 10.6
      },
-     "code": "UW01"
+     "code": "UW01",
+     "channelUrl": "https://www.youtube.com/@MenAtWorkVEVO"
     },
     {
      "id": "brotherhood",
@@ -3331,7 +3878,9 @@
       "url": "https://piuli.app/voices/upbeat-world/brotherhood.v3.m4a",
       "seconds": 12.6
      },
-     "code": "UW02"
+     "code": "UW02",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@bancosabadell"
     },
     {
      "id": "celebration",
@@ -3364,7 +3913,9 @@
       "url": "https://piuli.app/voices/upbeat-world/celebration.v3.m4a",
       "seconds": 13.7
      },
-     "code": "UW03"
+     "code": "UW03",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@NobelPeacePrizeConcert"
     },
     {
      "id": "colour",
@@ -3396,7 +3947,8 @@
       "url": "https://piuli.app/voices/upbeat-world/colour.v3.m4a",
       "seconds": 11.3
      },
-     "code": "UW04"
+     "code": "UW04",
+     "channelUrl": "https://www.youtube.com/@KissDanielVEVO"
     },
     {
      "id": "life",
@@ -3431,7 +3983,8 @@
       "url": "https://piuli.app/voices/upbeat-world/life.v3.m4a",
       "seconds": 12.7
      },
-     "code": "UW05"
+     "code": "UW05",
+     "channelUrl": "https://www.youtube.com/@marcanthonyVEVO"
     },
     {
      "id": "light",
@@ -3464,7 +4017,8 @@
       "url": "https://piuli.app/voices/upbeat-world/light.v3.m4a",
       "seconds": 10.8
      },
-     "code": "UW06"
+     "code": "UW06",
+     "channelUrl": "https://www.youtube.com/@coldplay"
     },
     {
      "id": "oneness",
@@ -3494,7 +4048,8 @@
       "url": "https://piuli.app/voices/upbeat-world/oneness.v3.m4a",
       "seconds": 13.4
      },
-     "code": "UW07"
+     "code": "UW07",
+     "channelUrl": "https://www.youtube.com/@BobMarleyVEVO"
     },
     {
      "id": "play",
@@ -3528,7 +4083,9 @@
       "url": "https://piuli.app/voices/upbeat-world/play.v3.m4a",
       "seconds": 12.1
      },
-     "code": "UW08"
+     "code": "UW08",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@officialpsy"
     },
     {
      "id": "rhythm",
@@ -3559,7 +4116,8 @@
       "url": "https://piuli.app/voices/upbeat-world/rhythm.v3.m4a",
       "seconds": 15.5
      },
-     "code": "UW09"
+     "code": "UW09",
+     "channelUrl": "https://www.youtube.com/@NorthSeaJazzArchive"
     },
     {
      "id": "rise",
@@ -3591,7 +4149,8 @@
       "url": "https://piuli.app/voices/upbeat-world/rise.v3.m4a",
       "seconds": 9.8
      },
-     "code": "UW10"
+     "code": "UW10",
+     "channelUrl": "https://www.youtube.com/@KnaanVEVO"
     },
     {
      "id": "smile",
@@ -3623,7 +4182,8 @@
       "url": "https://piuli.app/voices/upbeat-world/smile.v3.m4a",
       "seconds": 10.6
      },
-     "code": "UW11"
+     "code": "UW11",
+     "channelUrl": "https://www.youtube.com/@PharrellWilliamsVEVO"
     },
     {
      "id": "triumph",
@@ -3655,7 +4215,9 @@
       "url": "https://piuli.app/voices/upbeat-world/triumph.v3.m4a",
       "seconds": 11.3
      },
-     "code": "UW12"
+     "code": "UW12",
+     "cc": "none",
+     "channelUrl": "https://www.youtube.com/@Queen"
     }
    ],
    "introAudio": {
@@ -3673,13 +4235,6 @@
    "id": "c13v0",
    "name": "Acts of Kindness",
    "icon": "hands",
-   "status": "coming",
-   "items": []
-  },
-  {
-   "id": "c15v0",
-   "name": "Inner Wisdom",
-   "icon": "moon",
    "status": "coming",
    "items": []
   }
