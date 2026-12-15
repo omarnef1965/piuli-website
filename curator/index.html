@@ -60,7 +60,7 @@ main{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:calc(100v
 </head>
 <body>
 <header>
-<h1>Piuli curator <span style="font-weight:400;font-size:13px;color:#cfd3ea">v4</span></h1>
+<h1>Piuli curator <span style="font-weight:400;font-size:13px;color:#cfd3ea">v4.1</span></h1>
 <button class="tab on" id="tWork">Work list</button>
 <button class="tab" id="tAdd">+ Add new video</button>
 <span class="sp"></span>
@@ -210,11 +210,12 @@ document.addEventListener('input',e=>{if(/^[se][01]$/.test(e.target.id)){check()
 const ct=()=>ready&&P.getCurrentTime?r1(P.getCurrentTime()):0;
 let mode=null; // {f:'s0'|'e0'...}
 function btnLabels(){['s','e'].forEach(k=>[0,1].forEach(i=>{const b=$((k==='s'?'cs':'ce')+i);if(b)b.textContent=(mode&&mode.f===k+i)?'Tap = set here':(k==='s'?'Check start':'Check end')}))}
-function stopCheck(){if(chkT){clearInterval(chkT);chkT=null}mode=null;btnLabels();if(ready&&P.setPlaybackRate)P.setPlaybackRate(1)}
+function softStop(){if(!ready)return;try{P.mute()}catch(e){}P.pauseVideo();setTimeout(()=>{try{P.setPlaybackRate(1);P.unMute()}catch(e){}},400)}
+function stopCheck(){if(chkT){clearInterval(chkT);chkT=null}mode=null;btnLabels()}
 function playRange(from,to,rate,f){
  if(!ready||!cur)return;stopCheck();
- P.setPlaybackRate(rate);P.seekTo(Math.max(0,from),true);P.playVideo();mode=f?{f}:null;btnLabels();
- chkT=setInterval(()=>{const t=P.getCurrentTime();if(t>=to-0.03){P.pauseVideo();stopCheck()}},25);
+ try{P.unMute()}catch(e){}P.setPlaybackRate(rate);P.seekTo(Math.max(0,from),true);P.playVideo();mode=f?{f}:null;btnLabels();
+ chkT=setInterval(()=>{const t=P.getCurrentTime();if(t>=to-0.03){softStop();stopCheck()}},25);
 }
 const lead=id=>{const v=+$(id).value;return isNaN(v)?1:Math.min(5,Math.max(0.5,v))};
 function runCheck(k,i){
@@ -225,7 +226,7 @@ function runCheck(k,i){
 }
 function toggleCheck(k,i){
  const f=k+i;
- if(mode&&mode.f===f&&ready&&P.getPlayerState()===1){const t=ct();P.pauseVideo();stopCheck();$(f).value=fmt(t);lastF=f;check();$('saved').textContent='';return}
+ if(mode&&mode.f===f&&ready&&P.getPlayerState()===1){const t=ct();softStop();stopCheck();$(f).value=fmt(t);lastF=f;check();$('saved').textContent='';return}
  runCheck(k,i);
 }
 let lastF='e0';
@@ -242,8 +243,8 @@ $('parts').addEventListener('click',e=>{
 });
 function nudge(f,dd){const v=val(f);const base=v==null?ct():v;$(f).value=fmt(Math.max(0,r1(base+dd)));check();$('saved').textContent='';lastF=f;runCheck(f[0],+f[1])}
 $('bAll').onclick=()=>{const{out}=readSegs();if(!out.length||!ready)return;stopCheck();let k=0;P.seekTo(out[0][0],true);P.playVideo();
- chkT=setInterval(()=>{const t=P.getCurrentTime();if(t>=out[k][1]-0.03){k++;if(k<out.length)P.seekTo(out[k][0],true);else{P.pauseVideo();stopCheck()}}},25)};
-$('bPlay').onclick=()=>{if(!ready)return;stopCheck();P.getPlayerState()===1?P.pauseVideo():P.playVideo()};
+ chkT=setInterval(()=>{const t=P.getCurrentTime();if(t>=out[k][1]-0.03){k++;if(k<out.length)P.seekTo(out[k][0],true);else{softStop();stopCheck()}}},25)};
+$('bPlay').onclick=()=>{if(!ready)return;stopCheck();if(P.getPlayerState()===1)softStop();else{try{P.setPlaybackRate(1);P.unMute()}catch(e){}P.playVideo()}};
 document.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>jump(+b.dataset.j));
 function jump(d){if(!ready)return;stopCheck();P.seekTo(Math.max(0,ct()+d),true)}
 
