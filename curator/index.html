@@ -60,7 +60,7 @@ main{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:calc(100v
 </head>
 <body>
 <header>
-<h1>Piuli curator <span style="font-weight:400;font-size:13px;color:#cfd3ea">v3</span></h1>
+<h1>Piuli curator <span style="font-weight:400;font-size:13px;color:#cfd3ea">v4</span></h1>
 <button class="tab on" id="tWork">Work list</button>
 <button class="tab" id="tAdd">+ Add new video</button>
 <span class="sp"></span>
@@ -94,9 +94,8 @@ main{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:calc(100v
 <span id="now">0:00.0</span>
 <span style="flex:1"></span>
 <label>Speed <select id="spd"><option value="0.25">¼×</option><option value="0.5" selected>½×</option><option value="1">1×</option></select></label>
-<label>Start lead-in <input type="number" id="leadS" min="0" max="10" step="0.5" value="0" style="width:64px"> s</label>
-<label>End lead-in <input type="number" id="leadE" min="0" max="10" step="0.5" value="2" style="width:64px"> s</label>
-<label><input type="checkbox" id="after"> +1 s after</label>
+<label>Start check <input type="number" id="lenS" min="0.5" max="5" step="0.5" value="1" style="width:64px"> s after Start</label>
+<label>End check <input type="number" id="lenE" min="0.5" max="5" step="0.5" value="2" style="width:64px"> s before End</label>
 </div>
 <div id="parts"></div>
 <div id="msgs"></div>
@@ -111,7 +110,7 @@ main{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:calc(100v
 <button id="bNext">Next →</button>
 </div>
 <div id="saved" style="font-size:13px;color:var(--ok);margin-top:6px"></div>
-<p class="kb">How: the check plays by itself when a video opens. Tap the Check button again to set the time at that moment, or use −/+ (it replays by itself). Then Save. Keys: [ check start · ] check end · ↑ ↓ ±0.1 · Enter save · Space play/pause · ← → 1 s. Until Piuli's precise stop (#136): keep ends about 0.5 s after the last word.</p>
+<p class="kb">How: the check plays by itself when a video opens. Check start plays from the Start (what viewers see); Check end plays up to the End and never past it. Tap the Check button again to set the time at that moment, or use −/+ (it replays by itself). Then Save. Keys: [ check start · ] check end · ↑ ↓ ±0.1 · Enter save · Space play/pause · ← → 1 s. Until Piuli's precise stop (#136): keep ends about 0.5 s after the last word.</p>
 </section>
 </main>
 <div id="exbox" hidden style="position:fixed;inset:0;background:#0008;display:flex;align-items:center;justify-content:center;padding:16px">
@@ -217,11 +216,11 @@ function playRange(from,to,rate,f){
  P.setPlaybackRate(rate);P.seekTo(Math.max(0,from),true);P.playVideo();mode=f?{f}:null;btnLabels();
  chkT=setInterval(()=>{const t=P.getCurrentTime();if(t>=to-0.03){P.pauseVideo();stopCheck()}},25);
 }
-const lead=id=>{const v=+$(id).value;return isNaN(v)?0:Math.min(10,Math.max(0,v))};
+const lead=id=>{const v=+$(id).value;return isNaN(v)?1:Math.min(5,Math.max(0.5,v))};
 function runCheck(k,i){
  const rate=+$('spd').value;
- if(k==='e'){const e1=val('e'+i),s1=val('s'+i);if(e1==null){$('msgs').innerHTML='<div class="e">Set an End first.</div>';return}playRange(Math.max(s1??0,e1-lead('leadE')),e1+($('after').checked?1:0),rate,'e'+i)}
- else{const s1=val('s'+i);if(s1==null){$('msgs').innerHTML='<div class="e">Set a Start first.</div>';return}playRange(Math.max(0,s1-lead('leadS')),s1+1,rate,'s'+i)}
+ if(k==='e'){const e1=val('e'+i),s1=val('s'+i);if(e1==null){$('msgs').innerHTML='<div class="e">Set an End first.</div>';return}playRange(Math.max(s1??0,e1-lead('lenE')),e1,rate,'e'+i)}
+ else{const s1=val('s'+i);if(s1==null){$('msgs').innerHTML='<div class="e">Set a Start first.</div>';return}playRange(s1,s1+lead('lenS'),rate,'s'+i)}
  lastF=k+i;
 }
 function toggleCheck(k,i){
@@ -260,7 +259,7 @@ $('bReset').onclick=()=>{if(!cur)return;fill(segsOf(cur));$('saved').textContent
 function next(){const L=[...$('list').querySelectorAll('.row')].map(b=>b.dataset.k);const i=L.indexOf(cur&&cur.k);const k=L[i+1]||L[0];if(k&&k!==(cur&&cur.k))open(all().find(v=>v.k===k))}
 $('bNext').onclick=next;
 $('note').addEventListener('input',()=>$('saved').textContent='');
-['spd','leadS','leadE'].forEach(id=>{try{const v=localStorage.getItem('piuliCurator.'+id);if(v!=null)$(id).value=v}catch(e){}$(id).addEventListener('change',()=>{try{localStorage.setItem('piuliCurator.'+id,$(id).value)}catch(e){}})});
+['spd','lenS','lenE'].forEach(id=>{try{const v=localStorage.getItem('piuliCurator.'+id);if(v!=null)$(id).value=v}catch(e){}$(id).addEventListener('change',()=>{try{localStorage.setItem('piuliCurator.'+id,$(id).value)}catch(e){}})});
 document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.metaKey||e.ctrlKey)return;
  if(e.key===' '){e.preventDefault();$('bPlay').click()}
  else if(e.key==='ArrowLeft'){e.preventDefault();jump(-1)}
