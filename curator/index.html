@@ -59,6 +59,9 @@ main{display:grid;grid-template-columns:170px minmax(0,1fr);height:calc(100vh - 
 .line{display:flex;flex-wrap:wrap;gap:3px;align-items:center;margin:3px 0}
 .line .lb{width:34px;font-size:12px;color:var(--soft)}
 .line input{width:74px;font-family:ui-monospace,Menlo,monospace;font-size:14px}
+.line .was{font-size:10.5px;color:var(--soft);width:100%;margin:-2px 0 0 37px}
+.line .was:empty{display:none}
+#bExport.nudge{box-shadow:0 0 0 3px #f2b84b}
 .line input.bad{border-color:var(--bad);color:var(--bad)}
 .line button{padding:2px 6px;min-height:28px;font-size:12px}
 .line .q{background:transparent}
@@ -78,7 +81,7 @@ main{display:grid;grid-template-columns:170px minmax(0,1fr);height:calc(100vh - 
 </head>
 <body>
 <header>
-<h1>Piuli curator <span style="font-weight:400;font-size:12px;color:#cfd3ea">v9</span></h1>
+<h1>Piuli curator <span style="font-weight:400;font-size:12px;color:#cfd3ea">v10</span></h1>
 <button class="tab on" id="tWork">Work list</button>
 <button class="tab" id="tAdd">+ Add new video</button>
 <span class="sp"></span>
@@ -145,7 +148,7 @@ main{display:grid;grid-template-columns:170px minmax(0,1fr);height:calc(100vh - 
 {
 const KEY='piuliCurator.v1';
 let V=[],LISTV='';
-let S={rev:{},added:[],cand:{},lock:{}};let CANDS=[],LAB={};
+let S={rev:{},added:[],cand:{},lock:{}};let CANDS=[],LAB={},TGT=12;
 try{const t=localStorage.getItem(KEY);if(t)S=Object.assign(S,JSON.parse(t))}catch(e){}
 S.cand=S.cand||{};S.lock=S.lock||{};
 for(const k in S.rev){const r=S.rev[k];if(r.st==='ok'||r.st==='new')r.st='saved'}
@@ -158,6 +161,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const now=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes())};
 const all=()=>V.concat(CANDS,S.added);
 const cst=v=>(S.cand[v.k]||{}).st||'new';
+const candCols=()=>[...new Set(CANDS.map(v=>v.col))];
+const apOf=c=>CANDS.filter(v=>v.col===c&&cst(v)==='approved');
 const work=()=>V.filter(v=>v.pr).concat(CANDS.filter(v=>S.lock[v.col]&&cst(v)==='approved'));
 let cur=null,P=null,ready=false,durs={},pend=null,chkT=null,probe=null,mode=null,lastF='e0',show2=false;
 
@@ -170,12 +175,12 @@ function renderList(){
  const f=$('filt').value;let L;const W=work();
  if(f==='cand')L=CANDS.slice();else if(f==='todo')L=W.filter(v=>!S.rev[v.k]);else if(f==='done')L=all().filter(v=>S.rev[v.k]);else if(f==='work')L=W;else if(f==='added')L=S.added;else L=V.concat(S.added);
  if(f!=='cand')L=L.slice().sort((a,b)=>(a.pr||9)-(b.pr||9)||a.col.localeCompare(b.col)||a.word.localeCompare(b.word)||a.part-b.part);
- $('list').innerHTML=L.length?L.map(v=>{const c=v.cand?SB[cst(v)]:null;return `<button class="row${cur&&cur.k===v.k?' on':''}" data-k="${esc(v.k)}"><span class="ic">${S.rev[v.k]?'✓':''}</span><span class="w">${esc(v.word)}${nVid(v)>1?' · v'+v.part:''}<small>${esc(v.colLabel||v.col)}${v.spare?' · spare':''}${v.isNew&&cst(v)==='new'?' · NEW':''}</small></span>${c?`<span class="pb ${c[1]}" style="border:1px solid transparent">${c[0]}</span>`:v.pr?`<span class="pb p${v.pr}">P${v.pr}</span>`:v.added?'<span class="pb p3">new</span>':''}</button>`}).join(''):(f==='todo'?'<p style="padding:10px;color:var(--ok);font-size:13px">All done — press Export and send the file to Claude.</p>':'<p style="padding:10px;color:var(--soft);font-size:13px">Nothing here.</p>');
- const ap=CANDS.filter(v=>cst(v)==='approved').length;const d=W.filter(v=>S.rev[v.k]).length;
- let t=(W.length?d+' of '+W.length+' done':'');const CL=LAB['Acts of Kindness']||'Acts of Kindness';if(CANDS.length)t+=(t?' · ':'')+(S.lock['Acts of Kindness']?CL+': final 12 locked':CL+': approved '+ap+' of 12');
+ $('list').innerHTML=L.length?L.map(v=>{const c=v.cand?SB[cst(v)]:null;return `<button class="row${cur&&cur.k===v.k?' on':''}" data-k="${esc(v.k)}"><span class="ic">${(S.rev[v.k]&&(!v.cand||cst(v)==='approved'))?'✓':''}</span><span class="w">${esc(v.word)}${nVid(v)>1?' · v'+v.part:''}<small>${esc(v.colLabel||v.col)}${v.spare?' · spare':''}${v.isNew&&cst(v)==='new'?' · NEW':''}</small></span>${c?`<span class="pb ${c[1]}" style="border:1px solid transparent">${c[0]}</span>`:v.pr?`<span class="pb p${v.pr}">P${v.pr}</span>`:v.added?'<span class="pb p3">new</span>':''}</button>`}).join(''):(f==='todo'?'<p style="padding:10px;color:var(--ok);font-size:13px">All done — press Export and send the file to Claude.</p>':'<p style="padding:10px;color:var(--soft);font-size:13px">Nothing here.</p>');
+ const d=W.filter(v=>S.rev[v.k]).length;
+ let t=(W.length?d+' of '+W.length+' done':'');candCols().forEach(c=>{const CL=LAB[c]||c;t+=(t?' · ':'')+(S.lock[c]?CL+': final '+TGT+' locked':CL+': approved '+apOf(c).length+' of '+TGT)});
  let le='';try{le=localStorage.getItem('piuliCurator.lastExport')||''}catch(e){}
  $('prog').textContent=t+(le?' · last export '+le.slice(11):'');
- $('rcount').textContent='Approved '+ap+' of 12';
+ if(cur&&cur.cand)$('rcount').textContent='Approved '+apOf(cur.col).length+' of '+TGT;
 }
 $('filt').onchange=()=>{const v=$('filt').value;guard(()=>renderList(),()=>{})};
 $('list').onclick=e=>{const b=e.target.closest('.row');if(b)guard(()=>open(all().find(v=>v.k===b.dataset.k)))};
@@ -184,14 +189,16 @@ const segsOf=it=>{const r=S.rev[it.k];return (r&&r.segs)||it.segs};
 function nud(f){return [-1,-0.5,-0.1,0.1,0.5,1].map(d=>`<button data-n="${f}" data-d="${d}">${d>0?'+':'−'}${Math.abs(d)}</button>`).join('')}
 function partHTML(i){
  return `<div class="part"><h3>Part ${i+1}${i?'<button class="q" data-clear="1" style="font-size:11px;min-height:24px">Remove part 2</button>':''}</h3>
- <div class="line"><span class="lb">Start</span><input id="s${i}" aria-label="Part ${i+1} start">${nud('s'+i)}${i?'':'<button class="q" data-zero="0">0:00</button>'}<button class="chk" data-cs="${i}" id="cs${i}">Check start</button></div>
- <div class="line"><span class="lb">End</span><input id="e${i}" aria-label="Part ${i+1} end">${nud('e'+i)}<button class="q" data-full="${i}">To end</button><button class="chk" data-ce="${i}" id="ce${i}">Check end</button></div></div>`;
+ <div class="line"><span class="lb">Start</span><input id="s${i}" aria-label="Part ${i+1} start">${nud('s'+i)}${i?'':'<button class="q" data-zero="0">0:00</button>'}<button class="chk" data-cs="${i}" id="cs${i}">Check start</button><span class="was" id="ws${i}"></span></div>
+ <div class="line"><span class="lb">End</span><input id="e${i}" aria-label="Part ${i+1} end">${nud('e'+i)}<button class="q" data-full="${i}">To end</button><button class="chk" data-ce="${i}" id="ce${i}">Check end</button><span class="was" id="we${i}"></span></div></div>`;
 }
 $('parts').innerHTML=partHTML(0)+`<div id="p2wrap">${partHTML(1)}</div><div id="p2add" class="part add2"><button class="q" id="bAdd2">+ Add part 2</button></div>`;
 function showPart2(on){show2=on;$('p2wrap').hidden=!on;$('p2add').hidden=on}
 $('bAdd2').onclick=()=>showPart2(true);
 
-let base='';
+let base='',baseV={};
+function wasHints(){['s0','e0','s1','e1'].forEach(f=>{const el=$('w'+f);if(!el)return;const b=baseV[f]||'',v=$(f).value.trim();const pb=parse(b),pv=parse(v);el.textContent=(b&&(v!==b)&&!(pb!=null&&pv!=null&&Math.abs(pb-pv)<0.05))?'was '+b:''})}
+function setBase(){base=snap();baseV={};['s0','e0','s1','e1'].forEach(f=>baseV[f]=$(f).value.trim());wasHints()}
 function snap(){return [0,1].map(i=>$('s'+i).value+'|'+$('e'+i).value).join(';')+'#'+$('note').value.trim()}
 function isDirty(){return !!cur&&snap()!==base}
 function dirtyMark(){$('bSave').textContent=isDirty()?'Save •':'Save'}
@@ -204,7 +211,7 @@ function open(it){
  if(!it)return;stopCheck();cur=it;showAdd(false);
  $('ttl').textContent=title(it);setSub();
  const r=S.rev[it.k];$('note').value=r?r.note||'':(it.note||'');
- fill(segsOf(it));base=snap();dirtyMark();
+ fill(segsOf(it));setBase();dirtyMark();
  $('review').style.display=it.cand?'flex':'none';$('rdesc').textContent=it.cand?(it.desc||''):'';markReview();
  $('yt').href='https://youtu.be/'+it.id+'?t='+Math.floor(segsOf(it)[0][0]);
  $('saved').textContent=r?'Saved · '+r.at:'';$('bTodo').hidden=!r;
@@ -226,7 +233,7 @@ function readSegs(){
  }
  return{out,errs};
 }
-function check(){setTimeout(dirtyMark,0);
+function check(){setTimeout(()=>{dirtyMark();wasHints()},0);
  const m=[];const{out,errs}=readSegs();m.push(...errs);
  const L=cur?lenOf(cur):0;
  if(!out.length&&!errs.length)m.push('Part 1 needs a start and an end.');
@@ -279,14 +286,14 @@ $('bSave').onclick=()=>{
  if(c.hard){$('saved').textContent='';$('msgs').insertAdjacentHTML('afterbegin','<div>Fix the red items first.</div>');return}
  S.rev[cur.k]={st:'saved',segs:c.segs,note:$('note').value.trim(),at:now()};
  if(cur.added){cur.segs=c.segs;cur.note=$('note').value.trim()}
- save();base=snap();dirtyMark();$('saved').textContent='Saved · '+S.rev[cur.k].at;$('bTodo').hidden=false;renderList();setTimeout(next,400);
+ save();setBase();dirtyMark();noteSave();$('saved').textContent='Saved · '+S.rev[cur.k].at;$('bTodo').hidden=false;renderList();setTimeout(next,400);
 };
 $('bTodo').onclick=()=>{if(!cur)return;delete S.rev[cur.k];save();$('saved').textContent='Back on the to-do list.';$('bTodo').hidden=true;fill(cur.segs);renderList()};
 $('bReset').onclick=()=>{if(!cur)return;fill(segsOf(cur));$('note').value=(S.rev[cur.k]||{}).note||'';dirtyMark();$('saved').textContent=''};
 function next(){const L=[...$('list').querySelectorAll('.row')].map(b=>b.dataset.k);const i=L.indexOf(cur&&cur.k);const k=L[i+1]||L[0];if(k&&k!==(cur&&cur.k))open(all().find(v=>v.k===k))}
 $('bNext').onclick=()=>guard(next);
 $('gSave').onclick=()=>{$('guard').hidden=true;const a=pendAct;pendAct=null;$('bSave').click();if(!isDirty()&&a)setTimeout(a,450)};
-$('gDis').onclick=()=>{$('guard').hidden=true;base=snap();const a=pendAct;pendAct=null;if(a)a()};
+$('gDis').onclick=()=>{$('guard').hidden=true;setBase();const a=pendAct;pendAct=null;if(a)a()};
 $('gStay').onclick=()=>{$('guard').hidden=true;pendAct=null};
 $('note').addEventListener('input',()=>{$('saved').textContent='';dirtyMark()});
 ['spd','lenS','lenE'].forEach(id=>{try{const v=localStorage.getItem('piuliCurator.'+id);if(v!=null)$(id).value=v}catch(e){}$(id).addEventListener('change',()=>{try{localStorage.setItem('piuliCurator.'+id,$(id).value)}catch(e){}})});
@@ -331,20 +338,26 @@ function markReview(){if(!cur||!cur.cand)return;const st=cst(cur);document.query
  const locked=S.lock[cur.col];document.querySelectorAll('[data-r]').forEach(b=>b.disabled=!!locked);$('bLock').hidden=!!locked}
 document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{if(!cur||!cur.cand||S.lock[cur.col])return;S.cand[cur.k]={st:b.dataset.r,note:$('note').value.trim(),at:now()};save();markReview();renderList()});
 function toast(t){$('toast').textContent=t;$('toast').hidden=false;setTimeout(()=>$('toast').hidden=true,2500)}
-$('bLock').onclick=()=>{const ap=CANDS.filter(v=>cst(v)==='approved');if(ap.length!==12){toast('Approve exactly 12 first (now '+ap.length+').');return}
- $('lockinfo').textContent='These 12 go into '+(LAB['Acts of Kindness']||'Acts of Kindness')+': '+ap.map(v=>v.word).join(', ')+'. All other candidates become Rejected.';$('lockbox').hidden=false};
+$('bLock').onclick=()=>{if(!cur||!cur.cand)return;const c=cur.col,ap=apOf(c);if(ap.length!==TGT){toast('Approve exactly '+TGT+' first (now '+ap.length+').');return}
+ lockCol=c;$('lockinfo').textContent='These '+TGT+' go into '+(LAB[c]||c)+': '+ap.map(v=>v.word).join(', ')+'. All other '+(LAB[c]||c)+' candidates become Rejected.';$('lockbox').hidden=false};let lockCol=null;
 $('lNo').onclick=()=>$('lockbox').hidden=true;
-$('lYes').onclick=()=>{$('lockbox').hidden=true;CANDS.forEach(v=>{if(cst(v)!=='approved')S.cand[v.k]={st:'rejected',note:(S.cand[v.k]||{}).note||'',at:now()}});S.lock['Acts of Kindness']=now();save();markReview();$('filt').value='todo';renderList();toast('Final 12 locked. They are now in To do for Start and End.')};
+$('lYes').onclick=()=>{$('lockbox').hidden=true;const c=lockCol;if(!c)return;CANDS.forEach(v=>{if(v.col===c&&cst(v)!=='approved')S.cand[v.k]={st:'rejected',note:(S.cand[v.k]||{}).note||'',at:now()}});S.lock[c]=now();save();markReview();$('filt').value='todo';renderList();toast('Final '+TGT+' locked. They are now in To do for Start and End.')};
 function payload(){
- const rows=Object.entries(S.rev).map(([k,r])=>{const v=all().find(x=>x.k===k)||{};return{key:k,collection:v.col,word:v.word,video:v.part,youtubeId:v.id,segments:r.segs.map(([s,e])=>({start:s,end:e})),realLength:durs[v.id]||v.len,note:r.note||undefined,at:r.at}});
+ const rows=Object.entries(S.rev).map(([k,r])=>{const kp=k.split('|');const v=all().find(x=>x.k===k)||{col:kp[0],word:kp[1],part:+kp[2]||undefined};return{key:k,collection:v.col,word:v.word,video:v.part,youtubeId:v.id,segments:r.segs.map(([s,e])=>({start:s,end:e})),realLength:durs[v.id]||v.len,note:r.note||undefined,at:r.at}});
  const add=S.added.map(v=>({key:v.k,collection:v.col,word:v.word,video:v.part,youtubeId:v.id,title:v.vt,channel:v.author,realLength:v.len||null,segments:segsOf(v).map(([s,e])=>({start:s,end:e})),saved:!!S.rev[v.k],note:(S.rev[v.k]&&S.rev[v.k].note)||v.note||undefined}));
  const cands=CANDS.map(v=>({key:v.k,collection:v.col,word:v.word,youtubeId:v.id,status:cst(v),note:(S.cand[v.k]||{}).note||undefined,locked:!!S.lock[v.col]}));
- return{tool:'piuli-curator',version:7,list:LISTV,exported:now(),saved:rows,added:add,candidates:cands,state:S};
+ return{tool:'piuli-curator',version:10,list:LISTV,exported:now(),saved:rows,added:add,candidates:cands,state:S};
 }
 let exName='';
+const NUDGE_MS=30*60*1000;
+function lastExMs(){try{return +localStorage.getItem('piuliCurator.lastExportMs')||0}catch(e){return 0}}
+function noteSave(){try{if(!localStorage.getItem('piuliCurator.firstUnexported'))localStorage.setItem('piuliCurator.firstUnexported',Date.now())}catch(e){}nudgeCheck()}
+function nudgeCheck(){let f=0;try{f=+localStorage.getItem('piuliCurator.firstUnexported')||0}catch(e){}const on=f&&Date.now()-f>NUDGE_MS;$('bExport').classList.toggle('nudge',!!on);
+ if(on){let t=0;try{t=+localStorage.getItem('piuliCurator.nudgeAt')||0}catch(e){}if(Date.now()-t>NUDGE_MS){toast('Tip: press Export now. The file is your backup.');try{localStorage.setItem('piuliCurator.nudgeAt',Date.now())}catch(e){}}}}
+setInterval(nudgeCheck,60000);
 $('bExport').onclick=()=>{const p=payload();$('extext').value=JSON.stringify(p,null,1);exName='Piuli_Curator_Export_'+p.exported.replace(/[ :]/g,'-')+'.json';
  $('exinfo').textContent=p.saved.length+' videos saved, '+p.candidates.filter(c=>c.status!=='new').length+' candidates reviewed. Download the file (or copy the text) and send it to Claude. It is also your backup.';$('exbox').hidden=false};
-$('exDl').onclick=()=>{try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('extext').value],{type:'application/json'}));a.download=exName;document.body.appendChild(a);a.click();a.remove();try{localStorage.setItem('piuliCurator.lastExport',now())}catch(e){}$('exbox').hidden=true;toast('File downloaded: '+exName);renderList()}catch(e){$('exinfo').textContent='Download blocked here. Use Copy text instead.'}};
+$('exDl').onclick=()=>{try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('extext').value],{type:'application/json'}));a.download=exName;document.body.appendChild(a);a.click();a.remove();try{localStorage.setItem('piuliCurator.lastExport',now());localStorage.setItem('piuliCurator.lastExportMs',Date.now());localStorage.removeItem('piuliCurator.firstUnexported');localStorage.removeItem('piuliCurator.nudgeAt')}catch(e){}$('bExport').classList.remove('nudge');$('exbox').hidden=true;toast('File downloaded: '+exName);renderList()}catch(e){$('exinfo').textContent='Download blocked here. Use Copy text instead.'}};
 $('exCp').onclick=async()=>{try{await navigator.clipboard.writeText($('extext').value);$('exCp').textContent='Copied'}catch(e){$('extext').select()}};
 $('exX').onclick=()=>{$('exbox').hidden=true;$('exCp').textContent='Copy text'};
 $('bLoad').onclick=()=>$('fLoad').click();
@@ -352,12 +365,13 @@ $('fLoad').onchange=async()=>{const f=$('fLoad').files[0];if(!f)return;try{const
 
 window.onYouTubeIframeAPIReady=()=>{P=new YT.Player('player',{width:'100%',height:'100%',playerVars:{rel:0,playsinline:1,modestbranding:1},events:{onReady:()=>{ready=true;if(pend){open(pend);pend=null}},onStateChange:onState}})};
 fetch('list.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
- V=j.items;CANDS=j.candidates||[];LISTV=j.version||'';LAB=j.labels||{};
+ V=j.items;CANDS=j.candidates||[];LISTV=j.version||'';LAB=j.labels||{};TGT=j.target||12;$('bLock').textContent='Confirm the final '+TGT;
+ if(j.renameKeys&&j.renameKeys.token){S.renameDone=S.renameDone||{};if(!S.renameDone[j.renameKeys.token]){const M=j.renameKeys.map||{};for(const o in M){if(S.rev[o]&&!S.rev[M[o]]){S.rev[M[o]]=S.rev[o];delete S.rev[o]}if(S.cand[o]){S.cand[M[o]]=S.cand[o];delete S.cand[o]}}const C=j.renameKeys.cols||{};for(const o in C){if(S.lock[o]){S.lock[C[o]]=S.lock[o];delete S.lock[o]}}S.renameDone[j.renameKeys.token]=now();save()}}
  if(j.unlock){S.unlockDone=S.unlockDone||{};if(!S.unlockDone[j.unlock.token]){delete S.lock[j.unlock.col];S.unlockDone[j.unlock.token]=now();save()}}
  [V,CANDS].forEach(a=>a.forEach(v=>{if(LAB[v.col])v.colLabel=LAB[v.col]}));
- if(CANDS.length&&!S.lock['Acts of Kindness'])$('filt').value='cand';
- const cols=[...new Set(V.map(v=>v.col).concat(j.newCollections||['Acts of Kindness']))].sort();
- $('aCol').innerHTML=cols.map(c=>`<option${c==='Acts of Kindness'?' selected':''}>${esc(c)}</option>`).join('');
+ if(candCols().some(c=>!S.lock[c]))$('filt').value='cand';else $('filt').value='todo';
+ const NC=j.newCollections||[];const cols=[...new Set(V.map(v=>v.col).concat(NC))].sort();
+ $('aCol').innerHTML=cols.map(c=>`<option${c===NC[0]?' selected':''}>${esc(LAB[c]||c)}</option>`.replace('<option','<option value="'+esc(c)+'"')).join('');
  $('empty').textContent='Choose a video from the list, or add a new one.';
  renderList();
  const sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';sc.onerror=()=>{$('empty').textContent='YouTube could not load. Check the internet connection and reload.'};document.head.appendChild(sc);
