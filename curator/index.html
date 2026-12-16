@@ -66,11 +66,19 @@ main{display:grid;grid-template-columns:170px minmax(0,1fr);height:calc(100vh - 
 #msgs div{border-radius:7px;padding:4px 8px;margin-top:6px;font-size:13px;background:var(--badbg);color:var(--bad)}
 #saved{font-size:12.5px;color:var(--ok);text-align:center;min-height:16px}
 .kb{color:var(--soft);font-size:12px;margin:8px 0 0}
+#review{display:none;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:7px 10px;margin-top:8px;align-items:center;gap:8px;flex-wrap:wrap}
+#review .st{font-weight:600}#review button{min-height:32px}
+.ra{background:light-dark(#e3f3ea,#173a2a)!important;color:var(--ok)!important;border-color:var(--ok)!important}
+.rp{background:var(--warnbg)!important;color:var(--warn)!important;border-color:var(--warn)!important}
+.rr{background:var(--badbg)!important;color:var(--bad)!important;border-color:var(--bad)!important}
+.box{position:fixed;inset:0;background:#0008;display:flex;align-items:center;justify-content:center;padding:16px;z-index:9}
+.box>div{background:var(--card);border-radius:12px;padding:16px;max-width:440px;width:100%}
+#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:8px 14px;border-radius:8px;font-size:13px}
 </style>
 </head>
 <body>
 <header>
-<h1>Piuli curator <span style="font-weight:400;font-size:12px;color:#cfd3ea">v6</span></h1>
+<h1>Piuli curator <span style="font-weight:400;font-size:12px;color:#cfd3ea">v7</span></h1>
 <button class="tab on" id="tWork">Work list</button>
 <button class="tab" id="tAdd">+ Add new video</button>
 <span class="sp"></span>
@@ -82,7 +90,7 @@ main{display:grid;grid-template-columns:170px minmax(0,1fr);height:calc(100vh - 
 <main>
 <aside id="side">
 <div class="f"><select id="filt" aria-label="Show">
-<option value="todo">To do</option><option value="done">Done</option><option value="work">All on work list</option><option value="all">All videos</option><option value="added">Added videos</option>
+<option value="cand">Candidates</option><option value="todo">To do</option><option value="done">Done</option><option value="work">All on work list</option><option value="all">All videos</option><option value="added">Added videos</option>
 </select></div>
 <div id="list"></div>
 </aside>
@@ -114,11 +122,17 @@ main{display:grid;grid-template-columns:170px minmax(0,1fr);height:calc(100vh - 
 <div class="links"><button id="bTodo" hidden>Back to to-do</button><button id="bAll">Play all parts</button><a id="yt" href="#" target="_blank" rel="noopener">Open on YouTube</a></div>
 </div>
 </div>
+<div id="review"><span>Candidate:</span><span id="rdesc" style="color:var(--soft)"></span><span style="flex:1"></span>
+<button data-r="approved">✓ Approve</button><button data-r="postponed">⏸ Postpone</button><button data-r="rejected">✕ Reject</button>
+<span id="rcount" class="st"></span><button class="pri" id="bLock">Confirm the final 12</button></div>
 <div class="parts" id="parts"></div>
 <div id="msgs"></div>
-<p class="kb">Check start / Check end → adjust with − / + (it replays) → Save. Press a Check button again to stop. Keys: [ ] check · ↑ ↓ ±0.1 · Enter save · Space play/pause.</p>
+<p class="kb">Candidates: watch → Approve / Postpone / Reject → when 12 are approved, Confirm the final 12. Times: Check start / Check end → adjust with − / + (it replays) → Save. Press a Check button again to stop. Keys: [ ] check · ↑ ↓ ±0.1 · Enter save · Space play/pause.</p>
 </section>
 </main>
+<div id="guard" class="box" hidden><div><p style="margin:0 0 6px;font-weight:600">You have unsaved changes</p><p style="margin:0 0 12px;font-size:13.5px;color:var(--soft)">Save them before leaving this video?</p><div style="display:flex;gap:8px"><button class="pri" id="gSave">Save</button><button id="gDis">Discard</button><span style="flex:1"></span><button id="gStay">Stay</button></div></div></div>
+<div id="lockbox" class="box" hidden><div><p style="margin:0 0 6px;font-weight:600">Confirm the final 12?</p><p id="lockinfo" style="margin:0 0 12px;font-size:13.5px;color:var(--soft)"></p><div style="display:flex;gap:8px"><button class="pri" id="lYes">Confirm</button><span style="flex:1"></span><button id="lNo">Cancel</button></div></div></div>
+<div id="toast" hidden></div>
 <div id="exbox" hidden style="position:fixed;inset:0;background:#0008;display:flex;align-items:center;justify-content:center;padding:16px">
 <div style="background:var(--card);border-radius:12px;padding:16px;max-width:620px;width:100%">
 <p style="margin:0 0 8px;font-weight:600">Export ready</p>
@@ -131,8 +145,9 @@ main{display:grid;grid-template-columns:170px minmax(0,1fr);height:calc(100vh - 
 {
 const KEY='piuliCurator.v1';
 let V=[],LISTV='';
-let S={rev:{},added:[]};
+let S={rev:{},added:[],cand:{},lock:{}};let CANDS=[];
 try{const t=localStorage.getItem(KEY);if(t)S=Object.assign(S,JSON.parse(t))}catch(e){}
+S.cand=S.cand||{};S.lock=S.lock||{};
 for(const k in S.rev){const r=S.rev[k];if(r.st==='ok'||r.st==='new')r.st='saved'}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const $=id=>document.getElementById(id);
@@ -141,23 +156,29 @@ const fmt=s=>{if(s==null||isNaN(s))return'';s=r1(s);const m=Math.floor(s/60);con
 const parse=t=>{t=String(t).trim();if(!t)return null;let m=t.match(/^(\d+):(\d{1,2}(?:\.\d+)?)$/);if(m)return r1(+m[1]*60+ +m[2]);if(/^\d+(\.\d+)?$/.test(t))return r1(+t);return NaN};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const now=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes())};
-const all=()=>V.concat(S.added);
-const work=()=>V.filter(v=>v.pr);
+const all=()=>V.concat(CANDS,S.added);
+const cst=v=>(S.cand[v.k]||{}).st||'new';
+const work=()=>V.filter(v=>v.pr).concat(CANDS.filter(v=>S.lock[v.col]&&cst(v)==='approved'));
 let cur=null,P=null,ready=false,durs={},pend=null,chkT=null,probe=null,mode=null,lastF='e0',show2=false;
 
 const lenOf=it=>durs[it.id]||it.len||0;
-const nVid=it=>V.concat(S.added).filter(o=>o.col===it.col&&o.word===it.word).length;
+const nVid=it=>it.cand?1:V.concat(S.added).filter(o=>o.col===it.col&&o.word===it.word).length;
 const title=it=>it.col+' · '+it.word+(nVid(it)>1?' · video '+it.part+' of '+nVid(it):'');
 
+const SB={new:['New','p3'],approved:['✓','ra'],postponed:['⏸','rp'],rejected:['✕','rr']};
 function renderList(){
  const f=$('filt').value;let L;const W=work();
- if(f==='todo')L=W.filter(v=>!S.rev[v.k]);else if(f==='done')L=all().filter(v=>S.rev[v.k]);else if(f==='work')L=W;else if(f==='added')L=S.added;else L=all();
- L=L.slice().sort((a,b)=>(a.pr||9)-(b.pr||9)||a.col.localeCompare(b.col)||a.word.localeCompare(b.word)||a.part-b.part);
- $('list').innerHTML=L.length?L.map(v=>`<button class="row${cur&&cur.k===v.k?' on':''}" data-k="${esc(v.k)}"><span class="ic">${S.rev[v.k]?'✓':''}</span><span class="w">${esc(v.word)}${nVid(v)>1?' · v'+v.part:''}<small>${esc(v.col)}</small></span>${v.pr?`<span class="pb p${v.pr}">P${v.pr}</span>`:v.added?'<span class="pb p3">new</span>':''}</button>`).join(''):'<p style="padding:10px;color:var(--soft);font-size:13px">Nothing here.</p>';
- const d=W.filter(v=>S.rev[v.k]).length;$('prog').textContent=d+' of '+W.length+' done'+(S.added.length?' · '+S.added.length+' added':'');
+ if(f==='cand')L=CANDS.slice();else if(f==='todo')L=W.filter(v=>!S.rev[v.k]);else if(f==='done')L=all().filter(v=>S.rev[v.k]);else if(f==='work')L=W;else if(f==='added')L=S.added;else L=V.concat(S.added);
+ if(f!=='cand')L=L.slice().sort((a,b)=>(a.pr||9)-(b.pr||9)||a.col.localeCompare(b.col)||a.word.localeCompare(b.word)||a.part-b.part);
+ $('list').innerHTML=L.length?L.map(v=>{const c=v.cand?SB[cst(v)]:null;return `<button class="row${cur&&cur.k===v.k?' on':''}" data-k="${esc(v.k)}"><span class="ic">${S.rev[v.k]?'✓':''}</span><span class="w">${esc(v.word)}${nVid(v)>1?' · v'+v.part:''}<small>${esc(v.col)}${v.spare?' · spare':''}</small></span>${c?`<span class="pb ${c[1]}" style="border:1px solid transparent">${c[0]}</span>`:v.pr?`<span class="pb p${v.pr}">P${v.pr}</span>`:v.added?'<span class="pb p3">new</span>':''}</button>`}).join(''):(f==='todo'?'<p style="padding:10px;color:var(--ok);font-size:13px">All done — press Export and send the file to Claude.</p>':'<p style="padding:10px;color:var(--soft);font-size:13px">Nothing here.</p>');
+ const ap=CANDS.filter(v=>cst(v)==='approved').length;const d=W.filter(v=>S.rev[v.k]).length;
+ let t=(W.length?d+' of '+W.length+' done':'');if(CANDS.length)t+=(t?' · ':'')+(S.lock['Acts of Kindness']?'Acts of Kindness: final 12 locked':'Acts of Kindness: approved '+ap+' of 12');
+ let le='';try{le=localStorage.getItem('piuliCurator.lastExport')||''}catch(e){}
+ $('prog').textContent=t+(le?' · last export '+le.slice(11):'');
+ $('rcount').textContent='Approved '+ap+' of 12';
 }
-$('filt').onchange=renderList;
-$('list').onclick=e=>{const b=e.target.closest('.row');if(b)open(all().find(v=>v.k===b.dataset.k))};
+$('filt').onchange=()=>{const v=$('filt').value;guard(()=>renderList(),()=>{})};
+$('list').onclick=e=>{const b=e.target.closest('.row');if(b)guard(()=>open(all().find(v=>v.k===b.dataset.k)))};
 
 const segsOf=it=>{const r=S.rev[it.k];return (r&&r.segs)||it.segs};
 function nud(f){return [-1,-0.5,-0.1,0.1,0.5,1].map(d=>`<button data-n="${f}" data-d="${d}">${d>0?'+':'−'}${Math.abs(d)}</button>`).join('')}
@@ -170,6 +191,12 @@ $('parts').innerHTML=partHTML(0)+`<div id="p2wrap">${partHTML(1)}</div><div id="
 function showPart2(on){show2=on;$('p2wrap').hidden=!on;$('p2add').hidden=on}
 $('bAdd2').onclick=()=>showPart2(true);
 
+let base='';
+function snap(){return [0,1].map(i=>$('s'+i).value+'|'+$('e'+i).value).join(';')+'#'+$('note').value.trim()}
+function isDirty(){return !!cur&&snap()!==base}
+function dirtyMark(){$('bSave').textContent=isDirty()?'Save •':'Save'}
+let pendAct=null;
+function guard(act){if(!isDirty())return act();pendAct=act;$('guard').hidden=false}
 function fill(segs){for(let i=0;i<2;i++){$('s'+i).value=segs[i]?fmt(segs[i][0]):'';$('e'+i).value=segs[i]?fmt(segs[i][1]):'';}showPart2(segs.length>1);check()}
 function setSub(){if(!cur)return;const L=lenOf(cur);$('sub').textContent=[cur.ch||cur.author||'',cur.vt||'','real length '+(L?fmt(L):'… (press Play once)')].filter(Boolean).join(' · ')}
 
@@ -177,7 +204,8 @@ function open(it){
  if(!it)return;stopCheck();cur=it;showAdd(false);
  $('ttl').textContent=title(it);setSub();
  const r=S.rev[it.k];$('note').value=r?r.note||'':(it.note||'');
- fill(segsOf(it));
+ fill(segsOf(it));base=snap();dirtyMark();
+ $('review').style.display=it.cand?'flex':'none';$('rdesc').textContent=it.cand?(it.desc||''):'';markReview();
  $('yt').href='https://youtu.be/'+it.id+'?t='+Math.floor(segsOf(it)[0][0]);
  $('saved').textContent=r?'Saved · '+r.at:'';$('bTodo').hidden=!r;
  $('empty').hidden=true;
@@ -198,7 +226,7 @@ function readSegs(){
  }
  return{out,errs};
 }
-function check(){
+function check(){setTimeout(dirtyMark,0);
  const m=[];const{out,errs}=readSegs();m.push(...errs);
  const L=cur?lenOf(cur):0;
  if(!out.length&&!errs.length)m.push('Part 1 needs a start and an end.');
@@ -251,13 +279,16 @@ $('bSave').onclick=()=>{
  if(c.hard){$('saved').textContent='';$('msgs').insertAdjacentHTML('afterbegin','<div>Fix the red items first.</div>');return}
  S.rev[cur.k]={st:'saved',segs:c.segs,note:$('note').value.trim(),at:now()};
  if(cur.added){cur.segs=c.segs;cur.note=$('note').value.trim()}
- save();$('saved').textContent='Saved · '+S.rev[cur.k].at;$('bTodo').hidden=false;renderList();setTimeout(next,400);
+ save();base=snap();dirtyMark();$('saved').textContent='Saved · '+S.rev[cur.k].at;$('bTodo').hidden=false;renderList();setTimeout(next,400);
 };
 $('bTodo').onclick=()=>{if(!cur)return;delete S.rev[cur.k];save();$('saved').textContent='Back on the to-do list.';$('bTodo').hidden=true;fill(cur.segs);renderList()};
-$('bReset').onclick=()=>{if(!cur)return;fill(segsOf(cur));$('saved').textContent=''};
+$('bReset').onclick=()=>{if(!cur)return;fill(segsOf(cur));$('note').value=(S.rev[cur.k]||{}).note||'';dirtyMark();$('saved').textContent=''};
 function next(){const L=[...$('list').querySelectorAll('.row')].map(b=>b.dataset.k);const i=L.indexOf(cur&&cur.k);const k=L[i+1]||L[0];if(k&&k!==(cur&&cur.k))open(all().find(v=>v.k===k))}
-$('bNext').onclick=next;
-$('note').addEventListener('input',()=>$('saved').textContent='');
+$('bNext').onclick=()=>guard(next);
+$('gSave').onclick=()=>{$('guard').hidden=true;const a=pendAct;pendAct=null;$('bSave').click();if(!isDirty()&&a)setTimeout(a,450)};
+$('gDis').onclick=()=>{$('guard').hidden=true;base=snap();const a=pendAct;pendAct=null;if(a)a()};
+$('gStay').onclick=()=>{$('guard').hidden=true;pendAct=null};
+$('note').addEventListener('input',()=>{$('saved').textContent='';dirtyMark()});
 ['spd','lenS','lenE'].forEach(id=>{try{const v=localStorage.getItem('piuliCurator.'+id);if(v!=null)$(id).value=v}catch(e){}$(id).addEventListener('change',()=>{try{localStorage.setItem('piuliCurator.'+id,$(id).value)}catch(e){}})});
 document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.metaKey||e.ctrlKey)return;
  if(e.key===' '){e.preventDefault();$('bPlay').click()}
@@ -296,23 +327,33 @@ function onState(e){
 }
 setInterval(()=>{if(ready&&P.getCurrentTime)$('now').textContent=fmt(P.getCurrentTime())},100);
 
+function markReview(){if(!cur||!cur.cand)return;const st=cst(cur);document.querySelectorAll('[data-r]').forEach(b=>{b.className=b.dataset.r===st?{approved:'ra',postponed:'rp',rejected:'rr'}[st]:''});
+ const locked=S.lock[cur.col];document.querySelectorAll('[data-r]').forEach(b=>b.disabled=!!locked);$('bLock').hidden=!!locked}
+document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{if(!cur||!cur.cand||S.lock[cur.col])return;S.cand[cur.k]={st:b.dataset.r,note:$('note').value.trim(),at:now()};save();markReview();renderList()});
+function toast(t){$('toast').textContent=t;$('toast').hidden=false;setTimeout(()=>$('toast').hidden=true,2500)}
+$('bLock').onclick=()=>{const ap=CANDS.filter(v=>cst(v)==='approved');if(ap.length!==12){toast('Approve exactly 12 first (now '+ap.length+').');return}
+ $('lockinfo').textContent='These 12 go into Acts of Kindness: '+ap.map(v=>v.word).join(', ')+'. All other candidates become Rejected.';$('lockbox').hidden=false};
+$('lNo').onclick=()=>$('lockbox').hidden=true;
+$('lYes').onclick=()=>{$('lockbox').hidden=true;CANDS.forEach(v=>{if(cst(v)!=='approved')S.cand[v.k]={st:'rejected',note:(S.cand[v.k]||{}).note||'',at:now()}});S.lock['Acts of Kindness']=now();save();markReview();$('filt').value='todo';renderList();toast('Final 12 locked. They are now in To do for Start and End.')};
 function payload(){
  const rows=Object.entries(S.rev).map(([k,r])=>{const v=all().find(x=>x.k===k)||{};return{key:k,collection:v.col,word:v.word,video:v.part,youtubeId:v.id,segments:r.segs.map(([s,e])=>({start:s,end:e})),realLength:durs[v.id]||v.len,note:r.note||undefined,at:r.at}});
  const add=S.added.map(v=>({key:v.k,collection:v.col,word:v.word,video:v.part,youtubeId:v.id,title:v.vt,channel:v.author,realLength:v.len||null,segments:segsOf(v).map(([s,e])=>({start:s,end:e})),saved:!!S.rev[v.k],note:(S.rev[v.k]&&S.rev[v.k].note)||v.note||undefined}));
- return{tool:'piuli-curator',version:6,list:LISTV,exported:now(),saved:rows,added:add,state:S};
+ const cands=CANDS.map(v=>({key:v.k,collection:v.col,word:v.word,youtubeId:v.id,status:cst(v),note:(S.cand[v.k]||{}).note||undefined,locked:!!S.lock[v.col]}));
+ return{tool:'piuli-curator',version:7,list:LISTV,exported:now(),saved:rows,added:add,candidates:cands,state:S};
 }
 let exName='';
 $('bExport').onclick=()=>{const p=payload();$('extext').value=JSON.stringify(p,null,1);exName='Piuli_Curator_Export_'+p.exported.replace(/[ :]/g,'-')+'.json';
- $('exinfo').textContent=p.saved.length+' videos saved, '+p.added.length+' added. Download the file (or copy the text) and send it to Claude. It is also your backup.';$('exbox').hidden=false};
-$('exDl').onclick=()=>{try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('extext').value],{type:'application/json'}));a.download=exName;document.body.appendChild(a);a.click();a.remove()}catch(e){$('exinfo').textContent='Download blocked here. Use Copy text instead.'}};
+ $('exinfo').textContent=p.saved.length+' videos saved, '+p.candidates.filter(c=>c.status!=='new').length+' candidates reviewed. Download the file (or copy the text) and send it to Claude. It is also your backup.';$('exbox').hidden=false};
+$('exDl').onclick=()=>{try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('extext').value],{type:'application/json'}));a.download=exName;document.body.appendChild(a);a.click();a.remove();try{localStorage.setItem('piuliCurator.lastExport',now())}catch(e){}$('exbox').hidden=true;toast('File downloaded: '+exName);renderList()}catch(e){$('exinfo').textContent='Download blocked here. Use Copy text instead.'}};
 $('exCp').onclick=async()=>{try{await navigator.clipboard.writeText($('extext').value);$('exCp').textContent='Copied'}catch(e){$('extext').select()}};
 $('exX').onclick=()=>{$('exbox').hidden=true;$('exCp').textContent='Copy text'};
 $('bLoad').onclick=()=>$('fLoad').click();
-$('fLoad').onchange=async()=>{const f=$('fLoad').files[0];if(!f)return;try{const j=JSON.parse(await f.text());if(j.tool!=='piuli-curator'||!j.state)throw 0;S={rev:j.state.rev||{},added:j.state.added||[]};for(const k in S.rev){const r=S.rev[k];if(r.st==='ok'||r.st==='new')r.st='saved'}save();cur=null;renderList();$('ttl').textContent='Backup loaded';$('sub').textContent=Object.keys(S.rev).length+' saved videos restored.'}catch(e){$('ttl').textContent='That file is not a curator backup.'}$('fLoad').value=''};
+$('fLoad').onchange=async()=>{const f=$('fLoad').files[0];if(!f)return;try{const j=JSON.parse(await f.text());if(j.tool!=='piuli-curator'||!j.state)throw 0;S={rev:j.state.rev||{},added:j.state.added||[],cand:j.state.cand||{},lock:j.state.lock||{}};for(const k in S.rev){const r=S.rev[k];if(r.st==='ok'||r.st==='new')r.st='saved'}save();cur=null;renderList();$('ttl').textContent='Backup loaded';$('sub').textContent=Object.keys(S.rev).length+' saved videos restored.'}catch(e){$('ttl').textContent='That file is not a curator backup.'}$('fLoad').value=''};
 
 window.onYouTubeIframeAPIReady=()=>{P=new YT.Player('player',{width:'100%',height:'100%',playerVars:{rel:0,playsinline:1,modestbranding:1},events:{onReady:()=>{ready=true;if(pend){open(pend);pend=null}},onStateChange:onState}})};
 fetch('list.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
- V=j.items;LISTV=j.version||'';
+ V=j.items;CANDS=j.candidates||[];LISTV=j.version||'';
+ if(CANDS.length&&!S.lock['Acts of Kindness'])$('filt').value='cand';
  const cols=[...new Set(V.map(v=>v.col).concat(j.newCollections||['Acts of Kindness']))].sort();
  $('aCol').innerHTML=cols.map(c=>`<option${c==='Acts of Kindness'?' selected':''}>${esc(c)}</option>`).join('');
  $('empty').textContent='Choose a video from the list, or add a new one.';
