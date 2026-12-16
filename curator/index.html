@@ -6,61 +6,71 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Piuli curator</title>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f5f0e8,#14162a);--card:light-dark(#fffdf9,#1d2140);--ink:light-dark(#1d2140,#eef0f8);--soft:light-dark(#5b5f78,#a9adc6);--line:light-dark(#ddd5c6,#343a63);--navy:#1d2140;--gold:#e0a43a;--ok:light-dark(#1f7a4d,#5fd39a);--okbg:light-dark(#e3f3ea,#173a2a);--bad:light-dark(#b3261e,#ff8a80);--badbg:light-dark(#fbe6e4,#3e1c1c);--warn:light-dark(#8a5a00,#ffcf70);--warnbg:light-dark(#fdf1d8,#3a2e12)}
+:root{color-scheme:light dark;--bg:light-dark(#f5f0e8,#14162a);--card:light-dark(#fffdf9,#1d2140);--ink:light-dark(#1d2140,#eef0f8);--soft:light-dark(#5b5f78,#a9adc6);--line:light-dark(#ddd5c6,#343a63);--navy:#1d2140;--gold:#e0a43a;--ok:light-dark(#1f7a4d,#5fd39a);--bad:light-dark(#b3261e,#ff8a80);--badbg:light-dark(#fbe6e4,#3e1c1c);--warn:light-dark(#8a5a00,#ffcf70);--warnbg:light-dark(#fdf1d8,#3a2e12)}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.4 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
 button,select,input,textarea{font:inherit;color:inherit}
-button{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer;min-height:34px}
+button{background:var(--card);border:1px solid var(--line);border-radius:7px;padding:4px 8px;cursor:pointer;min-height:30px}
 button:hover{border-color:var(--soft)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
 button.pri{background:var(--navy);color:#fff;border-color:var(--navy);font-weight:600}
 button.chk{background:var(--gold);color:#1d2140;border-color:var(--gold);font-weight:600}
-input,select,textarea{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:16px}
+input,select,textarea{background:var(--card);border:1px solid var(--line);border-radius:7px;padding:4px 6px;font-size:15px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-header{background:var(--navy);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 16px}
-header h1{font-size:18px;font-weight:600;margin:0 10px 0 0}
+header{background:var(--navy);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:7px 14px}
+header h1{font-size:16px;font-weight:600;margin:0 8px 0 0}
 header .tab{background:transparent;color:#cfd3ea;border-color:transparent}header .tab.on{background:#ffffff1f;color:#fff}
 header .sp{flex:1}#prog{font-size:13px;color:#cfd3ea}
 header button.ex{background:var(--gold);color:#1d2140;border-color:var(--gold);font-weight:600}
-main{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:calc(100vh - 56px)}
-#side{border-right:1px solid var(--line);overflow:auto;background:var(--card);position:sticky;top:0;height:calc(100vh - 56px)}
-@media(max-width:820px){main{grid-template-columns:1fr}#side{position:static;height:auto;max-height:260px}}
-#side .f{display:flex;gap:6px;padding:10px;position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line)}
-#side .f select{flex:1;font-size:14px}
-.row{display:flex;gap:8px;align-items:center;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:8px 10px;font-size:13.5px}
+main{display:grid;grid-template-columns:170px minmax(0,1fr);height:calc(100vh - 46px)}
+#side{border-right:1px solid var(--line);overflow:auto;background:var(--card)}
+@media(max-width:820px){main{grid-template-columns:1fr;height:auto}#side{max-height:200px}}
+#side .f{padding:6px;position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line)}
+#side .f select{width:100%;font-size:13px}
+.row{display:flex;gap:6px;align-items:center;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:5px 7px;font-size:13px;min-height:0}
 .row.on{background:light-dark(#ece4d4,#2a3060)}
-.row .ic{width:18px;text-align:center;flex:none;color:var(--ok)}.row .w{flex:1}.row small{color:var(--soft);display:block;font-size:12px}
-.pb{font-size:11px;font-weight:600;border-radius:5px;padding:1px 5px;flex:none}
+.row .ic{width:12px;flex:none;color:var(--ok)}.row .w{flex:1}.row small{color:var(--soft);display:block;font-size:11px}
+.pb{font-size:10px;font-weight:600;border-radius:4px;padding:0 4px;flex:none}
 .p1{background:var(--badbg);color:var(--bad)}.p2{background:var(--warnbg);color:var(--warn)}.p3{background:light-dark(#e6e8f4,#2c3360);color:var(--soft)}
-#ed{padding:14px 18px;max-width:900px}
-#addf{display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:14px;gap:8px;flex-wrap:wrap;align-items:end}
-#addf label{display:flex;flex-direction:column;font-size:12.5px;color:var(--soft);gap:3px}
-#addf .lk{flex:1 1 280px}#addf .lk input{width:100%}
-#ttl{font-size:21px;font-weight:600;margin:0}#sub{color:var(--soft);font-size:13.5px;margin:2px 0 8px}
-#chk{font-size:13.5px;background:var(--warnbg);color:var(--warn);border-radius:8px;padding:6px 10px;margin-bottom:10px}
-#pw{position:relative;width:100%;max-width:720px;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}#pw iframe,#player{position:absolute;inset:0;width:100%;height:100%}
-#empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#aaa;font-size:15px;text-align:center;padding:20px}
-.tr{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0}
-#now{font:600 20px/1 ui-monospace,Menlo,monospace;margin-left:6px}
-.tr label{font-size:13px;color:var(--soft);display:flex;gap:5px;align-items:center}
-.part{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:10px}
-.part h3{margin:0 0 6px;font-size:14px;display:flex;justify-content:space-between;align-items:center}
-.line{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:5px 0}
-.line .lb{width:42px;font-size:13px;color:var(--soft)}
-.line input{width:86px;font-family:ui-monospace,Menlo,monospace}
+#ed{padding:8px 12px;overflow:auto}
+#addf{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px;margin-bottom:8px;gap:6px;flex-wrap:wrap;align-items:end}
+#addf label{display:flex;flex-direction:column;font-size:12px;color:var(--soft);gap:2px}
+#addf .lk{flex:1 1 260px}#addf .lk input{width:100%}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+#ttl{font-size:17px;font-weight:600;margin:0}#sub{color:var(--soft);font-size:13px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:10px;align-items:start}
+@media(max-width:900px){.stage{grid-template-columns:1fr}}
+#pw{position:relative;width:100%;aspect-ratio:16/9;max-height:52vh;background:#000;border-radius:9px;overflow:hidden}#pw iframe,#player{position:absolute;inset:0;width:100%;height:100%}
+#empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#aaa;text-align:center;padding:16px}
+.tr{display:flex;gap:5px;align-items:center;margin-top:5px}
+#now{font:600 17px/1 ui-monospace,Menlo,monospace;margin-left:6px}
+.side2{display:flex;flex-direction:column;gap:7px}
+.set{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:7px;display:grid;grid-template-columns:auto 1fr;gap:5px 6px;align-items:center;font-size:12.5px;color:var(--soft)}
+.set input,.set select{width:100%;font-size:14px;padding:3px 5px}
+#bSave{font-size:17px;padding:10px;min-height:46px}
+.two{display:flex;gap:5px}.two button{flex:1}
+.links{font-size:12px;color:var(--soft);display:flex;flex-wrap:wrap;gap:4px 10px;justify-content:center}
+.links a,.links button{color:var(--soft);background:none;border:0;padding:0;min-height:0;text-decoration:underline;font-size:12px;cursor:pointer}
+#note{width:100%;min-height:38px;resize:vertical;font-size:13px}
+.parts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+@media(max-width:1100px){.parts{grid-template-columns:1fr}}
+.part{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:6px 8px}
+.part h3{margin:0 0 3px;font-size:13px;display:flex;justify-content:space-between;align-items:center}
+.line{display:flex;flex-wrap:wrap;gap:3px;align-items:center;margin:3px 0}
+.line .lb{width:34px;font-size:12px;color:var(--soft)}
+.line input{width:74px;font-family:ui-monospace,Menlo,monospace;font-size:14px}
 .line input.bad{border-color:var(--bad);color:var(--bad)}
-.line button{padding:4px 8px;min-height:32px;font-size:13px}
+.line button{padding:2px 6px;min-height:28px;font-size:12px}
 .line .q{background:transparent}
-#msgs div{border-radius:8px;padding:6px 10px;margin-top:6px;font-size:13.5px}
-.e{background:var(--badbg);color:var(--bad)}.w2{background:var(--warnbg);color:var(--warn)}.g{background:var(--okbg);color:var(--ok)}
-#note{width:100%;margin-top:10px;min-height:42px;resize:vertical}
-.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
-.kb{color:var(--soft);font-size:12.5px;margin-top:14px}
+.add2{display:flex;align-items:center;justify-content:center;min-height:70px}
+#msgs div{border-radius:7px;padding:4px 8px;margin-top:6px;font-size:13px;background:var(--badbg);color:var(--bad)}
+#saved{font-size:12.5px;color:var(--ok);text-align:center;min-height:16px}
+.kb{color:var(--soft);font-size:12px;margin:8px 0 0}
 </style>
 </head>
 <body>
 <header>
-<h1>Piuli curator <span style="font-weight:400;font-size:13px;color:#cfd3ea">v4.1</span></h1>
+<h1>Piuli curator <span style="font-weight:400;font-size:12px;color:#cfd3ea">v6</span></h1>
 <button class="tab on" id="tWork">Work list</button>
 <button class="tab" id="tAdd">+ Add new video</button>
 <span class="sp"></span>
@@ -85,32 +95,28 @@ main{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:calc(100v
 <button class="pri" id="aGo">Load video</button>
 <div id="aErr" style="color:var(--bad);font-size:13px;width:100%"></div>
 </div>
-<p id="ttl">Pick a video</p>
-<p id="sub"></p>
-<div id="chk" hidden></div>
+<div class="top"><p id="ttl">Pick a video</p><span id="sub"></span></div>
+<div class="stage">
+<div>
 <div id="pw"><div id="player"></div><div id="empty">Loading the list…</div></div>
-<div class="tr">
-<button data-j="-1">−1 s</button><button id="bPlay" style="min-width:66px">Play</button><button data-j="1">+1 s</button>
-<span id="now">0:00.0</span>
-<span style="flex:1"></span>
-<label>Speed <select id="spd"><option value="0.25">¼×</option><option value="0.5" selected>½×</option><option value="1">1×</option></select></label>
-<label>Start check <input type="number" id="lenS" min="0.5" max="5" step="0.5" value="1" style="width:64px"> s after Start</label>
-<label>End check <input type="number" id="lenE" min="0.5" max="5" step="0.5" value="2" style="width:64px"> s before End</label>
+<div class="tr"><button data-j="-1">−1 s</button><button id="bPlay" style="min-width:60px">Play</button><button data-j="1">+1 s</button><span id="now">0:00.0</span></div>
 </div>
-<div id="parts"></div>
-<div id="msgs"></div>
-<textarea id="note" placeholder="Note (only if needed)"></textarea>
-<div class="act">
+<div class="side2">
+<div class="set">
+<span>Speed</span><select id="spd"><option value="0.25">¼×</option><option value="0.5" selected>½×</option><option value="1">1×</option></select>
+<span>Start check</span><span style="display:flex;gap:4px;align-items:center"><input type="number" id="lenS" min="0.5" max="5" step="0.5" value="1"> s</span>
+<span>End check</span><span style="display:flex;gap:4px;align-items:center"><input type="number" id="lenE" min="0.5" max="5" step="0.5" value="2"> s</span>
+</div>
 <button class="pri" id="bSave">Save</button>
-<button id="bAll">Play all parts</button>
-<button id="bReset">Undo changes</button>
-<button id="bTodo" hidden>Back to to-do</button>
-<a id="yt" href="#" target="_blank" rel="noopener" style="color:var(--soft);font-size:13px">Open on YouTube</a>
-<span style="flex:1"></span>
-<button id="bNext">Next →</button>
+<div id="saved"></div>
+<div class="two"><button id="bReset">Undo</button><button id="bNext">Next →</button></div>
+<textarea id="note" placeholder="Note (only if needed)"></textarea>
+<div class="links"><button id="bTodo" hidden>Back to to-do</button><button id="bAll">Play all parts</button><a id="yt" href="#" target="_blank" rel="noopener">Open on YouTube</a></div>
 </div>
-<div id="saved" style="font-size:13px;color:var(--ok);margin-top:6px"></div>
-<p class="kb">How: the check plays by itself when a video opens. Check start plays from the Start (what viewers see); Check end plays up to the End and never past it. Tap the Check button again to set the time at that moment, or use −/+ (it replays by itself). Then Save. Keys: [ check start · ] check end · ↑ ↓ ±0.1 · Enter save · Space play/pause · ← → 1 s. Until Piuli's precise stop (#136): keep ends about 0.5 s after the last word.</p>
+</div>
+<div class="parts" id="parts"></div>
+<div id="msgs"></div>
+<p class="kb">Check start / Check end → adjust with − / + (it replays) → Save. Press a Check button again to stop. Keys: [ ] check · ↑ ↓ ±0.1 · Enter save · Space play/pause.</p>
 </section>
 </main>
 <div id="exbox" hidden style="position:fixed;inset:0;background:#0008;display:flex;align-items:center;justify-content:center;padding:16px">
@@ -118,7 +124,7 @@ main{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:calc(100v
 <p style="margin:0 0 8px;font-weight:600">Export ready</p>
 <p id="exinfo" style="margin:0 0 8px;font-size:13.5px;color:var(--soft)"></p>
 <textarea id="extext" readonly style="width:100%;height:160px;font:12px ui-monospace,Menlo,monospace"></textarea>
-<div class="act"><button class="pri" id="exDl">Download file</button><button id="exCp">Copy text</button><span style="flex:1"></span><button id="exX">Close</button></div>
+<div style="display:flex;gap:8px;margin-top:10px"><button class="pri" id="exDl">Download file</button><button id="exCp">Copy text</button><span style="flex:1"></span><button id="exX">Close</button></div>
 </div>
 </div>
 <script>
@@ -137,52 +143,52 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const now=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes())};
 const all=()=>V.concat(S.added);
 const work=()=>V.filter(v=>v.pr);
-let cur=null,P=null,ready=false,durs={},pend=null,chkT=null,probe=null;
+let cur=null,P=null,ready=false,durs={},pend=null,chkT=null,probe=null,mode=null,lastF='e0',show2=false;
 
 const lenOf=it=>durs[it.id]||it.len||0;
-const title=it=>it.col+' · '+it.word+(it.part>1||V.some(o=>o.col===it.col&&o.word===it.word&&o.part===2)?' (video '+it.part+')':'');
+const nVid=it=>V.concat(S.added).filter(o=>o.col===it.col&&o.word===it.word).length;
+const title=it=>it.col+' · '+it.word+(nVid(it)>1?' · video '+it.part+' of '+nVid(it):'');
 
 function renderList(){
  const f=$('filt').value;let L;const W=work();
  if(f==='todo')L=W.filter(v=>!S.rev[v.k]);else if(f==='done')L=all().filter(v=>S.rev[v.k]);else if(f==='work')L=W;else if(f==='added')L=S.added;else L=all();
  L=L.slice().sort((a,b)=>(a.pr||9)-(b.pr||9)||a.col.localeCompare(b.col)||a.word.localeCompare(b.word)||a.part-b.part);
- $('list').innerHTML=L.length?L.map(v=>`<button class="row${cur&&cur.k===v.k?' on':''}" data-k="${esc(v.k)}"><span class="ic">${S.rev[v.k]?'✓':''}</span><span class="w">${esc(v.word)}${v.part>1?' (2)':''}<small>${esc(v.col)}</small></span>${v.pr?`<span class="pb p${v.pr}">P${v.pr}</span>`:v.added?'<span class="pb p3">new</span>':''}</button>`).join(''):'<p style="padding:14px;color:var(--soft);font-size:13.5px">Nothing here.</p>';
+ $('list').innerHTML=L.length?L.map(v=>`<button class="row${cur&&cur.k===v.k?' on':''}" data-k="${esc(v.k)}"><span class="ic">${S.rev[v.k]?'✓':''}</span><span class="w">${esc(v.word)}${nVid(v)>1?' · v'+v.part:''}<small>${esc(v.col)}</small></span>${v.pr?`<span class="pb p${v.pr}">P${v.pr}</span>`:v.added?'<span class="pb p3">new</span>':''}</button>`).join(''):'<p style="padding:10px;color:var(--soft);font-size:13px">Nothing here.</p>';
  const d=W.filter(v=>S.rev[v.k]).length;$('prog').textContent=d+' of '+W.length+' done'+(S.added.length?' · '+S.added.length+' added':'');
 }
 $('filt').onchange=renderList;
 $('list').onclick=e=>{const b=e.target.closest('.row');if(b)open(all().find(v=>v.k===b.dataset.k))};
 
 const segsOf=it=>{const r=S.rev[it.k];return (r&&r.segs)||it.segs};
-
 function nud(f){return [-1,-0.5,-0.1,0.1,0.5,1].map(d=>`<button data-n="${f}" data-d="${d}">${d>0?'+':'−'}${Math.abs(d)}</button>`).join('')}
 function partHTML(i){
- return `<div class="part"><h3>Part ${i+1}${i?' <span style="font-weight:400;font-size:12px;color:var(--soft)">optional — only for a second cut</span>':''}${i?`<button class="q" data-clear="1" style="font-size:12px;min-height:28px">Clear part 2</button>`:''}</h3>
- <div class="line"><span class="lb">Start</span><input id="s${i}" aria-label="Part ${i+1} start" placeholder="${i?'—':''}">${nud('s'+i)}${i?'':'<button class="q" data-zero="0">From 0:00</button>'}<button class="chk" data-cs="${i}" id="cs${i}">Check start</button></div>
- <div class="line"><span class="lb">End</span><input id="e${i}" aria-label="Part ${i+1} end" placeholder="${i?'—':''}">${nud('e'+i)}<button class="q" data-full="${i}">To the end</button><button class="chk" data-ce="${i}" id="ce${i}">Check end</button></div></div>`;
+ return `<div class="part"><h3>Part ${i+1}${i?'<button class="q" data-clear="1" style="font-size:11px;min-height:24px">Remove part 2</button>':''}</h3>
+ <div class="line"><span class="lb">Start</span><input id="s${i}" aria-label="Part ${i+1} start">${nud('s'+i)}${i?'':'<button class="q" data-zero="0">0:00</button>'}<button class="chk" data-cs="${i}" id="cs${i}">Check start</button></div>
+ <div class="line"><span class="lb">End</span><input id="e${i}" aria-label="Part ${i+1} end">${nud('e'+i)}<button class="q" data-full="${i}">To end</button><button class="chk" data-ce="${i}" id="ce${i}">Check end</button></div></div>`;
 }
-$('parts').innerHTML=partHTML(0)+partHTML(1);
+$('parts').innerHTML=partHTML(0)+`<div id="p2wrap">${partHTML(1)}</div><div id="p2add" class="part add2"><button class="q" id="bAdd2">+ Add part 2</button></div>`;
+function showPart2(on){show2=on;$('p2wrap').hidden=!on;$('p2add').hidden=on}
+$('bAdd2').onclick=()=>showPart2(true);
 
-function fill(segs){for(let i=0;i<2;i++){$('s'+i).value=segs[i]?fmt(segs[i][0]):'';$('e'+i).value=segs[i]?fmt(segs[i][1]):'';}check()}
-
+function fill(segs){for(let i=0;i<2;i++){$('s'+i).value=segs[i]?fmt(segs[i][0]):'';$('e'+i).value=segs[i]?fmt(segs[i][1]):'';}showPart2(segs.length>1);check()}
 function setSub(){if(!cur)return;const L=lenOf(cur);$('sub').textContent=[cur.ch||cur.author||'',cur.vt||'','real length '+(L?fmt(L):'… (press Play once)')].filter(Boolean).join(' · ')}
 
 function open(it){
  if(!it)return;stopCheck();cur=it;showAdd(false);
  $('ttl').textContent=title(it);setSub();
- $('chk').hidden=!it.chk;$('chk').textContent=it.chk?'What to check: '+it.chk:'';
  const r=S.rev[it.k];$('note').value=r?r.note||'':(it.note||'');
  fill(segsOf(it));
  $('yt').href='https://youtu.be/'+it.id+'?t='+Math.floor(segsOf(it)[0][0]);
  $('saved').textContent=r?'Saved · '+r.at:'';$('bTodo').hidden=!r;
  $('empty').hidden=true;
- if(ready){P.cueVideoById({videoId:it.id,startSeconds:segsOf(it)[0][0]});autoCheck()}else pend=it;
+ if(ready)P.cueVideoById({videoId:it.id,startSeconds:segsOf(it)[0][0]});else pend=it;
  renderList();
 }
-function autoCheck(){if(!cur||cur.added)return;const s0=val('s0');setTimeout(()=>{if(s0&&s0>0)runCheck('s',0);else runCheck('e',0)},600)}
 
 function readSegs(){
  const out=[],errs=[];
  for(let i=0;i<2;i++){
+  if(i===1&&!show2)continue;
   const s=parse($('s'+i).value),e=parse($('e'+i).value);
   $('s'+i).classList.toggle('bad',Number.isNaN(s));$('e'+i).classList.toggle('bad',Number.isNaN(e));
   if(s==null&&e==null)continue;
@@ -193,56 +199,48 @@ function readSegs(){
  return{out,errs};
 }
 function check(){
- const m=[];const{out,errs}=readSegs();errs.forEach(t=>m.push(['e',t]));
+ const m=[];const{out,errs}=readSegs();m.push(...errs);
  const L=cur?lenOf(cur):0;
- if(!out.length&&!errs.length)m.push(['e','Part 1 needs a start and an end.']);
+ if(!out.length&&!errs.length)m.push('Part 1 needs a start and an end.');
  out.forEach(([s,e,i],n)=>{
   const p='Part '+(i+1)+': ';
-  if(e<=s)m.push(['e',p+'the end must be after the start.']);
-  if(L&&e>L+0.05)m.push(['e',p+'the end '+fmt(e)+' is past the real end ('+fmt(L)+'). Use “To the end” or an earlier time.']);
-  if(n>0&&s<out[n-1][1])m.push(['e','Part 2 must start after part 1 ends.']);
+  if(e<=s)m.push(p+'the end must be after the start.');
+  if(L&&e>L+0.05)m.push(p+'the end '+fmt(e)+' is past the real end ('+fmt(L)+').');
+  if(n>0&&s<out[n-1][1])m.push('Part 2 must start after part 1 ends.');
  });
- $('msgs').innerHTML=m.map(([c,t])=>`<div class="${c}">${esc(t)}</div>`).join('');
- return{segs:out.map(x=>[x[0],x[1]]),hard:m.some(x=>x[0]==='e')};
+ $('msgs').innerHTML=m.map(t=>`<div>${esc(t)}</div>`).join('');
+ return{segs:out.map(x=>[x[0],x[1]]),hard:m.length>0};
 }
 document.addEventListener('input',e=>{if(/^[se][01]$/.test(e.target.id)){check();$('saved').textContent=''}});
 
 const ct=()=>ready&&P.getCurrentTime?r1(P.getCurrentTime()):0;
-let mode=null; // {f:'s0'|'e0'...}
-function btnLabels(){['s','e'].forEach(k=>[0,1].forEach(i=>{const b=$((k==='s'?'cs':'ce')+i);if(b)b.textContent=(mode&&mode.f===k+i)?'Tap = set here':(k==='s'?'Check start':'Check end')}))}
+function btnLabels(){['s','e'].forEach(k=>[0,1].forEach(i=>{const b=$((k==='s'?'cs':'ce')+i);if(b)b.textContent=(mode===k+i)?'Stop':(k==='s'?'Check start':'Check end')}))}
 function softStop(){if(!ready)return;try{P.mute()}catch(e){}P.pauseVideo();setTimeout(()=>{try{P.setPlaybackRate(1);P.unMute()}catch(e){}},400)}
 function stopCheck(){if(chkT){clearInterval(chkT);chkT=null}mode=null;btnLabels()}
 function playRange(from,to,rate,f){
  if(!ready||!cur)return;stopCheck();
- try{P.unMute()}catch(e){}P.setPlaybackRate(rate);P.seekTo(Math.max(0,from),true);P.playVideo();mode=f?{f}:null;btnLabels();
+ try{P.unMute()}catch(e){}P.setPlaybackRate(rate);P.seekTo(Math.max(0,from),true);P.playVideo();mode=f||null;btnLabels();
  chkT=setInterval(()=>{const t=P.getCurrentTime();if(t>=to-0.03){softStop();stopCheck()}},25);
 }
 const lead=id=>{const v=+$(id).value;return isNaN(v)?1:Math.min(5,Math.max(0.5,v))};
-function runCheck(k,i){
- const rate=+$('spd').value;
- if(k==='e'){const e1=val('e'+i),s1=val('s'+i);if(e1==null){$('msgs').innerHTML='<div class="e">Set an End first.</div>';return}playRange(Math.max(s1??0,e1-lead('lenE')),e1,rate,'e'+i)}
- else{const s1=val('s'+i);if(s1==null){$('msgs').innerHTML='<div class="e">Set a Start first.</div>';return}playRange(s1,s1+lead('lenS'),rate,'s'+i)}
- lastF=k+i;
-}
-function toggleCheck(k,i){
- const f=k+i;
- if(mode&&mode.f===f&&ready&&P.getPlayerState()===1){const t=ct();softStop();stopCheck();$(f).value=fmt(t);lastF=f;check();$('saved').textContent='';return}
- runCheck(k,i);
-}
-let lastF='e0';
 function val(id){const v=parse($(id).value);return (v==null||Number.isNaN(v))?null:v}
+function runCheck(k,i){
+ const rate=+$('spd').value;lastF=k+i;
+ if(k==='e'){const e1=val('e'+i),s1=val('s'+i);if(e1==null){$('msgs').innerHTML='<div>Set an End first.</div>';return}playRange(Math.max(s1??0,e1-lead('lenE')),e1,rate,'e'+i)}
+ else{const s1=val('s'+i);if(s1==null){$('msgs').innerHTML='<div>Set a Start first.</div>';return}playRange(s1,s1+lead('lenS'),rate,'s'+i)}
+}
+function toggleCheck(k,i){if(mode===k+i){softStop();stopCheck();return}runCheck(k,i)}
+function nudge(f,dd){const v=val(f);const base=v==null?ct():v;$(f).value=fmt(Math.max(0,r1(base+dd)));check();$('saved').textContent='';runCheck(f[0],+f[1])}
 $('parts').addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b||!cur)return;const d=b.dataset;
  if(d.n){nudge(d.n,+d.d);return}
- if(d.set){$(d.set).value=fmt(ct());check();return}
- if(d.zero!=null){$('s0').value=fmt(0);check();runCheck('s',0);return}
- if(d.full!=null){const L=lenOf(cur);if(!L){$('msgs').innerHTML='<div class="e">Press Play once so the tool can read the real length.</div>';return}$('e'+d.full).value=fmt(Math.floor((L-0.5)*10)/10);check();runCheck('e',+d.full);return}
- if(d.clear){$('s1').value='';$('e1').value='';check();return}
+ if(d.zero!=null){$('s0').value=fmt(0);check();return}
+ if(d.full!=null){const L=lenOf(cur);if(!L){$('msgs').innerHTML='<div>Press Play once so the tool can read the real length.</div>';return}$('e'+d.full).value=fmt(Math.floor((L-0.5)*10)/10);check();return}
+ if(d.clear){$('s1').value='';$('e1').value='';showPart2(false);check();return}
  if(d.ce!=null){toggleCheck('e',+d.ce);return}
  if(d.cs!=null){toggleCheck('s',+d.cs);return}
 });
-function nudge(f,dd){const v=val(f);const base=v==null?ct():v;$(f).value=fmt(Math.max(0,r1(base+dd)));check();$('saved').textContent='';lastF=f;runCheck(f[0],+f[1])}
-$('bAll').onclick=()=>{const{out}=readSegs();if(!out.length||!ready)return;stopCheck();let k=0;P.seekTo(out[0][0],true);P.playVideo();
+$('bAll').onclick=()=>{const{out}=readSegs();if(!out.length||!ready)return;stopCheck();let k=0;try{P.unMute();P.setPlaybackRate(1)}catch(e){}P.seekTo(out[0][0],true);P.playVideo();
  chkT=setInterval(()=>{const t=P.getCurrentTime();if(t>=out[k][1]-0.03){k++;if(k<out.length)P.seekTo(out[k][0],true);else{softStop();stopCheck()}}},25)};
 $('bPlay').onclick=()=>{if(!ready)return;stopCheck();if(P.getPlayerState()===1)softStop();else{try{P.setPlaybackRate(1);P.unMute()}catch(e){}P.playVideo()}};
 document.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>jump(+b.dataset.j));
@@ -250,7 +248,7 @@ function jump(d){if(!ready)return;stopCheck();P.seekTo(Math.max(0,ct()+d),true)}
 
 $('bSave').onclick=()=>{
  if(!cur)return;const c=check();
- if(c.hard){$('saved').textContent='';$('msgs').insertAdjacentHTML('afterbegin','<div class="e">Fix the red items first.</div>');return}
+ if(c.hard){$('saved').textContent='';$('msgs').insertAdjacentHTML('afterbegin','<div>Fix the red items first.</div>');return}
  S.rev[cur.k]={st:'saved',segs:c.segs,note:$('note').value.trim(),at:now()};
  if(cur.added){cur.segs=c.segs;cur.note=$('note').value.trim()}
  save();$('saved').textContent='Saved · '+S.rev[cur.k].at;$('bTodo').hidden=false;renderList();setTimeout(next,400);
@@ -266,7 +264,7 @@ document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target
  else if(e.key==='ArrowLeft'){e.preventDefault();jump(-1)}
  else if(e.key==='ArrowRight'){e.preventDefault();jump(1)}
  else if(e.key==='['){e.preventDefault();toggleCheck('s',0)}
- else if(e.key===']'||e.key==='c'||e.key==='C'){e.preventDefault();toggleCheck('e',0)}
+ else if(e.key===']'){e.preventDefault();toggleCheck('e',0)}
  else if(e.key==='ArrowUp'){e.preventDefault();nudge(lastF,0.1)}
  else if(e.key==='ArrowDown'){e.preventDefault();nudge(lastF,-0.1)}
  else if(e.key==='Enter'){e.preventDefault();$('bSave').click()}});
@@ -286,7 +284,6 @@ $('aGo').onclick=()=>{
  save();$('filt').value='added';open(it);showAdd(true);
  if(ready){pend=null;P.loadVideoById({videoId:id,startSeconds:0});probe=it}
 };
-
 function onState(e){
  if(!cur)return;
  let d=P.getDuration&&P.getDuration();
@@ -302,7 +299,7 @@ setInterval(()=>{if(ready&&P.getCurrentTime)$('now').textContent=fmt(P.getCurren
 function payload(){
  const rows=Object.entries(S.rev).map(([k,r])=>{const v=all().find(x=>x.k===k)||{};return{key:k,collection:v.col,word:v.word,video:v.part,youtubeId:v.id,segments:r.segs.map(([s,e])=>({start:s,end:e})),realLength:durs[v.id]||v.len,note:r.note||undefined,at:r.at}});
  const add=S.added.map(v=>({key:v.k,collection:v.col,word:v.word,video:v.part,youtubeId:v.id,title:v.vt,channel:v.author,realLength:v.len||null,segments:segsOf(v).map(([s,e])=>({start:s,end:e})),saved:!!S.rev[v.k],note:(S.rev[v.k]&&S.rev[v.k].note)||v.note||undefined}));
- return{tool:'piuli-curator',version:2,list:LISTV,exported:now(),saved:rows,added:add,state:S};
+ return{tool:'piuli-curator',version:6,list:LISTV,exported:now(),saved:rows,added:add,state:S};
 }
 let exName='';
 $('bExport').onclick=()=>{const p=payload();$('extext').value=JSON.stringify(p,null,1);exName='Piuli_Curator_Export_'+p.exported.replace(/[ :]/g,'-')+'.json';
@@ -314,7 +311,6 @@ $('bLoad').onclick=()=>$('fLoad').click();
 $('fLoad').onchange=async()=>{const f=$('fLoad').files[0];if(!f)return;try{const j=JSON.parse(await f.text());if(j.tool!=='piuli-curator'||!j.state)throw 0;S={rev:j.state.rev||{},added:j.state.added||[]};for(const k in S.rev){const r=S.rev[k];if(r.st==='ok'||r.st==='new')r.st='saved'}save();cur=null;renderList();$('ttl').textContent='Backup loaded';$('sub').textContent=Object.keys(S.rev).length+' saved videos restored.'}catch(e){$('ttl').textContent='That file is not a curator backup.'}$('fLoad').value=''};
 
 window.onYouTubeIframeAPIReady=()=>{P=new YT.Player('player',{width:'100%',height:'100%',playerVars:{rel:0,playsinline:1,modestbranding:1},events:{onReady:()=>{ready=true;if(pend){open(pend);pend=null}},onStateChange:onState}})};
-
 fetch('list.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
  V=j.items;LISTV=j.version||'';
  const cols=[...new Set(V.map(v=>v.col).concat(j.newCollections||['Acts of Kindness']))].sort();
