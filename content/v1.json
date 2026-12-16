@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "2026-12-13.1",
+ "version": "2026-12-15.1",
  "collections": [
   {
    "id": "c3v0",
@@ -18,7 +18,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 120
+       "end": 132
       }
      ],
      "intro": "Belief. An Olympic final. Two sets down. Twice, they are one point from silver. Is it over?",
@@ -51,8 +51,8 @@
      "youtubeId": "e-ldwePuoW0",
      "segments": [
       {
-       "start": 260,
-       "end": 336
+       "start": 263.7,
+       "end": 337
       }
      ],
      "intro": "Dream. His mother takes her energetic boy to a pool. Years later, Michael goes for eight golds.",
@@ -83,7 +83,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 165
+       "end": 165.5
       }
      ],
      "intro": "Endurance. He trains day and night in heavy army boots. Now, Emil competes in an event he has never tried before.",
@@ -115,7 +115,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 181
+       "end": 181.7
       }
      ],
      "intro": "Excellence. At six, a coach spots her doing cartwheels in a schoolyard. Eight years later, the world is watching Nadia.",
@@ -178,11 +178,11 @@
      "segments": [
       {
        "start": 0,
-       "end": 28
+       "end": 32
       },
       {
        "start": 311,
-       "end": 412
+       "end": 412.1
       }
      ],
      "intro": "Humility. He could live anywhere. At his training camp in Kenya, Eliud still cleans the toilets. Now, Rio 2016.",
@@ -252,7 +252,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 160
+       "end": 161.5
       }
      ],
      "intro": "Joy. At 11, an illness changes her body forever. But not what she loves most. Eight years later, Bebe shows the world.",
@@ -283,7 +283,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 80
+       "end": 81.3
       }
      ],
      "intro": "Limitless. The world record grows a few centimetres at a time. Every jumper knows it. This time… Bob starts his run.",
@@ -343,8 +343,8 @@
      "youtubeId": "w_Nygi01VqI",
      "segments": [
       {
-       "start": 4,
-       "end": 84
+       "start": 5,
+       "end": 80.9
       }
      ],
      "intro": "Simplicity. A guard of the emperor arrives in Rome. The shoes they give him do not fit. So Abebe decides…",
@@ -433,8 +433,8 @@
      "youtubeId": "CXvs1vwiD0M",
      "segments": [
       {
-       "start": 26,
-       "end": 280
+       "start": 27.7,
+       "end": 280.5
       }
      ],
      "intro": "Education. Pakistan, 2009. In her town, girls were banned from school. Malala spoke up, and almost paid with her life.",
@@ -465,7 +465,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 286
+       "end": 286.3
       }
      ],
      "intro": "Equality. Washington, 1963. A quarter of a million people gather. Martin Luther King shares his dream for the United States.",
@@ -527,7 +527,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 104
+       "end": 104.2
       }
      ],
      "intro": "Gratitude. 1939. A baseball legend learns his illness has no cure. Lou Gehrig faces the crowd, and simply thanks them.",
@@ -589,7 +589,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 68
+       "end": 67
       }
      ],
      "intro": "Liberty. 1987. A wall divides Berlin. Against advice, Ronald Reagan stands on the western side, and challenges the Soviet leader.",
@@ -624,12 +624,12 @@
      "youtubeId": "ji5_MqicxSo",
      "segments": [
       {
-       "start": 0,
-       "end": 124
+       "start": 12,
+       "end": 125
       },
       {
        "start": 4408,
-       "end": 4520
+       "end": 4517
       }
      ],
      "intro": "Living. With cancer and only a few months to live, professor Randy Pausch gives one last lecture at his university.",
@@ -691,12 +691,12 @@
      "youtubeId": "F_kVbLubBxM",
      "segments": [
       {
-       "start": 100,
+       "start": 102,
        "end": 327
       },
       {
-       "start": 674,
-       "end": 702
+       "start": 673.5,
+       "end": 704
       }
      ],
      "intro": "Solidarity. Poland, 1980. Fired from his shipyard job, Lech Wałęsa returns to lead a strike that changes the world.",
@@ -725,8 +725,8 @@
      "youtubeId": "HuoVM9nm42E",
      "segments": [
       {
-       "start": 43,
-       "end": 174
+       "start": 45,
+       "end": 175
       }
      ],
      "intro": "Spirit. 1993. Facing cancer, a basketball coach takes the stage. Jim Valvano makes the whole room laugh, think, and cry.",
@@ -758,8 +758,8 @@
      "youtubeId": "Uncfi9cgZWo",
      "segments": [
       {
-       "start": 265,
-       "end": 543
+       "start": 267.9,
+       "end": 539
       }
      ],
      "intro": "Understanding. 2024. Israelis and Palestinians, at war again. At a peace rally, Yuval Noah Harari challenges his people to think differently.",
@@ -905,8 +905,8 @@
      "youtubeId": "J8hzJxb0rpc",
      "segments": [
       {
-       "start": 4,
-       "end": 219
+       "start": 7,
+       "end": 218
       }
      ],
      "intro": "Connection. Before 1990, it did not exist. Today, it links billions of us. Its creator gave it away for free.",
@@ -935,8 +935,8 @@
      "youtubeId": "Eup2J0oAq9Y",
      "segments": [
       {
-       "start": 7,
-       "end": 200
+       "start": 12,
+       "end": 198.8
       }
      ],
      "intro": "Direction. For thousands of years, sailors stayed close to the shore. Far at sea, they were lost. Then, a needle.",
@@ -966,8 +966,8 @@
      "youtubeId": "XzG1aPw7YBc",
      "segments": [
       {
-       "start": 0,
-       "end": 174
+       "start": 5.1,
+       "end": 174.6
       }
      ],
      "intro": "Ease. For ages, humans carried or dragged heavy loads. Then, someone placed logs underneath, and the load rolled.",
@@ -1060,8 +1060,8 @@
      "youtubeId": "RGMAZ4DwuH8",
      "segments": [
       {
-       "start": 16,
-       "end": 190
+       "start": 20,
+       "end": 190.4
       }
      ],
      "intro": "Immortality. A smile, a face, an event: every moment used to fade. Then, a dark box kept it forever.",
@@ -1090,8 +1090,8 @@
      "youtubeId": "_YqYtdPUis4",
      "segments": [
       {
-       "start": 0,
-       "end": 241
+       "start": 6.5,
+       "end": 241.2
       }
      ],
      "intro": "Knowledge. In the Middle Ages, a book took months to copy; few could read. Now, books belong to everyone.",
@@ -1120,8 +1120,8 @@
      "youtubeId": "o1_D4FscMnU",
      "segments": [
       {
-       "start": 5,
-       "end": 303
+       "start": 7,
+       "end": 303.5
       }
      ],
      "intro": "Nourishment. A century ago, the world feared famine. Nowadays, about half of us eat thanks to one idea.",
@@ -1151,8 +1151,8 @@
      "youtubeId": "yqUFy-t4MlQ",
      "segments": [
       {
-       "start": 0,
-       "end": 257
+       "start": 6.5,
+       "end": 258.2
       }
      ],
      "intro": "Protection. For centuries, one disease killed hundreds of millions: nobles, priests and farmers, equally. At last, it is gone. How?",
@@ -1281,8 +1281,8 @@
      "youtubeId": "N2A60NCFfN0",
      "segments": [
       {
-       "start": 0,
-       "end": 87
+       "start": 1,
+       "end": 86.4
       }
      ],
      "intro": "Courage. 1964. A 45-year-old lawyer on trial. The judge will decide: the death penalty, or life in prison. Nelson Mandela stands up and says…",
@@ -1432,7 +1432,7 @@
      "youtubeId": "nQJ7wLp9lA4",
      "segments": [
       {
-       "start": 43,
+       "start": 42.6,
        "end": 353
       }
      ],
@@ -1480,7 +1480,7 @@
      "youtubeId": "K0qeKK-dt0g",
      "segments": [
       {
-       "start": 1373,
+       "start": 1378,
        "end": 1663
       }
      ],
@@ -1538,8 +1538,8 @@
      "youtubeId": "3el1Kp7clsA",
      "segments": [
       {
-       "start": 0,
-       "end": 274
+       "start": 4.8,
+       "end": 274.1
       }
      ],
      "intro": "Awareness. A voice in our head talks all day, and we believe it. Author Michael Singer helps us step back.",
@@ -1601,8 +1601,8 @@
      "youtubeId": "1Evwgu369Jw",
      "segments": [
       {
-       "start": 8,
-       "end": 168
+       "start": 9,
+       "end": 160.8
       }
      ],
      "intro": "Empathy. When a friend shares their pain, we look for a silver lining. Researcher Brené Brown shows what truly helps.",
@@ -1700,7 +1700,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 74
+       "end": 74.4
       }
      ],
      "intro": "Happiness. We chase it in things and success, yet it slips away. Scientist Matthieu Ricard shares a simple secret.",
@@ -1731,7 +1731,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 190.5
+       "end": 190.7
       }
      ],
      "intro": "Listen. When someone we love is suffering, we rush to fix it or to answer. Teacher Thich Nhat Hanh offers another way.",
@@ -1824,7 +1824,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 253.9
+       "end": 253.3
       }
      ],
      "intro": "Own path. As children, we choose love over being ourselves. Breaking free is one of life's hardest changes. Physician Gabor Maté explains.",
@@ -1854,7 +1854,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 99
+       "end": 100
       }
      ],
      "intro": "Rainbow. Hard days come to everyone, and we wait for someone to lift us. Poet Maya Angelou asks us to be that someone.",
@@ -1996,8 +1996,8 @@
      "youtubeId": "JEFbfwg9dek",
      "segments": [
       {
-       "start": 429.5,
-       "end": 569
+       "start": 429,
+       "end": 568.9
       },
       {
        "start": 702,
@@ -2031,8 +2031,8 @@
      "youtubeId": "kYfNvmF0Bqw",
      "segments": [
       {
-       "start": 7,
-       "end": 99
+       "start": 8.4,
+       "end": 97.7
       }
      ],
      "intro": "Influence. We are told to accept the world and fit in. Steve Jobs did something different, and tells us how.",
@@ -2063,11 +2063,11 @@
      "segments": [
       {
        "start": 0,
-       "end": 45.5
+       "end": 45.3
       },
       {
-       "start": 103.5,
-       "end": 355
+       "start": 103.8,
+       "end": 354.9
       }
      ],
      "intro": "Little things. We want to change the world, but where do we start? Navy SEAL William McRaven has a surprising answer.",
@@ -2100,7 +2100,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 138
+       "end": 158.5
       }
      ],
      "intro": "No regrets. At a crossroads, we often take the safe path. Jeff Bezos found a simple test to decide.",
@@ -2194,7 +2194,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 135
+       "end": 133.2
       }
      ],
      "intro": "Question. In a meeting, something isn't clear, but many of us just nod along. Author Simon Sinek does the opposite.",
@@ -2224,8 +2224,8 @@
      "youtubeId": "H14bBuluwB8",
      "segments": [
       {
-       "start": 11,
-       "end": 291
+       "start": 12.5,
+       "end": 291.5
       }
      ],
      "intro": "Stamina. When it gets hard, many of us quit. Psychologist Angela Duckworth found what keeps people going.",
@@ -2254,8 +2254,8 @@
      "youtubeId": "iG9CE55wbtY",
      "segments": [
       {
-       "start": 903,
-       "end": 1159
+       "start": 904,
+       "end": 1160
       }
      ],
      "intro": "Talent. Many of us grow up believing we have no special talent. Educator Ken Robinson invites us to look again.",
@@ -2286,7 +2286,7 @@
      "segments": [
       {
        "start": 595,
-       "end": 820
+       "end": 820.2
       }
      ],
      "intro": "Today. Our dreams have no deadline, so we keep postponing them. Writer Tim Urban shows what that really costs.",
@@ -2362,7 +2362,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 137
+       "end": 134
       }
      ],
      "intro": "Daring. A Caribbean island. Sun, sea… and no snow. A few young men have a winter dream.",
@@ -2415,8 +2415,8 @@
      "youtubeId": "yrboO72eJKg",
      "segments": [
       {
-       "start": 208,
-       "end": 362
+       "start": 209.3,
+       "end": 362.9
       }
      ],
      "intro": "Family. Years of training, injury after injury. His father, there from the start. Now, Derek lines up.",
@@ -2445,8 +2445,8 @@
      "youtubeId": "lzn_mAsNaU4",
      "segments": [
       {
-       "start": 37,
-       "end": 260
+       "start": 37.5,
+       "end": 260.5
       }
      ],
      "intro": "Grit. His parents taught him one thing: what you start, you finish. On this night, John remembers their words.",
@@ -2527,8 +2527,8 @@
      "youtubeId": "uXLSzwJoT4M",
      "segments": [
       {
-       "start": 0,
-       "end": 137
+       "start": 3,
+       "end": 134.5
       }
      ],
      "intro": "Possibility. They lost their legs, or the use of them. Not their love for the game. So the game changed for them.",
@@ -2607,8 +2607,8 @@
      "youtubeId": "8Yc3Mj-IGUc",
      "segments": [
       {
-       "start": 0,
-       "end": 127
+       "start": 4,
+       "end": 121.5
       }
      ],
      "intro": "Trust. Four players, eyes covered. Voices guide them. Now, a whole stadium falls silent. Listen closely.",
@@ -2635,7 +2635,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 71
+       "end": 71.6
       }
      ],
      "intro": "Vision. A young Frenchman dreams of bringing the world together through sport. Where did it all begin? With Pierre’s pen.",
@@ -2674,12 +2674,12 @@
      "youtubeId": "LxZkdQfgot8",
      "segments": [
       {
-       "start": 7,
+       "start": 6,
        "end": 157
       },
       {
-       "start": 225,
-       "end": 353
+       "start": 224.4,
+       "end": 336
       }
      ],
      "intro": "Bravery. Warsaw, 1942. Behind the ghetto walls, children were dying. Irena Sendler secretly smuggled them out, one by one.",
@@ -2708,7 +2708,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 298
+       "end": 297.7
       }
      ],
      "intro": "Compassion. Abandoned babies, the sick, the forgotten dead. Abdul Sattar Edhi refused no one, and built Pakistan's hope.",
@@ -2741,8 +2741,8 @@
      "youtubeId": "Lfh8BspBIK0",
      "segments": [
       {
-       "start": 0,
-       "end": 136
+       "start": 4,
+       "end": 135.5
       }
      ],
      "intro": "Conscience. Rwanda, 1994. First, hate on the radio. Then, the killing. Unarmed, following his heart, Mbaye Diagne saved hundreds.",
@@ -2839,12 +2839,12 @@
      "youtubeId": "crjU5hu2fag",
      "segments": [
       {
-       "start": 11,
-       "end": 115
+       "start": 12.5,
+       "end": 113
       },
       {
-       "start": 128,
-       "end": 320
+       "start": 129.1,
+       "end": 319.3
       }
      ],
      "intro": "Ingenuity. Famine forced William Kamkwamba, fourteen, out of school. With a library book and scrap, he brought electricity home.",
@@ -2875,8 +2875,8 @@
      "youtubeId": "c0aoifNziKQ",
      "segments": [
       {
-       "start": 613,
-       "end": 913
+       "start": 613.3,
+       "end": 914.5
       }
      ],
      "intro": "Initiative. 1938. A London stockbroker skips his ski holiday to go to Prague. Nicholas Winton quietly saves hundreds of children.",
@@ -2907,8 +2907,8 @@
      "youtubeId": "8Y6XwgHY3P4",
      "segments": [
       {
-       "start": 0,
-       "end": 122
+       "start": 3.5,
+       "end": 115
       }
      ],
      "intro": "Peace. Liberia, fourteen years of war. Christian and Muslim women united. Leymah Gbowee led them until the killing stopped.",
@@ -2940,8 +2940,8 @@
      "youtubeId": "6qqqVwM6bMM",
      "segments": [
       {
-       "start": 811,
-       "end": 1110
+       "start": 814.6,
+       "end": 1110.5
       }
      ],
      "intro": "Respect. An elite education, a bright future ahead. Bunker Roy chose the villages, and trusted the poorest to become engineers.",
@@ -3009,7 +3009,7 @@
      "segments": [
       {
        "start": 31,
-       "end": 331
+       "end": 332
       }
      ],
      "intro": "Willpower. His wife fell on the hill. Isolated. Help was too far. Dashrath Manjhi relentlessly built the unimaginable connection.",
@@ -3041,8 +3041,8 @@
      "youtubeId": "HkZDSqyE1do",
      "segments": [
       {
-       "start": 441,
-       "end": 737
+       "start": 442,
+       "end": 738
       }
      ],
      "intro": "Zeal. Floods had left a sandbar bare, with no shade. Every day for decades, Jadav Payeng planted a forest.",
@@ -3116,7 +3116,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 209
+       "end": 210.1
       }
      ],
      "intro": "Choice. A critique. A compliment. Both wait for our response. Who decides it? Listen to an old story.",
@@ -3151,7 +3151,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 171
+       "end": 171.9
       }
      ],
      "intro": "Determination. Your goal is upstream. The current pushes you back, again and again. What keeps you going? Watch the salmon.",
@@ -3246,7 +3246,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 265
+       "end": 265.1
       }
      ],
      "intro": "Leap. We stand at the edge of something new. Ahead, the unknown. Behind, everything we know. What do we do?",
@@ -3279,7 +3279,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 286
+       "end": 286.6
       }
      ],
      "intro": "Legacy. Life is a long journey. One day, our body grows tired. Is that the end?",
@@ -3406,8 +3406,8 @@
      "youtubeId": "IGMW6YWjMxw",
      "segments": [
       {
-       "start": 0,
-       "end": 116
+       "start": 10,
+       "end": 116.2
       }
      ],
      "intro": "Responsibility. A huge challenge appears. Everyone watches… sure nothing can be done. Wait. Really? Listen to Wangari.",
@@ -3482,7 +3482,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 210
+       "end": 210.9
       }
      ],
      "intro": "Adventure. At 14, Colin leaves Scotland for a land on the other side of the world. What does he find there?",
@@ -3577,7 +3577,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 175
+       "end": 175.9
       }
      ],
      "intro": "Colour. A dream comes true after years. Some of us keep it quiet. Kizz Daniel paints the town.",
@@ -3607,8 +3607,8 @@
      "youtubeId": "YXnjy5YlDwk",
      "segments": [
       {
-       "start": 26,
-       "end": 315
+       "start": 26.1,
+       "end": 316
       }
      ],
      "intro": "Life. Heavy days. Light days. They just come. How we live them is our choice. Marc sings his.",
@@ -3674,7 +3674,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 206
+       "end": 206.9
       }
      ],
      "intro": "Oneness. Gunmen attack a singer at his home. Two days later, he sings for 80,000 people. Bob has one message.",
@@ -3703,7 +3703,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 246
+       "end": 247
       }
      ],
      "intro": "Play. Growing up, we forget it. We worry how we look. In Seoul, PSY doesn't. The world plays along.",
@@ -3827,8 +3827,8 @@
      "youtubeId": "04854XqcfCY",
      "segments": [
       {
-       "start": 0,
-       "end": 179
+       "start": 3,
+       "end": 179.5
       }
      ],
      "intro": "Triumph. Freddie thinks of football crowds. From the World Cup to lacrosse, champions sing his song. Why this one?",

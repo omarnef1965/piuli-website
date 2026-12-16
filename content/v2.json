@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "2026-12-13.1",
+ "version": "2026-12-15.1",
  "collections": [
   {
    "id": "c3v0",
@@ -18,7 +18,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 120
+       "end": 132
       }
      ],
      "intro": "Belief. An Olympic final. Two sets down. Twice, they are one point from silver. Is it over?",
@@ -43,7 +43,8 @@
      },
      "code": "CH01",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD01"
     },
     {
      "id": "dream",
@@ -54,8 +55,8 @@
      "youtubeId": "e-ldwePuoW0",
      "segments": [
       {
-       "start": 260,
-       "end": 336
+       "start": 263.7,
+       "end": 337
       }
      ],
      "intro": "Dream. His mother takes her energetic boy to a pool. Years later, Michael goes for eight golds.",
@@ -76,7 +77,8 @@
       "seconds": 10.1
      },
      "code": "CH02",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD02"
     },
     {
      "id": "endurance",
@@ -88,7 +90,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 165
+       "end": 165.5
       }
      ],
      "intro": "Endurance. He trains day and night in heavy army boots. Now, Emil competes in an event he has never tried before.",
@@ -111,7 +113,8 @@
      },
      "code": "CH03",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD03"
     },
     {
      "id": "excellence",
@@ -123,7 +126,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 181
+       "end": 181.7
       }
      ],
      "intro": "Excellence. At six, a coach spots her doing cartwheels in a schoolyard. Eight years later, the world is watching Nadia.",
@@ -144,7 +147,8 @@
       "seconds": 12.4
      },
      "code": "CH04",
-     "channelUrl": "https://www.youtube.com/@CBCSports"
+     "channelUrl": "https://www.youtube.com/@CBCSports",
+     "loc": "UN01.CA01.TM01.CL05.WD04"
     },
     {
      "id": "heart",
@@ -155,8 +159,8 @@
      "youtubeId": "mVkJxqEtLFI",
      "segments": [
       {
-       "start": 250,
-       "end": 430
+       "start": 250.5,
+       "end": 431
       }
      ],
      "intro": "Heart. A South American country still waits for its first Olympic gold. Then, Nicolás and Fernando play to change it.",
@@ -190,8 +194,8 @@
        "youtubeId": "MX_V9LFXZv8",
        "segments": [
         {
-         "start": 329,
-         "end": 432
+         "start": 329.7,
+         "end": 433.6
         }
        ],
        "channel": "Olympic Games",
@@ -201,7 +205,8 @@
        "channelUrl": "https://www.youtube.com/@Olympics"
       }
      ],
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD05"
     },
     {
      "id": "humility",
@@ -213,11 +218,11 @@
      "segments": [
       {
        "start": 0,
-       "end": 28
+       "end": 32
       },
       {
        "start": 311,
-       "end": 412
+       "end": 412.1
       }
      ],
      "intro": "Humility. He could live anywhere. At his training camp in Kenya, Eliud still cleans the toilets. Now, Rio 2016.",
@@ -244,7 +249,8 @@
      },
      "code": "CH06",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD06"
     },
     {
      "id": "innovation",
@@ -280,7 +286,8 @@
       "seconds": 14.2
      },
      "code": "CH07",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD07"
     },
     {
      "id": "joy",
@@ -292,7 +299,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 160
+       "end": 161.5
       }
      ],
      "intro": "Joy. At 11, an illness changes her body forever. But not what she loves most. Eight years later, Bebe shows the world.",
@@ -313,7 +320,8 @@
       "seconds": 13.5
      },
      "code": "CH08",
-     "channelUrl": "https://www.youtube.com/@paralympics"
+     "channelUrl": "https://www.youtube.com/@paralympics",
+     "loc": "UN01.CA01.TM01.CL05.WD08"
     },
     {
      "id": "limitless",
@@ -325,7 +333,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 80
+       "end": 81.3
       }
      ],
      "intro": "Limitless. The world record grows a few centimetres at a time. Every jumper knows it. This time… Bob starts his run.",
@@ -345,7 +353,8 @@
      },
      "code": "CH09",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD09"
     },
     {
      "id": "roots",
@@ -380,7 +389,8 @@
      },
      "code": "CH10",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD10"
     },
     {
      "id": "simplicity",
@@ -391,8 +401,8 @@
      "youtubeId": "w_Nygi01VqI",
      "segments": [
       {
-       "start": 4,
-       "end": 84
+       "start": 5,
+       "end": 80.9
       }
      ],
      "intro": "Simplicity. A guard of the emperor arrives in Rome. The shoes they give him do not fit. So Abebe decides…",
@@ -417,7 +427,8 @@
      },
      "code": "CH11",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD11"
     },
     {
      "id": "together",
@@ -456,7 +467,8 @@
      },
      "code": "CH12",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD12"
     }
    ],
    "tagline": "Twelve champions. What makes one?",
@@ -470,7 +482,8 @@
     "source": "Nike “Failure” ad, 1997",
     "by": "Michael Jordan"
    },
-   "code": "CH"
+   "code": "CH",
+   "loc": "UN01.CA01.TM01.CL05"
   },
   {
    "id": "c14v0",
@@ -493,8 +506,8 @@
      "youtubeId": "CXvs1vwiD0M",
      "segments": [
       {
-       "start": 26,
-       "end": 280
+       "start": 27.7,
+       "end": 280.5
       }
      ],
      "intro": "Education. Pakistan, 2009. In her town, girls were banned from school. Malala spoke up, and almost paid with her life.",
@@ -516,7 +529,8 @@
      ],
      "contentNote": true,
      "code": "CV01",
-     "channelUrl": "https://www.youtube.com/@ABCNews"
+     "channelUrl": "https://www.youtube.com/@ABCNews",
+     "loc": "UN01.CA01.TM01.CL08.WD01"
     },
     {
      "id": "equality",
@@ -528,7 +542,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 286
+       "end": 286.3
       }
      ],
      "intro": "Equality. Washington, 1963. A quarter of a million people gather. Martin Luther King shares his dream for the United States.",
@@ -548,7 +562,8 @@
       "M7.5 14.5h9"
      ],
      "code": "CV02",
-     "channelUrl": "https://www.youtube.com/@HISTORY"
+     "channelUrl": "https://www.youtube.com/@HISTORY",
+     "loc": "UN01.CA01.TM01.CL08.WD02"
     },
     {
      "id": "forgiveness",
@@ -583,7 +598,8 @@
      ],
      "code": "CV03",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@BBCNews"
+     "channelUrl": "https://www.youtube.com/@BBCNews",
+     "loc": "UN01.CA01.TM01.CL08.WD03"
     },
     {
      "id": "gratitude",
@@ -595,7 +611,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 104
+       "end": 104.2
       }
      ],
      "intro": "Gratitude. 1939. A baseball legend learns his illness has no cure. Lou Gehrig faces the crowd, and simply thanks them.",
@@ -621,7 +637,7 @@
        "segments": [
         {
          "start": 0,
-         "end": 66
+         "end": 64.1
         }
        ],
        "channel": "MLB",
@@ -631,7 +647,8 @@
        "channelUrl": "https://www.youtube.com/@MLB"
       }
      ],
-     "channelUrl": "https://www.youtube.com/@SmithsonianChannel"
+     "channelUrl": "https://www.youtube.com/@SmithsonianChannel",
+     "loc": "UN01.CA01.TM01.CL08.WD04"
     },
     {
      "id": "kindness",
@@ -665,7 +682,8 @@
       "M12 4V2.8"
      ],
      "code": "CV05",
-     "channelUrl": "https://www.youtube.com/@TheChaplinFilms"
+     "channelUrl": "https://www.youtube.com/@TheChaplinFilms",
+     "loc": "UN01.CA01.TM01.CL08.WD05"
     },
     {
      "id": "liberty",
@@ -677,7 +695,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 68
+       "end": 67
       }
      ],
      "intro": "Liberty. 1987. A wall divides Berlin. Against advice, Ronald Reagan stands on the western side, and challenges the Soviet leader.",
@@ -703,7 +721,8 @@
       "M2.5 21h13.6M4 12.8h12"
      ],
      "code": "CV06",
-     "channelUrl": "https://www.youtube.com/@TheHeritageFoundation"
+     "channelUrl": "https://www.youtube.com/@TheHeritageFoundation",
+     "loc": "UN01.CA01.TM01.CL08.WD06"
     },
     {
      "id": "living",
@@ -714,12 +733,12 @@
      "youtubeId": "ji5_MqicxSo",
      "segments": [
       {
-       "start": 0,
-       "end": 124
+       "start": 12,
+       "end": 125
       },
       {
        "start": 4408,
-       "end": 4520
+       "end": 4517
       }
      ],
      "intro": "Living. With cancer and only a few months to live, professor Randy Pausch gives one last lecture at his university.",
@@ -738,7 +757,8 @@
       "M2 12h5l1.8-3.5 2.6 9 2.8-12 2 6.5H22"
      ],
      "code": "CV07",
-     "channelUrl": "https://www.youtube.com/@cmu"
+     "channelUrl": "https://www.youtube.com/@cmu",
+     "loc": "UN01.CA01.TM01.CL08.WD07"
     },
     {
      "id": "quest",
@@ -774,7 +794,8 @@
       "M10.2 14.8h3.6"
      ],
      "code": "CV08",
-     "channelUrl": "https://www.youtube.com/@aljazeeraenglish"
+     "channelUrl": "https://www.youtube.com/@aljazeeraenglish",
+     "loc": "UN01.CA01.TM01.CL08.WD08"
     },
     {
      "id": "solidarity-cv",
@@ -785,12 +806,12 @@
      "youtubeId": "F_kVbLubBxM",
      "segments": [
       {
-       "start": 100,
+       "start": 102,
        "end": 327
       },
       {
-       "start": 674,
-       "end": 702
+       "start": 673.5,
+       "end": 704
       }
      ],
      "intro": "Solidarity. Poland, 1980. Fired from his shipyard job, Lech Wałęsa returns to lead a strike that changes the world.",
@@ -811,7 +832,8 @@
      ],
      "code": "CV09",
      "cc": "burned",
-     "channelUrl": "https://www.youtube.com/@NYTOpinion"
+     "channelUrl": "https://www.youtube.com/@NYTOpinion",
+     "loc": "UN01.CA01.TM01.CL08.WD09"
     },
     {
      "id": "spirit",
@@ -822,8 +844,8 @@
      "youtubeId": "HuoVM9nm42E",
      "segments": [
       {
-       "start": 43,
-       "end": 174
+       "start": 45,
+       "end": 175
       }
      ],
      "intro": "Spirit. 1993. Facing cancer, a basketball coach takes the stage. Jim Valvano makes the whole room laugh, think, and cry.",
@@ -846,7 +868,8 @@
       "M10.5 19l1.5 2.8 1.5-2.8"
      ],
      "code": "CV10",
-     "channelUrl": "https://www.youtube.com/@thevfoundation"
+     "channelUrl": "https://www.youtube.com/@thevfoundation",
+     "loc": "UN01.CA01.TM01.CL08.WD10"
     },
     {
      "id": "understanding",
@@ -857,8 +880,8 @@
      "youtubeId": "Uncfi9cgZWo",
      "segments": [
       {
-       "start": 265,
-       "end": 543
+       "start": 267.9,
+       "end": 539
       }
      ],
      "intro": "Understanding. 2024. Israelis and Palestinians, at war again. At a peace rally, Yuval Noah Harari challenges his people to think differently.",
@@ -879,7 +902,8 @@
      ],
      "code": "CV11",
      "cc": "burned",
-     "channelUrl": "https://www.youtube.com/@YuvalNoahHarari"
+     "channelUrl": "https://www.youtube.com/@YuvalNoahHarari",
+     "loc": "UN01.CA01.TM01.CL08.WD11"
     },
     {
      "id": "youth",
@@ -917,7 +941,8 @@
       "M16 9.5l-.6-2.4h2"
      ],
      "code": "CV12",
-     "channelUrl": "https://www.youtube.com/@bbcideas"
+     "channelUrl": "https://www.youtube.com/@bbcideas",
+     "loc": "UN01.CA01.TM01.CL08.WD12"
     }
    ],
    "quote": {
@@ -925,7 +950,8 @@
     "source": "“The Transformation of Silence into Language and Action”, 1977",
     "by": "Audre Lorde"
    },
-   "code": "CV"
+   "code": "CV",
+   "loc": "UN01.CA01.TM01.CL08"
   },
   {
    "id": "c12v0",
@@ -973,7 +999,8 @@
       "seconds": 12.8
      },
      "code": "EG01",
-     "channelUrl": "https://www.youtube.com/@RealEngineering"
+     "channelUrl": "https://www.youtube.com/@RealEngineering",
+     "loc": "UN01.CA01.TM01.CL06.WD01"
     },
     {
      "id": "clarity",
@@ -1008,7 +1035,8 @@
       "seconds": 13.3
      },
      "code": "EG02",
-     "channelUrl": "https://www.youtube.com/@HISTORY"
+     "channelUrl": "https://www.youtube.com/@HISTORY",
+     "loc": "UN01.CA01.TM01.CL06.WD02"
     },
     {
      "id": "connection",
@@ -1019,8 +1047,8 @@
      "youtubeId": "J8hzJxb0rpc",
      "segments": [
       {
-       "start": 4,
-       "end": 219
+       "start": 7,
+       "end": 218
       }
      ],
      "intro": "Connection. Before 1990, it did not exist. Today, it links billions of us. Its creator gave it away for free.",
@@ -1040,7 +1068,8 @@
       "seconds": 13.5
      },
      "code": "EG03",
-     "channelUrl": "https://www.youtube.com/@TEDEd"
+     "channelUrl": "https://www.youtube.com/@TEDEd",
+     "loc": "UN01.CA01.TM01.CL06.WD03"
     },
     {
      "id": "direction",
@@ -1051,8 +1080,8 @@
      "youtubeId": "Eup2J0oAq9Y",
      "segments": [
       {
-       "start": 7,
-       "end": 200
+       "start": 12,
+       "end": 198.8
       }
      ],
      "intro": "Direction. For thousands of years, sailors stayed close to the shore. Far at sea, they were lost. Then, a needle.",
@@ -1073,7 +1102,8 @@
       "seconds": 13.2
      },
      "code": "EG04",
-     "channelUrl": "https://www.youtube.com/@TED"
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL06.WD04"
     },
     {
      "id": "ease",
@@ -1084,8 +1114,8 @@
      "youtubeId": "XzG1aPw7YBc",
      "segments": [
       {
-       "start": 0,
-       "end": 174
+       "start": 5.1,
+       "end": 174.6
       }
      ],
      "intro": "Ease. For ages, humans carried or dragged heavy loads. Then, someone placed logs underneath, and the load rolled.",
@@ -1108,7 +1138,8 @@
       "seconds": 13.1
      },
      "code": "EG05",
-     "channelUrl": "https://www.youtube.com/@HappyLearningENG"
+     "channelUrl": "https://www.youtube.com/@HappyLearningENG",
+     "loc": "UN01.CA01.TM01.CL06.WD05"
     },
     {
      "id": "healing",
@@ -1140,7 +1171,8 @@
       "seconds": 14.8
      },
      "code": "EG06",
-     "channelUrl": "https://www.youtube.com/@OpenLearn_OU"
+     "channelUrl": "https://www.youtube.com/@OpenLearn_OU",
+     "loc": "UN01.CA01.TM01.CL06.WD06"
     },
     {
      "id": "heritage",
@@ -1173,7 +1205,8 @@
       "seconds": 15.9
      },
      "code": "EG07",
-     "channelUrl": "https://www.youtube.com/@extrahistory"
+     "channelUrl": "https://www.youtube.com/@extrahistory",
+     "loc": "UN01.CA01.TM01.CL06.WD07"
     },
     {
      "id": "immortality",
@@ -1184,8 +1217,8 @@
      "youtubeId": "RGMAZ4DwuH8",
      "segments": [
       {
-       "start": 16,
-       "end": 190
+       "start": 20,
+       "end": 190.4
       }
      ],
      "intro": "Immortality. A smile, a face, an event: every moment used to fade. Then, a dark box kept it forever.",
@@ -1205,7 +1238,8 @@
       "seconds": 13.6
      },
      "code": "EG08",
-     "channelUrl": "https://www.youtube.com/@airandspace"
+     "channelUrl": "https://www.youtube.com/@airandspace",
+     "loc": "UN01.CA01.TM01.CL06.WD08"
     },
     {
      "id": "knowledge",
@@ -1216,8 +1250,8 @@
      "youtubeId": "_YqYtdPUis4",
      "segments": [
       {
-       "start": 0,
-       "end": 241
+       "start": 6.5,
+       "end": 241.2
       }
      ],
      "intro": "Knowledge. In the Middle Ages, a book took months to copy; few could read. Now, books belong to everyone.",
@@ -1237,7 +1271,8 @@
       "seconds": 13.2
      },
      "code": "EG09",
-     "channelUrl": "https://www.youtube.com/@TEDEd"
+     "channelUrl": "https://www.youtube.com/@TEDEd",
+     "loc": "UN01.CA01.TM01.CL06.WD09"
     },
     {
      "id": "nourishment",
@@ -1248,8 +1283,8 @@
      "youtubeId": "o1_D4FscMnU",
      "segments": [
       {
-       "start": 5,
-       "end": 303
+       "start": 7,
+       "end": 303.5
       }
      ],
      "intro": "Nourishment. A century ago, the world feared famine. Nowadays, about half of us eat thanks to one idea.",
@@ -1270,7 +1305,8 @@
       "seconds": 11.7
      },
      "code": "EG10",
-     "channelUrl": "https://www.youtube.com/@TEDEd"
+     "channelUrl": "https://www.youtube.com/@TEDEd",
+     "loc": "UN01.CA01.TM01.CL06.WD10"
     },
     {
      "id": "protection",
@@ -1281,8 +1317,8 @@
      "youtubeId": "yqUFy-t4MlQ",
      "segments": [
       {
-       "start": 0,
-       "end": 257
+       "start": 6.5,
+       "end": 258.2
       }
      ],
      "intro": "Protection. For centuries, one disease killed hundreds of millions: nobles, priests and farmers, equally. At last, it is gone. How?",
@@ -1304,7 +1340,8 @@
       "seconds": 17.1
      },
      "code": "EG11",
-     "channelUrl": "https://www.youtube.com/@TEDEd"
+     "channelUrl": "https://www.youtube.com/@TEDEd",
+     "loc": "UN01.CA01.TM01.CL06.WD11"
     },
     {
      "id": "wings",
@@ -1335,7 +1372,8 @@
       "seconds": 13.3
      },
      "code": "EG12",
-     "channelUrl": "https://www.youtube.com/@SabinCivil"
+     "channelUrl": "https://www.youtube.com/@SabinCivil",
+     "loc": "UN01.CA01.TM01.CL06.WD12"
     }
    ],
    "quote": {
@@ -1343,7 +1381,8 @@
     "source": "“The World As I See It”, 1931",
     "by": "Albert Einstein"
    },
-   "code": "EG"
+   "code": "EG",
+   "loc": "UN01.CA01.TM01.CL06"
   },
   {
    "id": "human-greatness",
@@ -1383,7 +1422,8 @@
      "live": true,
      "code": "HG01",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@LiveAid"
+     "channelUrl": "https://www.youtube.com/@LiveAid",
+     "loc": "UN01.CA01.TM01.CL01.WD01"
     },
     {
      "id": "change",
@@ -1415,7 +1455,8 @@
      ],
      "live": true,
      "code": "HG02",
-     "channelUrl": "https://www.youtube.com/@britishpathe"
+     "channelUrl": "https://www.youtube.com/@britishpathe",
+     "loc": "UN01.CA01.TM01.CL01.WD02"
     },
     {
      "id": "courage",
@@ -1426,8 +1467,8 @@
      "youtubeId": "N2A60NCFfN0",
      "segments": [
       {
-       "start": 0,
-       "end": 87
+       "start": 1,
+       "end": 86.4
       }
      ],
      "intro": "Courage. 1964. A 45-year-old lawyer on trial. The judge will decide: the death penalty, or life in prison. Nelson Mandela stands up and says…",
@@ -1442,7 +1483,8 @@
      "live": true,
      "code": "HG03",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@NelsonMandelaFoundation"
+     "channelUrl": "https://www.youtube.com/@NelsonMandelaFoundation",
+     "loc": "UN01.CA01.TM01.CL01.WD03"
     },
     {
      "id": "creativity",
@@ -1471,7 +1513,8 @@
      "live": true,
      "code": "HG04",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@SpaceX"
+     "channelUrl": "https://www.youtube.com/@SpaceX",
+     "loc": "UN01.CA01.TM01.CL01.WD04"
     },
     {
      "id": "curiosity",
@@ -1498,7 +1541,8 @@
      ],
      "live": true,
      "code": "HG05",
-     "channelUrl": "https://www.youtube.com/@ABCNewsIndepth"
+     "channelUrl": "https://www.youtube.com/@ABCNewsIndepth",
+     "loc": "UN01.CA01.TM01.CL01.WD05"
     },
     {
      "id": "dignity",
@@ -1525,7 +1569,8 @@
      ],
      "live": true,
      "code": "HG06",
-     "channelUrl": "https://www.youtube.com/@BBCNews"
+     "channelUrl": "https://www.youtube.com/@BBCNews",
+     "loc": "UN01.CA01.TM01.CL01.WD06"
     },
     {
      "id": "discovery",
@@ -1552,7 +1597,8 @@
      ],
      "live": true,
      "code": "HG07",
-     "channelUrl": "https://www.youtube.com/@TEDEd"
+     "channelUrl": "https://www.youtube.com/@TEDEd",
+     "loc": "UN01.CA01.TM01.CL01.WD07"
     },
     {
      "id": "hope",
@@ -1580,7 +1626,8 @@
      ],
      "live": true,
      "code": "HG08",
-     "channelUrl": "https://www.youtube.com/@theterryfoxfoundation"
+     "channelUrl": "https://www.youtube.com/@theterryfoxfoundation",
+     "loc": "UN01.CA01.TM01.CL01.WD08"
     },
     {
      "id": "love",
@@ -1591,7 +1638,7 @@
      "youtubeId": "nQJ7wLp9lA4",
      "segments": [
       {
-       "start": 43,
+       "start": 42.6,
        "end": 353
       }
      ],
@@ -1606,7 +1653,8 @@
      ],
      "live": true,
      "code": "HG09",
-     "channelUrl": "https://www.youtube.com/@60MinutesAU"
+     "channelUrl": "https://www.youtube.com/@60MinutesAU",
+     "loc": "UN01.CA01.TM01.CL01.WD09"
     },
     {
      "id": "mastery",
@@ -1632,7 +1680,8 @@
      ],
      "live": true,
      "code": "HG10",
-     "channelUrl": "https://www.youtube.com/@Nbclearn"
+     "channelUrl": "https://www.youtube.com/@Nbclearn",
+     "loc": "UN01.CA01.TM01.CL01.WD10"
     },
     {
      "id": "perseverance",
@@ -1643,7 +1692,7 @@
      "youtubeId": "K0qeKK-dt0g",
      "segments": [
       {
-       "start": 1373,
+       "start": 1378,
        "end": 1663
       }
      ],
@@ -1658,7 +1707,8 @@
      ],
      "live": true,
      "code": "HG11",
-     "channelUrl": "https://www.youtube.com/@visionvideo"
+     "channelUrl": "https://www.youtube.com/@visionvideo",
+     "loc": "UN01.CA01.TM01.CL01.WD11"
     },
     {
      "id": "purpose",
@@ -1686,7 +1736,8 @@
      ],
      "live": true,
      "code": "HG12",
-     "channelUrl": "https://www.youtube.com/@stanford"
+     "channelUrl": "https://www.youtube.com/@stanford",
+     "loc": "UN01.CA01.TM01.CL01.WD12"
     }
    ],
    "quote": {
@@ -1694,7 +1745,8 @@
     "source": "Vienna, 2019",
     "by": "Eliud Kipchoge"
    },
-   "code": "HG"
+   "code": "HG",
+   "loc": "UN01.CA01.TM01.CL01"
   },
   {
    "id": "c15v0",
@@ -1711,8 +1763,8 @@
      "youtubeId": "3el1Kp7clsA",
      "segments": [
       {
-       "start": 0,
-       "end": 274
+       "start": 4.8,
+       "end": 274.1
       }
      ],
      "intro": "Awareness. A voice in our head talks all day, and we believe it. Author Michael Singer helps us step back.",
@@ -1734,7 +1786,8 @@
       "M2.5 21h19"
      ],
      "code": "IW01",
-     "channelUrl": "https://www.youtube.com/@OWN"
+     "channelUrl": "https://www.youtube.com/@OWN",
+     "loc": "UN01.CA01.TM01.CL10.WD01"
     },
     {
      "id": "dying",
@@ -1767,7 +1820,8 @@
       "M10.47 9.57A2.79 2.79 0 0 1 15.61 11.22A2.79 2.79 0 0 1 10.47 9.57z M15.78 5.86A2.79 2.79 0 0 1 15.96 0.47A2.79 2.79 0 0 1 15.78 5.86z"
      ],
      "code": "IW02",
-     "channelUrl": "https://www.youtube.com/@JohnCahillChapel"
+     "channelUrl": "https://www.youtube.com/@JohnCahillChapel",
+     "loc": "UN01.CA01.TM01.CL10.WD02"
     },
     {
      "id": "empathy",
@@ -1778,8 +1832,8 @@
      "youtubeId": "1Evwgu369Jw",
      "segments": [
       {
-       "start": 8,
-       "end": 168
+       "start": 9,
+       "end": 160.8
       }
      ],
      "intro": "Empathy. When a friend shares their pain, we look for a silver lining. Researcher Brené Brown shows what truly helps.",
@@ -1802,7 +1856,8 @@
       "M9.8 21.2h.01M13.8 21.2h.01M5.8 21.2h.01"
      ],
      "code": "IW03",
-     "channelUrl": "https://www.youtube.com/@theroyalsocietyofarts"
+     "channelUrl": "https://www.youtube.com/@theroyalsocietyofarts",
+     "loc": "UN01.CA01.TM01.CL10.WD03"
     },
     {
      "id": "energy",
@@ -1836,7 +1891,8 @@
       "M12 12h.01"
      ],
      "code": "IW04",
-     "channelUrl": "https://www.youtube.com/@LondonRealTV"
+     "channelUrl": "https://www.youtube.com/@LondonRealTV",
+     "loc": "UN01.CA01.TM01.CL10.WD04"
     },
     {
      "id": "grace",
@@ -1871,7 +1927,8 @@
       "M2.5 21h19"
      ],
      "code": "IW05",
-     "channelUrl": "https://www.youtube.com/@BabaRamDassChannel"
+     "channelUrl": "https://www.youtube.com/@BabaRamDassChannel",
+     "loc": "UN01.CA01.TM01.CL10.WD05"
     },
     {
      "id": "happiness",
@@ -1883,7 +1940,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 74
+       "end": 74.4
       }
      ],
      "intro": "Happiness. We chase it in things and success, yet it slips away. Scientist Matthieu Ricard shares a simple secret.",
@@ -1905,7 +1962,8 @@
       "M3.5 21.5h14"
      ],
      "code": "IW06",
-     "channelUrl": "https://www.youtube.com/@studybuddhism"
+     "channelUrl": "https://www.youtube.com/@studybuddhism",
+     "loc": "UN01.CA01.TM01.CL10.WD06"
     },
     {
      "id": "listen",
@@ -1917,7 +1975,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 190.5
+       "end": 190.7
       }
      ],
      "intro": "Listen. When someone we love is suffering, we rush to fix it or to answer. Teacher Thich Nhat Hanh offers another way.",
@@ -1938,7 +1996,8 @@
       "M6.3 7.4a7.3 7.3 0 0 1 0 9.2"
      ],
      "code": "IW07",
-     "channelUrl": "https://www.youtube.com/@OWN"
+     "channelUrl": "https://www.youtube.com/@OWN",
+     "loc": "UN01.CA01.TM01.CL10.WD07"
     },
     {
      "id": "mindfulness",
@@ -1973,7 +2032,8 @@
       "M14.10 8.4a2.1 1.2 0 1 1-4.20 0 2.1 1.2 0 1 1 4.20 0z"
      ],
      "code": "IW08",
-     "channelUrl": "https://www.youtube.com/@masterclass"
+     "channelUrl": "https://www.youtube.com/@masterclass",
+     "loc": "UN01.CA01.TM01.CL10.WD08"
     },
     {
      "id": "now",
@@ -2005,7 +2065,8 @@
       "M14.3 10a2.3 2.3 0 1 1-4.6 0 2.3 2.3 0 1 1 4.6 0z"
      ],
      "code": "IW09",
-     "channelUrl": "https://www.youtube.com/@HubermanLabClips"
+     "channelUrl": "https://www.youtube.com/@HubermanLabClips",
+     "loc": "UN01.CA01.TM01.CL10.WD09"
     },
     {
      "id": "own-path",
@@ -2017,7 +2078,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 253.9
+       "end": 253.3
       }
      ],
      "intro": "Own path. As children, we choose love over being ourselves. Breaking free is one of life's hardest changes. Physician Gabor Maté explains.",
@@ -2037,7 +2098,8 @@
       "M10.2 4l.9 2.6-1.3 2.8 1.6 3.1-.9 3.3"
      ],
      "code": "IW10",
-     "channelUrl": "https://www.youtube.com/@CrazywiseFilm"
+     "channelUrl": "https://www.youtube.com/@CrazywiseFilm",
+     "loc": "UN01.CA01.TM01.CL10.WD10"
     },
     {
      "id": "rainbow",
@@ -2049,7 +2111,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 99
+       "end": 100
       }
      ],
      "intro": "Rainbow. Hard days come to everyone, and we wait for someone to lift us. Poet Maya Angelou asks us to be that someone.",
@@ -2073,7 +2135,8 @@
       "M1 21.5h23"
      ],
      "code": "IW11",
-     "channelUrl": "https://www.youtube.com/@OWN"
+     "channelUrl": "https://www.youtube.com/@OWN",
+     "loc": "UN01.CA01.TM01.CL10.WD11"
     },
     {
      "id": "waking-up",
@@ -2108,7 +2171,8 @@
       "M12 7.2V4M7.2 8.4 5.6 5.8M16.8 8.4l1.6-2.6M3.6 10.6 1.8 9.2M20.4 10.6l1.8-1.4"
      ],
      "code": "IW12",
-     "channelUrl": "https://www.youtube.com/@tradgedyandhope"
+     "channelUrl": "https://www.youtube.com/@tradgedyandhope",
+     "loc": "UN01.CA01.TM01.CL10.WD12"
     }
    ],
    "tagline": "Twelve ideas to explore who we are.",
@@ -2125,7 +2189,8 @@
    "glyph": [
     "M20.5 13.3A8.6 8.6 0 1 1 10.7 3.5a6.7 6.7 0 0 0 9.8 9.8z"
    ],
-   "code": "IW"
+   "code": "IW",
+   "loc": "UN01.CA01.TM01.CL10"
   },
   {
    "id": "c16v0",
@@ -2166,7 +2231,8 @@
       "M3.50 6h.01M5.62 6h.01M7.75 6h.01M9.88 6h.01M12.00 6h.01M14.12 6h.01M16.25 6h.01M18.38 6h.01M20.50 6h.01"
      ],
      "code": "MS01",
-     "channelUrl": "https://www.youtube.com/@yecto"
+     "channelUrl": "https://www.youtube.com/@yecto",
+     "loc": "UN01.CA01.TM01.CL09.WD01"
     },
     {
      "id": "enough",
@@ -2198,7 +2264,8 @@
       "M6.6 11.2h10.8v1.6H6.6zM6.6 12h10.8"
      ],
      "code": "MS02",
-     "channelUrl": "https://www.youtube.com/@JimRohnReal"
+     "channelUrl": "https://www.youtube.com/@JimRohnReal",
+     "loc": "UN01.CA01.TM01.CL09.WD02"
     },
     {
      "id": "fall-forward",
@@ -2209,8 +2276,8 @@
      "youtubeId": "JEFbfwg9dek",
      "segments": [
       {
-       "start": 429.5,
-       "end": 569
+       "start": 429,
+       "end": 568.9
       },
       {
        "start": 702,
@@ -2235,7 +2302,8 @@
       "M1 22.2h22"
      ],
      "code": "MS03",
-     "channelUrl": "https://www.youtube.com/@Vidbi"
+     "channelUrl": "https://www.youtube.com/@Vidbi",
+     "loc": "UN01.CA01.TM01.CL09.WD03"
     },
     {
      "id": "influence",
@@ -2246,8 +2314,8 @@
      "youtubeId": "kYfNvmF0Bqw",
      "segments": [
       {
-       "start": 7,
-       "end": 99
+       "start": 8.4,
+       "end": 97.7
       }
      ],
      "intro": "Influence. We are told to accept the world and fit in. Steve Jobs did something different, and tells us how.",
@@ -2268,7 +2336,8 @@
       "M12.6 19.5V9.90M16.9 19.5V9.90M21.2 19.5V9.90"
      ],
      "code": "MS04",
-     "channelUrl": "https://www.youtube.com/@SCVHA"
+     "channelUrl": "https://www.youtube.com/@SCVHA",
+     "loc": "UN01.CA01.TM01.CL09.WD04"
     },
     {
      "id": "little-things",
@@ -2280,11 +2349,11 @@
      "segments": [
       {
        "start": 0,
-       "end": 45.5
+       "end": 45.3
       },
       {
-       "start": 103.5,
-       "end": 355
+       "start": 103.8,
+       "end": 354.9
       }
      ],
      "intro": "Little things. We want to change the world, but where do we start? Navy SEAL William McRaven has a surprising answer.",
@@ -2307,7 +2376,8 @@
       "M10.5 10.1h10.5v1.4"
      ],
      "code": "MS05",
-     "channelUrl": "https://www.youtube.com/@natewyliestudios"
+     "channelUrl": "https://www.youtube.com/@natewyliestudios",
+     "loc": "UN01.CA01.TM01.CL09.WD05"
     },
     {
      "id": "no-regrets",
@@ -2319,7 +2389,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 138
+       "end": 158.5
       }
      ],
      "intro": "No regrets. At a crossroads, we often take the safe path. Jeff Bezos found a simple test to decide.",
@@ -2340,7 +2410,8 @@
       "M8.87 10.30L8.9 9L10.19 9.12M13.81 9.12L15.1 9L15.13 10.30"
      ],
      "code": "MS06",
-     "channelUrl": "https://www.youtube.com/@mickythompson"
+     "channelUrl": "https://www.youtube.com/@mickythompson",
+     "loc": "UN01.CA01.TM01.CL09.WD06"
     },
     {
      "id": "not-yet",
@@ -2372,7 +2443,8 @@
       "M6.86 5.87h.01M9.26 4.48h.01"
      ],
      "code": "MS07",
-     "channelUrl": "https://www.youtube.com/@TED"
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL09.WD07"
     },
     {
      "id": "paradox",
@@ -2407,7 +2479,8 @@
       "M12.7 19h3.6"
      ],
      "code": "MS08",
-     "channelUrl": "https://www.youtube.com/@FightMediocrity"
+     "channelUrl": "https://www.youtube.com/@FightMediocrity",
+     "loc": "UN01.CA01.TM01.CL09.WD08"
     },
     {
      "id": "question",
@@ -2419,7 +2492,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 135
+       "end": 133.2
       }
      ],
      "intro": "Question. In a meeting, something isn't clear, but many of us just nod along. Author Simon Sinek does the opposite.",
@@ -2440,7 +2513,8 @@
       "M12 13.2h.01"
      ],
      "code": "MS09",
-     "channelUrl": "https://www.youtube.com/@SimonSinek"
+     "channelUrl": "https://www.youtube.com/@SimonSinek",
+     "loc": "UN01.CA01.TM01.CL09.WD09"
     },
     {
      "id": "stamina",
@@ -2451,8 +2525,8 @@
      "youtubeId": "H14bBuluwB8",
      "segments": [
       {
-       "start": 11,
-       "end": 291
+       "start": 12.5,
+       "end": 291.5
       }
      ],
      "intro": "Stamina. When it gets hard, many of us quit. Psychologist Angela Duckworth found what keeps people going.",
@@ -2473,7 +2547,8 @@
       "M5.5 10.4h11a.6 .6 0 0 1 .6.6v2a.6 .6 0 0 1-.6.6h-11a.6 .6 0 0 1-.6-.6v-2a.6 .6 0 0 1 .6-.6zM5.7 11.4h10.6M5.7 12.6h10.6"
      ],
      "code": "MS10",
-     "channelUrl": "https://www.youtube.com/@TED"
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL09.WD10"
     },
     {
      "id": "talent",
@@ -2484,8 +2559,8 @@
      "youtubeId": "iG9CE55wbtY",
      "segments": [
       {
-       "start": 903,
-       "end": 1159
+       "start": 904,
+       "end": 1160
       }
      ],
      "intro": "Talent. Many of us grow up believing we have no special talent. Educator Ken Robinson invites us to look again.",
@@ -2506,7 +2581,8 @@
       "M9.5 5L8 10l4 10M14.5 5l1.5 5-4 10"
      ],
      "code": "MS11",
-     "channelUrl": "https://www.youtube.com/@TED"
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL09.WD11"
     },
     {
      "id": "today",
@@ -2518,7 +2594,7 @@
      "segments": [
       {
        "start": 595,
-       "end": 820
+       "end": 820.2
       }
      ],
      "intro": "Today. Our dreams have no deadline, so we keep postponing them. Writer Tim Urban shows what that really costs.",
@@ -2541,7 +2617,8 @@
       "M17.8 15.7a1.3 1.3 0 1 1-2.6 0 1.3 1.3 0 1 1 2.6 0z"
      ],
      "code": "MS12",
-     "channelUrl": "https://www.youtube.com/@TED"
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL09.WD12"
     }
    ],
    "tagline": "Twelve ideas to change how we act.",
@@ -2560,7 +2637,8 @@
     "M8.80 7.40L12.20 4.00L15.60 7.40",
     "M1.30 17.50h.01M3.00 19.20h.01M4.70 20.90h.01M3.00 15.80h.01M4.70 14.10h.01M5.60 17.50h.01M8.30 17.50h.01M11.00 17.50h.01M13.70 17.50h.01"
    ],
-   "code": "MS"
+   "code": "MS",
+   "loc": "UN01.CA01.TM01.CL09"
   },
   {
    "id": "more-than-gold",
@@ -2597,7 +2675,8 @@
      ],
      "live": true,
      "code": "MG01",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL02.WD01"
     },
     {
      "id": "daring",
@@ -2609,7 +2688,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 137
+       "end": 134
       }
      ],
      "intro": "Daring. A Caribbean island. Sun, sea… and no snow. A few young men have a winter dream.",
@@ -2624,7 +2703,8 @@
      ],
      "live": true,
      "code": "MG02",
-     "channelUrl": "https://www.youtube.com/@CBC"
+     "channelUrl": "https://www.youtube.com/@CBC",
+     "loc": "UN01.CA01.TM01.CL02.WD02"
     },
     {
      "id": "fair-play",
@@ -2656,7 +2736,8 @@
      "live": true,
      "code": "MG03",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL02.WD03"
     },
     {
      "id": "family",
@@ -2667,8 +2748,8 @@
      "youtubeId": "yrboO72eJKg",
      "segments": [
       {
-       "start": 208,
-       "end": 362
+       "start": 209.3,
+       "end": 362.9
       }
      ],
      "intro": "Family. Years of training, injury after injury. His father, there from the start. Now, Derek lines up.",
@@ -2689,7 +2770,8 @@
      "live": true,
      "code": "MG04",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL02.WD04"
     },
     {
      "id": "grit",
@@ -2700,8 +2782,8 @@
      "youtubeId": "lzn_mAsNaU4",
      "segments": [
       {
-       "start": 37,
-       "end": 260
+       "start": 37.5,
+       "end": 260.5
       }
      ],
      "intro": "Grit. His parents taught him one thing: what you start, you finish. On this night, John remembers their words.",
@@ -2717,7 +2799,8 @@
      ],
      "live": true,
      "code": "MG05",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL02.WD05"
     },
     {
      "id": "humanity",
@@ -2747,7 +2830,8 @@
      ],
      "live": true,
      "code": "MG06",
-     "channelUrl": "https://www.youtube.com/@HISTORY"
+     "channelUrl": "https://www.youtube.com/@HISTORY",
+     "loc": "UN01.CA01.TM01.CL02.WD06"
     },
     {
      "id": "opportunity",
@@ -2777,7 +2861,8 @@
      ],
      "live": true,
      "code": "MG07",
-     "channelUrl": "https://www.youtube.com/@paralympics"
+     "channelUrl": "https://www.youtube.com/@paralympics",
+     "loc": "UN01.CA01.TM01.CL02.WD07"
     },
     {
      "id": "possibility",
@@ -2788,8 +2873,8 @@
      "youtubeId": "uXLSzwJoT4M",
      "segments": [
       {
-       "start": 0,
-       "end": 137
+       "start": 3,
+       "end": 134.5
       }
      ],
      "intro": "Possibility. They lost their legs, or the use of them. Not their love for the game. So the game changed for them.",
@@ -2807,7 +2892,8 @@
      ],
      "live": true,
      "code": "MG08",
-     "channelUrl": "https://www.youtube.com/@paralympics"
+     "channelUrl": "https://www.youtube.com/@paralympics",
+     "loc": "UN01.CA01.TM01.CL02.WD08"
     },
     {
      "id": "resilience",
@@ -2835,7 +2921,8 @@
      ],
      "live": true,
      "code": "MG09",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL02.WD09"
     },
     {
      "id": "sharing",
@@ -2864,7 +2951,8 @@
      "live": true,
      "code": "MG10",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@Olympics"
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL02.WD10"
     },
     {
      "id": "trust",
@@ -2875,8 +2963,8 @@
      "youtubeId": "8Yc3Mj-IGUc",
      "segments": [
       {
-       "start": 0,
-       "end": 127
+       "start": 4,
+       "end": 121.5
       }
      ],
      "intro": "Trust. Four players, eyes covered. Voices guide them. Now, a whole stadium falls silent. Listen closely.",
@@ -2893,7 +2981,8 @@
      ],
      "live": true,
      "code": "MG11",
-     "channelUrl": "https://www.youtube.com/@RioOlympics-mc6cf"
+     "channelUrl": "https://www.youtube.com/@RioOlympics-mc6cf",
+     "loc": "UN01.CA01.TM01.CL02.WD11"
     },
     {
      "id": "vision",
@@ -2905,7 +2994,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 71
+       "end": 71.6
       }
      ],
      "intro": "Vision. A young Frenchman dreams of bringing the world together through sport. Where did it all begin? With Pierre’s pen.",
@@ -2922,7 +3011,8 @@
      "live": true,
      "code": "MG12",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@sothebys"
+     "channelUrl": "https://www.youtube.com/@sothebys",
+     "loc": "UN01.CA01.TM01.CL02.WD12"
     }
    ],
    "quote": {
@@ -2930,7 +3020,8 @@
     "source": "“My Greatest Olympic Prize”, Reader's Digest, 1960",
     "by": "Jesse Owens"
    },
-   "code": "MG"
+   "code": "MG",
+   "loc": "UN01.CA01.TM01.CL02"
   },
   {
    "id": "c17v0",
@@ -2953,12 +3044,12 @@
      "youtubeId": "LxZkdQfgot8",
      "segments": [
       {
-       "start": 7,
+       "start": 6,
        "end": 157
       },
       {
-       "start": 225,
-       "end": 353
+       "start": 224.4,
+       "end": 336
       }
      ],
      "intro": "Bravery. Warsaw, 1942. Behind the ghetto walls, children were dying. Irena Sendler secretly smuggled them out, one by one.",
@@ -2977,7 +3068,8 @@
       "seconds": 18.4
      },
      "code": "QH01",
-     "channelUrl": "https://www.youtube.com/@TEDEd"
+     "channelUrl": "https://www.youtube.com/@TEDEd",
+     "loc": "UN01.CA01.TM01.CL07.WD01"
     },
     {
      "id": "compassion",
@@ -2989,7 +3081,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 298
+       "end": 297.7
       }
      ],
      "intro": "Compassion. Abandoned babies, the sick, the forgotten dead. Abdul Sattar Edhi refused no one, and built Pakistan's hope.",
@@ -3013,7 +3105,8 @@
       "seconds": 14.8
      },
      "code": "QH02",
-     "channelUrl": "https://www.youtube.com/@VICE"
+     "channelUrl": "https://www.youtube.com/@VICE",
+     "loc": "UN01.CA01.TM01.CL07.WD02"
     },
     {
      "id": "conscience",
@@ -3024,8 +3117,8 @@
      "youtubeId": "Lfh8BspBIK0",
      "segments": [
       {
-       "start": 0,
-       "end": 136
+       "start": 4,
+       "end": 135.5
       }
      ],
      "intro": "Conscience. Rwanda, 1994. First, hate on the radio. Then, the killing. Unarmed, following his heart, Mbaye Diagne saved hundreds.",
@@ -3049,7 +3142,8 @@
      },
      "contentNote": true,
      "code": "QH03",
-     "channelUrl": "https://www.youtube.com/@BBCNews"
+     "channelUrl": "https://www.youtube.com/@BBCNews",
+     "loc": "UN01.CA01.TM01.CL07.WD03"
     },
     {
      "id": "dedication",
@@ -3084,7 +3178,8 @@
       "seconds": 15.1
      },
      "code": "QH04",
-     "channelUrl": "https://www.youtube.com/@aljazeeraenglish"
+     "channelUrl": "https://www.youtube.com/@aljazeeraenglish",
+     "loc": "UN01.CA01.TM01.CL07.WD04"
     },
     {
      "id": "empowerment",
@@ -3118,7 +3213,8 @@
       "seconds": 15.7
      },
      "code": "QH05",
-     "channelUrl": "https://www.youtube.com/@MuhammadYunus"
+     "channelUrl": "https://www.youtube.com/@MuhammadYunus",
+     "loc": "UN01.CA01.TM01.CL07.WD05"
     },
     {
      "id": "ingenuity",
@@ -3129,12 +3225,12 @@
      "youtubeId": "crjU5hu2fag",
      "segments": [
       {
-       "start": 11,
-       "end": 115
+       "start": 12.5,
+       "end": 113
       },
       {
-       "start": 128,
-       "end": 320
+       "start": 129.1,
+       "end": 319.3
       }
      ],
      "intro": "Ingenuity. Famine forced William Kamkwamba, fourteen, out of school. With a library book and scrap, he brought electricity home.",
@@ -3156,7 +3252,8 @@
       "seconds": 14.9
      },
      "code": "QH06",
-     "channelUrl": "https://www.youtube.com/@TED"
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL07.WD06"
     },
     {
      "id": "initiative",
@@ -3167,8 +3264,8 @@
      "youtubeId": "c0aoifNziKQ",
      "segments": [
       {
-       "start": 613,
-       "end": 913
+       "start": 613.3,
+       "end": 914.5
       }
      ],
      "intro": "Initiative. 1938. A London stockbroker skips his ski holiday to go to Prague. Nicholas Winton quietly saves hundreds of children.",
@@ -3190,7 +3287,8 @@
       "seconds": 15.8
      },
      "code": "QH07",
-     "channelUrl": "https://www.youtube.com/@Menemshafilms"
+     "channelUrl": "https://www.youtube.com/@Menemshafilms",
+     "loc": "UN01.CA01.TM01.CL07.WD07"
     },
     {
      "id": "peace",
@@ -3201,8 +3299,8 @@
      "youtubeId": "8Y6XwgHY3P4",
      "segments": [
       {
-       "start": 0,
-       "end": 122
+       "start": 3.5,
+       "end": 115
       }
      ],
      "intro": "Peace. Liberia, fourteen years of war. Christian and Muslim women united. Leymah Gbowee led them until the killing stopped.",
@@ -3225,7 +3323,8 @@
       "seconds": 14.0
      },
      "code": "QH08",
-     "channelUrl": "https://www.youtube.com/@dogwoof"
+     "channelUrl": "https://www.youtube.com/@dogwoof",
+     "loc": "UN01.CA01.TM01.CL07.WD08"
     },
     {
      "id": "respect",
@@ -3236,8 +3335,8 @@
      "youtubeId": "6qqqVwM6bMM",
      "segments": [
       {
-       "start": 811,
-       "end": 1110
+       "start": 814.6,
+       "end": 1110.5
       }
      ],
      "intro": "Respect. An elite education, a bright future ahead. Bunker Roy chose the villages, and trusted the poorest to become engineers.",
@@ -3259,7 +3358,8 @@
       "seconds": 14.0
      },
      "code": "QH09",
-     "channelUrl": "https://www.youtube.com/@TED"
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL07.WD09"
     },
     {
      "id": "stewardship",
@@ -3297,7 +3397,8 @@
       "seconds": 14.5
      },
      "code": "QH10",
-     "channelUrl": "https://www.youtube.com/@Ecosia"
+     "channelUrl": "https://www.youtube.com/@Ecosia",
+     "loc": "UN01.CA01.TM01.CL07.WD10"
     },
     {
      "id": "willpower",
@@ -3309,7 +3410,7 @@
      "segments": [
       {
        "start": 31,
-       "end": 331
+       "end": 332
       }
      ],
      "intro": "Willpower. His wife fell on the hill. Isolated. Help was too far. Dashrath Manjhi relentlessly built the unimaginable connection.",
@@ -3332,7 +3433,8 @@
       "seconds": 15.2
      },
      "code": "QH11",
-     "channelUrl": "https://www.youtube.com/@lingportal"
+     "channelUrl": "https://www.youtube.com/@lingportal",
+     "loc": "UN01.CA01.TM01.CL07.WD11"
     },
     {
      "id": "zeal",
@@ -3343,8 +3445,8 @@
      "youtubeId": "HkZDSqyE1do",
      "segments": [
       {
-       "start": 441,
-       "end": 737
+       "start": 442,
+       "end": 738
       }
      ],
      "intro": "Zeal. Floods had left a sandbar bare, with no shade. Every day for decades, Jadav Payeng planted a forest.",
@@ -3367,7 +3469,8 @@
       "seconds": 13.0
      },
      "code": "QH12",
-     "channelUrl": "https://www.youtube.com/@williamdmcmaster6828"
+     "channelUrl": "https://www.youtube.com/@williamdmcmaster6828",
+     "loc": "UN01.CA01.TM01.CL07.WD12"
     }
    ],
    "quote": {
@@ -3375,7 +3478,8 @@
     "source": "Man's Search for Meaning",
     "by": "Viktor Frankl"
    },
-   "code": "QH"
+   "code": "QH",
+   "loc": "UN01.CA01.TM01.CL07"
   },
   {
    "id": "c1v0",
@@ -3416,7 +3520,8 @@
      },
      "clue": "Try or do",
      "code": "TS01",
-     "channelUrl": "https://www.youtube.com/@piuliapp"
+     "channelUrl": "https://www.youtube.com/@piuliapp",
+     "loc": "UN01.CA01.TM01.CL03.WD01"
     },
     {
      "id": "choice",
@@ -3428,7 +3533,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 209
+       "end": 210.1
       }
      ],
      "intro": "Choice. A critique. A compliment. Both wait for our response. Who decides it? Listen to an old story.",
@@ -3453,7 +3558,8 @@
       "seconds": 13.5
      },
      "code": "TS02",
-     "channelUrl": "https://www.youtube.com/@AnasaziFoundation"
+     "channelUrl": "https://www.youtube.com/@AnasaziFoundation",
+     "loc": "UN01.CA01.TM01.CL03.WD02"
     },
     {
      "id": "determination",
@@ -3465,7 +3571,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 171
+       "end": 171.9
       }
      ],
      "intro": "Determination. Your goal is upstream. The current pushes you back, again and again. What keeps you going? Watch the salmon.",
@@ -3486,7 +3592,8 @@
       "seconds": 14.7
      },
      "code": "TS03",
-     "channelUrl": "https://www.youtube.com/@NatGeoAnimals"
+     "channelUrl": "https://www.youtube.com/@NatGeoAnimals",
+     "loc": "UN01.CA01.TM01.CL03.WD03"
     },
     {
      "id": "freedom",
@@ -3519,7 +3626,8 @@
      },
      "clue": "Family's only cow",
      "code": "TS04",
-     "channelUrl": "https://www.youtube.com/@piuliapp"
+     "channelUrl": "https://www.youtube.com/@piuliapp",
+     "loc": "UN01.CA01.TM01.CL03.WD04"
     },
     {
      "id": "leadership",
@@ -3554,7 +3662,8 @@
       "seconds": 12.2
      },
      "code": "TS05",
-     "channelUrl": "https://www.youtube.com/@Seeker"
+     "channelUrl": "https://www.youtube.com/@Seeker",
+     "loc": "UN01.CA01.TM01.CL03.WD05"
     },
     {
      "id": "leap",
@@ -3566,7 +3675,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 265
+       "end": 265.1
       }
      ],
      "intro": "Leap. We stand at the edge of something new. Ahead, the unknown. Behind, everything we know. What do we do?",
@@ -3590,7 +3699,8 @@
      },
      "code": "TS06",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@NatGeo"
+     "channelUrl": "https://www.youtube.com/@NatGeo",
+     "loc": "UN01.CA01.TM01.CL03.WD06"
     },
     {
      "id": "legacy",
@@ -3602,7 +3712,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 286
+       "end": 286.6
       }
      ],
      "intro": "Legacy. Life is a long journey. One day, our body grows tired. Is that the end?",
@@ -3622,7 +3732,8 @@
       "seconds": 10.2
      },
      "code": "TS07",
-     "channelUrl": "https://www.youtube.com/@NatGeo"
+     "channelUrl": "https://www.youtube.com/@NatGeo",
+     "loc": "UN01.CA01.TM01.CL03.WD07"
     },
     {
      "id": "letting-go",
@@ -3658,7 +3769,8 @@
      },
      "clue": "Carrying the past",
      "code": "TS08",
-     "channelUrl": "https://www.youtube.com/@piuliapp"
+     "channelUrl": "https://www.youtube.com/@piuliapp",
+     "loc": "UN01.CA01.TM01.CL03.WD08"
     },
     {
      "id": "patience",
@@ -3693,7 +3805,8 @@
      },
      "clue": "Earth's largest grass",
      "code": "TS09",
-     "channelUrl": "https://www.youtube.com/@piuliapp"
+     "channelUrl": "https://www.youtube.com/@piuliapp",
+     "loc": "UN01.CA01.TM01.CL03.WD09"
     },
     {
      "id": "perspective",
@@ -3726,7 +3839,8 @@
       "seconds": 14.5
      },
      "code": "TS10",
-     "channelUrl": "https://www.youtube.com/@AfterSkool"
+     "channelUrl": "https://www.youtube.com/@AfterSkool",
+     "loc": "UN01.CA01.TM01.CL03.WD10"
     },
     {
      "id": "responsibility",
@@ -3737,8 +3851,8 @@
      "youtubeId": "IGMW6YWjMxw",
      "segments": [
       {
-       "start": 0,
-       "end": 116
+       "start": 10,
+       "end": 116.2
       }
      ],
      "intro": "Responsibility. A huge challenge appears. Everyone watches… sure nothing can be done. Wait. Really? Listen to Wangari.",
@@ -3757,7 +3871,8 @@
       "seconds": 14.2
      },
      "code": "TS11",
-     "channelUrl": "https://www.youtube.com/@getdirty2009dirtthemovie"
+     "channelUrl": "https://www.youtube.com/@getdirty2009dirtthemovie",
+     "loc": "UN01.CA01.TM01.CL03.WD11"
     },
     {
      "id": "solidarity",
@@ -3792,7 +3907,8 @@
      },
      "code": "TS12",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@naturepbs"
+     "channelUrl": "https://www.youtube.com/@naturepbs",
+     "loc": "UN01.CA01.TM01.CL03.WD12"
     }
    ],
    "introAudio": {
@@ -3804,7 +3920,8 @@
     "source": "The Dispersion of Seeds, 1860–62",
     "by": "Henry David Thoreau"
    },
-   "code": "TS"
+   "code": "TS",
+   "loc": "UN01.CA01.TM01.CL03"
   },
   {
    "id": "c2v0",
@@ -3824,7 +3941,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 210
+       "end": 210.9
       }
      ],
      "intro": "Adventure. At 14, Colin leaves Scotland for a land on the other side of the world. What does he find there?",
@@ -3844,7 +3961,8 @@
       "seconds": 10.6
      },
      "code": "UW01",
-     "channelUrl": "https://www.youtube.com/@MenAtWorkVEVO"
+     "channelUrl": "https://www.youtube.com/@MenAtWorkVEVO",
+     "loc": "UN01.CA01.TM01.CL04.WD01"
     },
     {
      "id": "brotherhood",
@@ -3880,7 +3998,8 @@
      },
      "code": "UW02",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@bancosabadell"
+     "channelUrl": "https://www.youtube.com/@bancosabadell",
+     "loc": "UN01.CA01.TM01.CL04.WD02"
     },
     {
      "id": "celebration",
@@ -3915,7 +4034,8 @@
      },
      "code": "UW03",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@NobelPeacePrizeConcert"
+     "channelUrl": "https://www.youtube.com/@NobelPeacePrizeConcert",
+     "loc": "UN01.CA01.TM01.CL04.WD03"
     },
     {
      "id": "colour",
@@ -3927,7 +4047,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 175
+       "end": 175.9
       }
      ],
      "intro": "Colour. A dream comes true after years. Some of us keep it quiet. Kizz Daniel paints the town.",
@@ -3948,7 +4068,8 @@
       "seconds": 11.3
      },
      "code": "UW04",
-     "channelUrl": "https://www.youtube.com/@KissDanielVEVO"
+     "channelUrl": "https://www.youtube.com/@KissDanielVEVO",
+     "loc": "UN01.CA01.TM01.CL04.WD04"
     },
     {
      "id": "life",
@@ -3959,8 +4080,8 @@
      "youtubeId": "YXnjy5YlDwk",
      "segments": [
       {
-       "start": 26,
-       "end": 315
+       "start": 26.1,
+       "end": 316
       }
      ],
      "intro": "Life. Heavy days. Light days. They just come. How we live them is our choice. Marc sings his.",
@@ -3984,7 +4105,8 @@
       "seconds": 12.7
      },
      "code": "UW05",
-     "channelUrl": "https://www.youtube.com/@marcanthonyVEVO"
+     "channelUrl": "https://www.youtube.com/@marcanthonyVEVO",
+     "loc": "UN01.CA01.TM01.CL04.WD05"
     },
     {
      "id": "light",
@@ -4018,7 +4140,8 @@
       "seconds": 10.8
      },
      "code": "UW06",
-     "channelUrl": "https://www.youtube.com/@coldplay"
+     "channelUrl": "https://www.youtube.com/@coldplay",
+     "loc": "UN01.CA01.TM01.CL04.WD06"
     },
     {
      "id": "oneness",
@@ -4030,7 +4153,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 206
+       "end": 206.9
       }
      ],
      "intro": "Oneness. Gunmen attack a singer at his home. Two days later, he sings for 80,000 people. Bob has one message.",
@@ -4049,7 +4172,8 @@
       "seconds": 13.4
      },
      "code": "UW07",
-     "channelUrl": "https://www.youtube.com/@BobMarleyVEVO"
+     "channelUrl": "https://www.youtube.com/@BobMarleyVEVO",
+     "loc": "UN01.CA01.TM01.CL04.WD07"
     },
     {
      "id": "play",
@@ -4061,7 +4185,7 @@
      "segments": [
       {
        "start": 0,
-       "end": 246
+       "end": 247
       }
      ],
      "intro": "Play. Growing up, we forget it. We worry how we look. In Seoul, PSY doesn't. The world plays along.",
@@ -4085,7 +4209,8 @@
      },
      "code": "UW08",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@officialpsy"
+     "channelUrl": "https://www.youtube.com/@officialpsy",
+     "loc": "UN01.CA01.TM01.CL04.WD08"
     },
     {
      "id": "rhythm",
@@ -4117,7 +4242,8 @@
       "seconds": 15.5
      },
      "code": "UW09",
-     "channelUrl": "https://www.youtube.com/@NorthSeaJazzArchive"
+     "channelUrl": "https://www.youtube.com/@NorthSeaJazzArchive",
+     "loc": "UN01.CA01.TM01.CL04.WD09"
     },
     {
      "id": "rise",
@@ -4150,7 +4276,8 @@
       "seconds": 9.8
      },
      "code": "UW10",
-     "channelUrl": "https://www.youtube.com/@KnaanVEVO"
+     "channelUrl": "https://www.youtube.com/@KnaanVEVO",
+     "loc": "UN01.CA01.TM01.CL04.WD10"
     },
     {
      "id": "smile",
@@ -4183,7 +4310,8 @@
       "seconds": 10.6
      },
      "code": "UW11",
-     "channelUrl": "https://www.youtube.com/@PharrellWilliamsVEVO"
+     "channelUrl": "https://www.youtube.com/@PharrellWilliamsVEVO",
+     "loc": "UN01.CA01.TM01.CL04.WD11"
     },
     {
      "id": "triumph",
@@ -4194,8 +4322,8 @@
      "youtubeId": "04854XqcfCY",
      "segments": [
       {
-       "start": 0,
-       "end": 179
+       "start": 3,
+       "end": 179.5
       }
      ],
      "intro": "Triumph. Freddie thinks of football crowds. From the World Cup to lacrosse, champions sing his song. Why this one?",
@@ -4217,7 +4345,8 @@
      },
      "code": "UW12",
      "cc": "none",
-     "channelUrl": "https://www.youtube.com/@Queen"
+     "channelUrl": "https://www.youtube.com/@Queen",
+     "loc": "UN01.CA01.TM01.CL04.WD12"
     }
    ],
    "introAudio": {
@@ -4229,14 +4358,16 @@
     "source": "CBS Sunday Morning, 2019",
     "by": "John Williams"
    },
-   "code": "UW"
+   "code": "UW",
+   "loc": "UN01.CA01.TM01.CL04"
   },
   {
    "id": "c13v0",
    "name": "Acts of Kindness",
    "icon": "hands",
    "status": "coming",
-   "items": []
+   "items": [],
+   "loc": "UN01.CA01.TM01.CL11"
   }
  ]
 }
