@@ -78,7 +78,7 @@ main{display:grid;grid-template-columns:170px minmax(0,1fr);height:calc(100vh - 
 </head>
 <body>
 <header>
-<h1>Piuli curator <span style="font-weight:400;font-size:12px;color:#cfd3ea">v7</span></h1>
+<h1>Piuli curator <span style="font-weight:400;font-size:12px;color:#cfd3ea">v9</span></h1>
 <button class="tab on" id="tWork">Work list</button>
 <button class="tab" id="tAdd">+ Add new video</button>
 <span class="sp"></span>
@@ -145,7 +145,7 @@ main{display:grid;grid-template-columns:170px minmax(0,1fr);height:calc(100vh - 
 {
 const KEY='piuliCurator.v1';
 let V=[],LISTV='';
-let S={rev:{},added:[],cand:{},lock:{}};let CANDS=[];
+let S={rev:{},added:[],cand:{},lock:{}};let CANDS=[],LAB={};
 try{const t=localStorage.getItem(KEY);if(t)S=Object.assign(S,JSON.parse(t))}catch(e){}
 S.cand=S.cand||{};S.lock=S.lock||{};
 for(const k in S.rev){const r=S.rev[k];if(r.st==='ok'||r.st==='new')r.st='saved'}
@@ -163,16 +163,16 @@ let cur=null,P=null,ready=false,durs={},pend=null,chkT=null,probe=null,mode=null
 
 const lenOf=it=>durs[it.id]||it.len||0;
 const nVid=it=>it.cand?1:V.concat(S.added).filter(o=>o.col===it.col&&o.word===it.word).length;
-const title=it=>it.col+' · '+it.word+(nVid(it)>1?' · video '+it.part+' of '+nVid(it):'');
+const title=it=>(it.colLabel||it.col)+' · '+it.word+(nVid(it)>1?' · video '+it.part+' of '+nVid(it):'');
 
 const SB={new:['New','p3'],approved:['✓','ra'],postponed:['⏸','rp'],rejected:['✕','rr']};
 function renderList(){
  const f=$('filt').value;let L;const W=work();
  if(f==='cand')L=CANDS.slice();else if(f==='todo')L=W.filter(v=>!S.rev[v.k]);else if(f==='done')L=all().filter(v=>S.rev[v.k]);else if(f==='work')L=W;else if(f==='added')L=S.added;else L=V.concat(S.added);
  if(f!=='cand')L=L.slice().sort((a,b)=>(a.pr||9)-(b.pr||9)||a.col.localeCompare(b.col)||a.word.localeCompare(b.word)||a.part-b.part);
- $('list').innerHTML=L.length?L.map(v=>{const c=v.cand?SB[cst(v)]:null;return `<button class="row${cur&&cur.k===v.k?' on':''}" data-k="${esc(v.k)}"><span class="ic">${S.rev[v.k]?'✓':''}</span><span class="w">${esc(v.word)}${nVid(v)>1?' · v'+v.part:''}<small>${esc(v.col)}${v.spare?' · spare':''}</small></span>${c?`<span class="pb ${c[1]}" style="border:1px solid transparent">${c[0]}</span>`:v.pr?`<span class="pb p${v.pr}">P${v.pr}</span>`:v.added?'<span class="pb p3">new</span>':''}</button>`}).join(''):(f==='todo'?'<p style="padding:10px;color:var(--ok);font-size:13px">All done — press Export and send the file to Claude.</p>':'<p style="padding:10px;color:var(--soft);font-size:13px">Nothing here.</p>');
+ $('list').innerHTML=L.length?L.map(v=>{const c=v.cand?SB[cst(v)]:null;return `<button class="row${cur&&cur.k===v.k?' on':''}" data-k="${esc(v.k)}"><span class="ic">${S.rev[v.k]?'✓':''}</span><span class="w">${esc(v.word)}${nVid(v)>1?' · v'+v.part:''}<small>${esc(v.colLabel||v.col)}${v.spare?' · spare':''}${v.isNew&&cst(v)==='new'?' · NEW':''}</small></span>${c?`<span class="pb ${c[1]}" style="border:1px solid transparent">${c[0]}</span>`:v.pr?`<span class="pb p${v.pr}">P${v.pr}</span>`:v.added?'<span class="pb p3">new</span>':''}</button>`}).join(''):(f==='todo'?'<p style="padding:10px;color:var(--ok);font-size:13px">All done — press Export and send the file to Claude.</p>':'<p style="padding:10px;color:var(--soft);font-size:13px">Nothing here.</p>');
  const ap=CANDS.filter(v=>cst(v)==='approved').length;const d=W.filter(v=>S.rev[v.k]).length;
- let t=(W.length?d+' of '+W.length+' done':'');if(CANDS.length)t+=(t?' · ':'')+(S.lock['Acts of Kindness']?'Acts of Kindness: final 12 locked':'Acts of Kindness: approved '+ap+' of 12');
+ let t=(W.length?d+' of '+W.length+' done':'');const CL=LAB['Acts of Kindness']||'Acts of Kindness';if(CANDS.length)t+=(t?' · ':'')+(S.lock['Acts of Kindness']?CL+': final 12 locked':CL+': approved '+ap+' of 12');
  let le='';try{le=localStorage.getItem('piuliCurator.lastExport')||''}catch(e){}
  $('prog').textContent=t+(le?' · last export '+le.slice(11):'');
  $('rcount').textContent='Approved '+ap+' of 12';
@@ -332,7 +332,7 @@ function markReview(){if(!cur||!cur.cand)return;const st=cst(cur);document.query
 document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{if(!cur||!cur.cand||S.lock[cur.col])return;S.cand[cur.k]={st:b.dataset.r,note:$('note').value.trim(),at:now()};save();markReview();renderList()});
 function toast(t){$('toast').textContent=t;$('toast').hidden=false;setTimeout(()=>$('toast').hidden=true,2500)}
 $('bLock').onclick=()=>{const ap=CANDS.filter(v=>cst(v)==='approved');if(ap.length!==12){toast('Approve exactly 12 first (now '+ap.length+').');return}
- $('lockinfo').textContent='These 12 go into Acts of Kindness: '+ap.map(v=>v.word).join(', ')+'. All other candidates become Rejected.';$('lockbox').hidden=false};
+ $('lockinfo').textContent='These 12 go into '+(LAB['Acts of Kindness']||'Acts of Kindness')+': '+ap.map(v=>v.word).join(', ')+'. All other candidates become Rejected.';$('lockbox').hidden=false};
 $('lNo').onclick=()=>$('lockbox').hidden=true;
 $('lYes').onclick=()=>{$('lockbox').hidden=true;CANDS.forEach(v=>{if(cst(v)!=='approved')S.cand[v.k]={st:'rejected',note:(S.cand[v.k]||{}).note||'',at:now()}});S.lock['Acts of Kindness']=now();save();markReview();$('filt').value='todo';renderList();toast('Final 12 locked. They are now in To do for Start and End.')};
 function payload(){
@@ -352,7 +352,9 @@ $('fLoad').onchange=async()=>{const f=$('fLoad').files[0];if(!f)return;try{const
 
 window.onYouTubeIframeAPIReady=()=>{P=new YT.Player('player',{width:'100%',height:'100%',playerVars:{rel:0,playsinline:1,modestbranding:1},events:{onReady:()=>{ready=true;if(pend){open(pend);pend=null}},onStateChange:onState}})};
 fetch('list.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
- V=j.items;CANDS=j.candidates||[];LISTV=j.version||'';
+ V=j.items;CANDS=j.candidates||[];LISTV=j.version||'';LAB=j.labels||{};
+ if(j.unlock){S.unlockDone=S.unlockDone||{};if(!S.unlockDone[j.unlock.token]){delete S.lock[j.unlock.col];S.unlockDone[j.unlock.token]=now();save()}}
+ [V,CANDS].forEach(a=>a.forEach(v=>{if(LAB[v.col])v.colLabel=LAB[v.col]}));
  if(CANDS.length&&!S.lock['Acts of Kindness'])$('filt').value='cand';
  const cols=[...new Set(V.map(v=>v.col).concat(j.newCollections||['Acts of Kindness']))].sort();
  $('aCol').innerHTML=cols.map(c=>`<option${c==='Acts of Kindness'?' selected':''}>${esc(c)}</option>`).join('');
