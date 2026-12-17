@@ -1,5 +1,5 @@
 {
-"version": "2026-12-16.3",
+"version": "2026-12-16.4",
 "items": [
 {
 "k": "Champions|Belief|1",
@@ -1999,9 +1999,9 @@
 "desc": "Almaty human chain saves a dog (statue 2026)"
 },
 {
-"k": "Helping Hands|Strangers|1",
+"k": "Helping Hands|Lifeline|1",
 "col": "Helping Hands",
-"word": "Strangers",
+"word": "Lifeline",
 "part": 1,
 "id": "jYCWT3CU0RE",
 "segs": [
@@ -2194,12 +2194,13 @@
 "newCollections": [],
 "target": 12,
 "renameKeys": {
-"token": "hh-words-2026-12-16",
+"token": "hh-lifeline-2026-12-16b",
 "map": {
 "Helping Hands|People power|1": "Helping Hands|Synergy|1",
 "Helping Hands|Sportsmanship|1": "Helping Hands|Integrity|1",
 "Helping Hands|Welcome|1": "Helping Hands|Language|1",
-"Helping Hands|Strength|1": "Helping Hands|Duty|1"
+"Helping Hands|Strength|1": "Helping Hands|Duty|1",
+"Helping Hands|Strangers|1": "Helping Hands|Lifeline|1"
 },
 "cols": {}
 }
