@@ -1,5 +1,5 @@
 {
-"version": "2026-12-16.2",
+"version": "2026-12-16.3",
 "items": [
 {
 "k": "Champions|Belief|1",
@@ -2016,9 +2016,9 @@
 "desc": "80 beachgoers human chain, Panama City Beach"
 },
 {
-"k": "Helping Hands|People power|1",
+"k": "Helping Hands|Synergy|1",
 "col": "Helping Hands",
-"word": "People power",
+"word": "Synergy",
 "part": 1,
 "id": "nZx4MichXXE",
 "segs": [
@@ -2050,9 +2050,9 @@
 "desc": "Teen catches a falling toddler, Istanbul"
 },
 {
-"k": "Helping Hands|Sportsmanship|1",
+"k": "Helping Hands|Integrity|1",
 "col": "Helping Hands",
-"word": "Sportsmanship",
+"word": "Integrity",
 "part": 1,
 "id": "xVlKtI7yd_s",
 "segs": [
@@ -2084,9 +2084,9 @@
 "desc": "Firefighter revives a kitten"
 },
 {
-"k": "Helping Hands|Welcome|1",
+"k": "Helping Hands|Language|1",
 "col": "Helping Hands",
-"word": "Welcome",
+"word": "Language",
 "part": 1,
 "id": "Tuwg86ypMG0",
 "segs": [
@@ -2118,9 +2118,9 @@
 "desc": "Man slides across an icy lake to save a dog"
 },
 {
-"k": "Helping Hands|Strength|1",
+"k": "Helping Hands|Duty|1",
 "col": "Helping Hands",
-"word": "Strength",
+"word": "Duty",
 "part": 1,
 "id": "NhQb0efskKw",
 "segs": [
@@ -2194,23 +2194,13 @@
 "newCollections": [],
 "target": 12,
 "renameKeys": {
-"token": "hh-rename-2026-12-16",
+"token": "hh-words-2026-12-16",
 "map": {
-"Acts of Kindness|smGQUH5ldTA": "Helping Hands|Reach|1",
-"Acts of Kindness|jYCWT3CU0RE": "Helping Hands|Strangers|1",
-"Acts of Kindness|nZx4MichXXE": "Helping Hands|People power|1",
-"Acts of Kindness|KBj-9m4dS_c": "Helping Hands|Presence|1",
-"Acts of Kindness|xVlKtI7yd_s": "Helping Hands|Sportsmanship|1",
-"Acts of Kindness|CjB_oVeq8Lo": "Helping Hands|Tenderness|1",
-"Acts of Kindness|Tuwg86ypMG0": "Helping Hands|Welcome|1",
-"Acts of Kindness|8oclfptihD8": "Helping Hands|Rescue|1",
-"Acts of Kindness|NhQb0efskKw": "Helping Hands|Strength|1",
-"Acts of Kindness|3AQOxfPeKvY": "Helping Hands|Shelter|1",
-"Acts of Kindness|_Jmisv1Spck": "Helping Hands|Teamwork|1",
-"Acts of Kindness|zX7wznA-Vgc": "Helping Hands|Care|1"
+"Helping Hands|People power|1": "Helping Hands|Synergy|1",
+"Helping Hands|Sportsmanship|1": "Helping Hands|Integrity|1",
+"Helping Hands|Welcome|1": "Helping Hands|Language|1",
+"Helping Hands|Strength|1": "Helping Hands|Duty|1"
 },
-"cols": {
-"Acts of Kindness": "Helping Hands"
-}
+"cols": {}
 }
 }
