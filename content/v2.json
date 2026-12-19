@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "2026-12-18.1",
+ "version": "2026-12-18.2",
  "collections": [
   {
    "id": "c3v0",
@@ -1383,6 +1383,467 @@
    },
    "code": "EG",
    "loc": "UN01.CA01.TM01.CL06"
+  },
+  {
+   "id": "c13v0",
+   "name": "Helping Hands",
+   "icon": "hands",
+   "status": "active",
+   "items": [
+    {
+     "id": "care",
+     "word": "Care",
+     "person": "A rescue team",
+     "channel": "Earth Rangers",
+     "title": "Heroes Rescue Dolphin Just in Time to Save His Life | Earth Rangers",
+     "youtubeId": "zX7wznA-Vgc",
+     "channelUrl": "https://www.youtube.com/@EarthrangersOrg",
+     "segments": [
+      {
+       "start": 0.1,
+       "end": 76.6
+      },
+      {
+       "start": 82.8,
+       "end": 252.8
+      }
+     ],
+     "intro": "Care. Saying we care is easy. Real care needs many hands. They get wet and tired, for someone who cannot thank them.",
+     "quote": {
+      "text": "Only if we understand can we care. Only if we care will we help. Only if we help shall they be saved.",
+      "by": "Jane Goodall",
+      "source": "Jane Goodall: 40 Years at Gombe, 1999"
+     },
+     "clue": "Dolphin needs help",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/care.v1.m4a",
+      "seconds": 14.9
+     },
+     "glyph": [
+      "M2 11.5v8",
+      "M4 18.5h9c1.5 0 2.7-.5 3.6-1.4l4.4-4.4a1.5 1.5 0 0 0-2.1-2.1l-3.4 3.2",
+      "M4 12.5h3.5l2-1.2h4.2a1.5 1.5 0 0 1 0 3H10.5",
+      "M12.2 9.6s-3.4-2.1-3.4-4.6a1.9 1.9 0 0 1 3.4-1.2 1.9 1.9 0 0 1 3.4 1.2c0 2.5-3.4 4.6-3.4 4.6z"
+     ],
+     "code": "AA01",
+     "loc": "UN01.CA01.TM01.CL11.WD01"
+    },
+    {
+     "id": "duty",
+     "word": "Duty",
+     "person": "Two police officers",
+     "channel": "KGET News",
+     "title": "Caught on camera: Arizona cops lift car off trapped man",
+     "youtubeId": "NhQb0efskKw",
+     "channelUrl": "https://www.youtube.com/@KGETNews",
+     "segments": [
+      {
+       "start": 0,
+       "end": 119.4
+      }
+     ],
+     "intro": "Duty. For most of us, helping is a choice. For a few, it's the job, and some days it asks more.",
+     "quote": {
+      "text": "Don't be content in your life just to do no wrong. Be prepared every day to try and do some good.",
+      "by": "Nicholas Winton",
+      "source": "Advice to a school class; quoted in DailyGood, 2009"
+     },
+     "clue": "Two officers called",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/duty.v1.m4a",
+      "seconds": 12.3
+     },
+     "glyph": [
+      "M2.5 9.8C2.5 6.6 7 5 12 5s9.5 1.6 9.5 4.8c0 1.7-1.6 2.7-3.5 3.2c-3.8-1.1-8.2-1.1-12 0-1.9-.5-3.5-1.5-3.5-3.2z",
+      "M6 13v2.6c3.8-1.1 8.2-1.1 12 0V13",
+      "M6.1 15.6c-.1 0 .9 3.6 5.9 3.6s6-3.6 5.9-3.6",
+      "M11.5 9h1M12 8.5v1M11.65 8.65l.7.7M12.35 8.65l-.7.7"
+     ],
+     "code": "AA02",
+     "loc": "UN01.CA01.TM01.CL11.WD02"
+    },
+    {
+     "id": "integrity",
+     "word": "Integrity",
+     "person": "Two rival players",
+     "channel": "WGN Radio Video",
+     "title": "Softball player carried around bases by opponents",
+     "youtubeId": "xVlKtI7yd_s",
+     "channelUrl": "https://www.youtube.com/@wgnradiovideo",
+     "segments": [
+      {
+       "start": 2,
+       "end": 112
+      }
+     ],
+     "intro": "Integrity. Doing the right thing could cost us the game. Two players decide in seconds what to do.",
+     "quote": {
+      "text": "The time is always right to do what is right.",
+      "by": "Martin Luther King Jr.",
+      "source": "Speech at Oberlin College, October 22, 1964"
+     },
+     "clue": "Rivals carry the batter",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/integrity.v1.m4a",
+      "seconds": 11.2
+     },
+     "glyph": [
+      "M6.5 2.5h11",
+      "M7.6 2.5 8.6 5h6.8l1-2.5",
+      "M9 5v14.5M15 5v14.5",
+      "M11 5v14.5M13 5v14.5",
+      "M7.6 19.5h8.8l1 2H6.6z"
+     ],
+     "code": "AA03",
+     "loc": "UN01.CA01.TM01.CL11.WD03"
+    },
+    {
+     "id": "language",
+     "word": "Language",
+     "person": "A young cashier",
+     "channel": "News 5 Cleveland",
+     "title": "Taco Bell employee's act of kindness goes viral: He makes a customer feel welcomed and understood",
+     "youtubeId": "Tuwg86ypMG0",
+     "channelUrl": "https://www.youtube.com/@news5cleveland",
+     "segments": [
+      {
+       "start": 17.5,
+       "end": 103.5
+      }
+     ],
+     "intro": "Language. Most languages are spoken; a few are not. Learning one takes time. Then, one day, the moment comes.",
+     "quote": {
+      "text": "If you talk to a man in a language he understands, that goes to his head. If you talk to him in his own language, that goes to his heart.",
+      "by": "Nelson Mandela",
+      "source": "Attributed; original source unknown"
+     },
+     "clue": "Order in sign language",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/language.v1.m4a",
+      "seconds": 15.2
+     },
+     "glyph": [
+      "M14.4 22 l0.3 -2.8 C15.7 18.1 16 16.7 16 15.2 V5 a1 1 0 0 0 -2 0 V3.6 a1 1 0 0 0 -2 0 v0.8 a1 1 0 0 0 -2 0 v3.4 a1 1 0 0 0 -2 0 v7.8 c-0 1.6 0.5 2.8 1.4 3.6 l0.2 3",
+      "M14 5 v4.6 M12 4.4 v5 M10 7.8 v2.4",
+      "M15.95 12.4 c-1.3 -0.9 -3.1 -1.6 -4.9 -1.9 a1 1 0 0 0 -1.1 1.7 c2.2 0.4 4.2 1.4 5.6 2.4",
+      "M4.17 10.34A8 8 0 0 1 5.70 7.07M19.83 10.34A8 8 0 0 0 18.30 7.07",
+      "M1.83 9.84A10.4 10.4 0 0 1 3.80 5.60M22.17 9.84A10.4 10.4 0 0 0 20.20 5.60"
+     ],
+     "code": "AA04",
+     "loc": "UN01.CA01.TM01.CL11.WD04"
+    },
+    {
+     "id": "lifeline",
+     "word": "Lifeline",
+     "person": "80 beachgoers",
+     "channel": "Inside Edition",
+     "title": "80 Strangers Form Human Chain to Rescue Family From Ocean Riptide",
+     "youtubeId": "jYCWT3CU0RE",
+     "channelUrl": "https://www.youtube.com/@InsideEdition",
+     "segments": [
+      {
+       "start": 0,
+       "end": 118.5
+      }
+     ],
+     "intro": "Lifeline. Holding hands with people we know is much easier. With strangers, trust takes time. Unless time runs out.",
+     "quote": {
+      "text": "There is no strength without unity.",
+      "by": "Irish proverb",
+      "source": "\"Ní neart go cur le chéile\""
+     },
+     "clue": "80 strangers together",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/lifeline.v1.m4a",
+      "seconds": 13.9
+     },
+     "glyph": [
+      "M6.20 6.6a1.9 1.9 0 1 1-3.80 0 1.9 1.9 0 1 1 3.80 0zM13.90 6.6a1.9 1.9 0 1 1-3.80 0 1.9 1.9 0 1 1 3.80 0zM21.60 6.6a1.9 1.9 0 1 1-3.80 0 1.9 1.9 0 1 1 3.80 0z",
+      "M2.10 15.50V11.80a1.3 1.3 0 0 1 1.3-1.3h1.80a1.3 1.3 0 0 1 1.3 1.3V15.50M9.80 15.50V11.80a1.3 1.3 0 0 1 1.3-1.3h1.80a1.3 1.3 0 0 1 1.3 1.3V15.50M17.50 15.50V11.80a1.3 1.3 0 0 1 1.3-1.3h1.80a1.3 1.3 0 0 1 1.3 1.3V15.50",
+      "M6.50 12.30H9.80M14.20 12.30H17.50",
+      "M1.5 17.80c1.1-.9 2.3-.9 3.5 0s2.4.9 3.5 0c1.1-.9 2.3-.9 3.5 0s2.4.9 3.5 0c1.1-.9 2.3-.9 3.5 0s2.4.9 3.5 0",
+      "M12.90 6.6a0.9 0.9 0 1 1-1.80 0 0.9 0.9 0 1 1 1.80 0zM12 6.6h.01",
+      "M10.60 11.20H13.40M10.60 11.65H13.40M10.60 12.10H13.40M10.60 12.55H13.40M10.60 13.00H13.40M10.60 13.45H13.40M10.60 13.90H13.40M10.60 14.35H13.40M10.60 14.80H13.40M10.60 15.25H13.40",
+      "M4.3 6.6h.01"
+     ],
+     "code": "AA05",
+     "loc": "UN01.CA01.TM01.CL11.WD05"
+    },
+    {
+     "id": "presence",
+     "word": "Presence",
+     "person": "A teenager",
+     "channel": "Inside Edition",
+     "title": "2-Year-Old Girl Caught by Teen After Falling Out Window",
+     "youtubeId": "KBj-9m4dS_c",
+     "channelUrl": "https://www.youtube.com/@InsideEdition",
+     "segments": [
+      {
+       "start": 0,
+       "end": 65.3
+      }
+     ],
+     "intro": "Presence. Our future plans, our past memories. Meanwhile, life is happening now. One teenager is looking up.",
+     "quote": {
+      "text": "Attention is the rarest and purest form of generosity.",
+      "by": "Simone Weil",
+      "source": "Letter to Joë Bousquet, April 13, 1942"
+     },
+     "clue": "Right time, right place",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/presence.v1.m4a",
+      "seconds": 14.8
+     },
+     "glyph": [
+      "M15.00 8.2a3 3 0 1 1-6.00 0 3 3 0 1 1 6.00 0z",
+      "M5.8 21.5v-1.2a6.2 6.2 0 0 1 12.4 0v1.2",
+      "M6.83 10.61A5.7 5.7 0 0 1 6.83 5.79M17.17 10.61A5.7 5.7 0 0 0 17.17 5.79",
+      "M4.40 11.27A8.2 8.2 0 0 1 4.40 5.13M19.60 11.27A8.2 8.2 0 0 0 19.60 5.13"
+     ],
+     "code": "AA06",
+     "loc": "UN01.CA01.TM01.CL11.WD06"
+    },
+    {
+     "id": "reach",
+     "word": "Reach",
+     "person": "Passers-by",
+     "channel": "The Dodo",
+     "title": "Most Intense Human Chain Ever Rescues Dog Stranded in Canal | The Dodo",
+     "youtubeId": "smGQUH5ldTA",
+     "channelUrl": "https://www.youtube.com/@TheDodo",
+     "segments": [
+      {
+       "start": 0,
+       "end": 206
+      }
+     ],
+     "intro": "Reach. When we feel alone, the first step is to reach out. Even helpers, sometimes, must reach for more hands.",
+     "quote": {
+      "text": "I think I have learned that the best way to lift one's self up is to help someone else.",
+      "by": "Booker T. Washington",
+      "source": "The Story of My Life and Work, 1900"
+     },
+     "clue": "A chain to save a dog",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/reach.v1.m4a",
+      "seconds": 13.2
+     },
+     "glyph": [
+      "M17.20 12a5.2 5.2 0 1 1-10.40 0 5.2 5.2 0 1 1 10.40 0z",
+      "M13.60 10.2a1.6 1.6 0 1 1-3.20 0 1.6 1.6 0 1 1 3.20 0z",
+      "M8.8 15.8c.3-1.9 1.7-3.2 3.2-3.2s2.9 1.3 3.2 3.2",
+      "M12.00 5.10L12.00 4.00M16.88 7.12L17.66 6.34M18.90 12.00L20.00 12.00M16.88 16.88L17.66 17.66M12.00 18.90L12.00 20.00M7.12 16.88L6.34 17.66M5.10 12.00L4.00 12.00M7.12 7.12L6.34 6.34"
+     ],
+     "code": "AA07",
+     "loc": "UN01.CA01.TM01.CL11.WD07"
+    },
+    {
+     "id": "rescue",
+     "word": "Rescue",
+     "person": "One stranger",
+     "channel": "The Dodo",
+     "title": "Dog Stuck In Icy Lake Cries To Rescuers For Help | The Dodo",
+     "youtubeId": "8oclfptihD8",
+     "channelUrl": "https://www.youtube.com/@TheDodo",
+     "segments": [
+      {
+       "start": 0,
+       "end": 184.9
+      }
+     ],
+     "intro": "Rescue. Danger ahead. Most of us stop and ask: is it safe for me? Some go first, and ask later.",
+     "quote": {
+      "text": "A kindness is never wasted.",
+      "by": "Aesop",
+      "source": "The Aesop for Children, 1919 (\"The Ant & the Dove\")"
+     },
+     "clue": "Crying on the ice",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/rescue.v1.m4a",
+      "seconds": 15.2
+     },
+     "glyph": [
+      "M19.13 12A7.13 7.13 0 1 1 4.86 12A7.13 7.13 0 1 1 19.13 12Z",
+      "M16.18 12A4.18 4.18 0 1 1 7.82 12A4.18 4.18 0 1 1 16.18 12Z",
+      "M15.51 14.28L17.99 15.89M14.28 15.51L15.89 17.99M9.72 15.51L8.11 17.99M8.49 14.28L6.01 15.89M8.49 9.72L6.01 8.11M9.72 8.49L8.11 6.01M14.28 8.49L15.89 6.01M15.51 9.72L17.99 8.11"
+     ],
+     "code": "AA08",
+     "loc": "UN01.CA01.TM01.CL11.WD08"
+    },
+    {
+     "id": "shelter",
+     "word": "Shelter",
+     "person": "Football players",
+     "channel": "Miguel Delaney's Inside Football",
+     "title": "New York Red Bulls give coats to young mascots during torrential rain in heartwarming moment",
+     "youtubeId": "3AQOxfPeKvY",
+     "channelUrl": "https://www.youtube.com/@theindependentsport",
+     "segments": [
+      {
+       "start": 0,
+       "end": 44.9
+      }
+     ],
+     "intro": "Shelter. A roof, a coat, a hug. Sometimes, we all need shelter. It doesn't always take a hammer and nails.",
+     "quote": {
+      "text": "It is in the shelter of each other that the people live.",
+      "by": "Irish proverb",
+      "source": "\"Ar scáth a chéile a mhaireann na daoine\""
+     },
+     "clue": "Jackets in the rain",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/shelter.v1.m4a",
+      "seconds": 14.9
+     },
+     "glyph": [
+      "M2.5 11.5 12 3.5l9.5 8",
+      "M14.30 12.6a2.3 2.3 0 1 1-4.60 0 2.3 2.3 0 1 1 4.60 0z",
+      "M7.2 21.5v-.8a4.8 4.8 0 0 1 9.6 0v.8"
+     ],
+     "code": "AA09",
+     "loc": "UN01.CA01.TM01.CL11.WD09"
+    },
+    {
+     "id": "synergy",
+     "word": "Synergy",
+     "person": "Train commuters",
+     "channel": "ABC News (Australia)",
+     "title": "Faith in humanity restored as crowd lift train to save trapped man (2014) | ABC News",
+     "youtubeId": "nZx4MichXXE",
+     "channelUrl": "https://www.youtube.com/@abcnewsaustralia",
+     "segments": [
+      {
+       "start": 0,
+       "end": 62.5
+      }
+     ],
+     "intro": "Synergy. Alone, some things are too heavy. One plus one makes three. And bigger tasks need many more hands.",
+     "quote": {
+      "text": "The whole is more than the sum of its parts.",
+      "by": "Aristotle",
+      "source": "Attributed (a paraphrase of Metaphysics, Book VIII)"
+     },
+     "clue": "Tilting a train",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/synergy.v1.m4a",
+      "seconds": 14.8
+     },
+     "glyph": [
+      "M1.8 9.9 3.2 8.6v6.8",
+      "M5 12h2.8M6.4 10.6v2.8",
+      "M9.4 9.9l1.4-1.3v6.8",
+      "M13 10.9h2.8M13 13.1h2.8",
+      "M18.1 9.2c.5-.4 1.1-.6 1.8-.6 1.2 0 2.1.8 2.1 1.8s-.9 1.7-2.1 1.7h-.4h.4c1.3 0 2.3.8 2.3 1.9s-1 1.9-2.3 1.9c-.8 0-1.5-.3-2-.8"
+     ],
+     "code": "AA10",
+     "loc": "UN01.CA01.TM01.CL11.WD10"
+    },
+    {
+     "id": "teamwork",
+     "word": "Teamwork",
+     "person": "Two whole teams",
+     "channel": "Nebraska Huskers",
+     "title": "Jack Hoffman with a 69 yard touchdown in the 2013 Nebraska Spring Game",
+     "youtubeId": "_Jmisv1Spck",
+     "channelUrl": "https://www.youtube.com/@Huskers",
+     "segments": [
+      {
+       "start": 0,
+       "end": 70
+      }
+     ],
+     "intro": "Teamwork. What if we played together more often? A little effort can make a huge difference for someone.",
+     "quote": {
+      "text": "Talent wins games, but teamwork and intelligence win championships.",
+      "by": "Michael Jordan",
+      "source": "I Can't Accept Not Trying, 1994"
+     },
+     "clue": "7-year-old boy",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/teamwork.v1.m4a",
+      "seconds": 10.9
+     },
+     "glyph": [
+      "M2 12.4h20c-.8 2.2-2.6 3.4-5 3.4H7c-2.4 0-4.2-1.2-5-3.4z",
+      "M8.50 6.9a1.5 1.5 0 1 1 -3.00 0 1.5 1.5 0 1 1 3.00 0zM16.50 6.9a1.5 1.5 0 1 1 -3.00 0 1.5 1.5 0 1 1 3.00 0z",
+      "M4.5 12.4a2.5 2.5 0 0 1 5.0 0M12.5 12.4a2.5 2.5 0 0 1 5.0 0",
+      "M1.5 19c1.4-1 2.8-1 4.2 0s2.8 1 4.2 0 2.8-1 4.2 0 2.8 1 4.2 0 2.8-1 4.2 0",
+      "M9.1 11L12.53 20.60M17.1 11L20.53 20.60"
+     ],
+     "code": "AA11",
+     "loc": "UN01.CA01.TM01.CL11.WD11"
+    },
+    {
+     "id": "tenderness",
+     "word": "Tenderness",
+     "person": "A firefighter",
+     "channel": "GoPro",
+     "title": "GoPro: Fireman Saves Kitten",
+     "youtubeId": "CjB_oVeq8Lo",
+     "channelUrl": "https://www.youtube.com/@GoPro",
+     "segments": [
+      {
+       "start": 4,
+       "end": 103
+      }
+     ],
+     "intro": "Tenderness. Over time, hard work makes strong hands. But sometimes, those same hands must be gentle.",
+     "quote": {
+      "text": "Tenderness and kindness are not signs of weakness and despair, but manifestations of strength and resolution.",
+      "by": "Kahlil Gibran",
+      "source": "Attributed; original source unknown"
+     },
+     "clue": "Oxygen for a kitten",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/tenderness.v1.m4a",
+      "seconds": 13.1
+     },
+     "glyph": [
+      "M16.30 8.4a4.3 4.3 0 1 1-8.60 0 4.3 4.3 0 1 1 8.60 0z",
+      "M9.94 4.62A1.6 1.6 0 1 0 8.22 6.34M15.78 6.34A1.6 1.6 0 1 0 14.06 4.62",
+      "M10.2 7.7h.01M13.8 7.7h.01",
+      "M8.8 11.4C7 12.8 6.4 15 6.6 17.4c.3 2.6 2.6 4.1 5.4 4.1s5.1-1.5 5.4-4.1c.2-2.4-.4-4.6-2.2-6",
+      "M11.45 10h1.1l-.55.6z",
+      "M8.35 4.75h.01M7.90 4.40h.01M8.80 4.40h.01M8.35 4.25h.01M15.65 4.75h.01M15.20 4.40h.01M16.10 4.40h.01M15.65 4.25h.01",
+      "M7.78 12.43C5.78 12.63 4.74 15.18 6.74 14.78M16.22 12.43C18.22 12.63 19.26 15.18 17.26 14.78"
+     ],
+     "code": "AA12",
+     "loc": "UN01.CA01.TM01.CL11.WD12"
+    }
+   ],
+   "loc": "UN01.CA01.TM01.CL11",
+   "tagline": "Twelve times our hands came together.",
+   "intro": "Helping Hands. Look at your hands. They hold, lift, speak and do much more. In these twelve stories, people use theirs for someone else: a stranger, a child, an animal. Most of them never planned it. There were only seconds to decide. Watch what our hands do together.",
+   "introAudio": {
+    "url": "https://piuli.app/voices/helping-hands/welcome.v1.m4a",
+    "seconds": 29.1
+   },
+   "quote": {
+    "text": "As you grow older, you will discover that you have two hands, one for helping yourself, the other for helping others.",
+    "by": "Sam Levenson",
+    "source": "In One Era & Out the Other, 1973"
+   },
+   "glyph": [
+    "M5 13.59L5 18.87",
+    "M6.32 18.21L12.26 18.21C13.25 18.21 14.04 17.88 14.64 17.29L17.54 14.39A0.99 0.99 0 0 0 16.15 13L13.91 15.11",
+    "M6.32 14.25L8.63 14.25L9.95 13.46L12.72 13.46A0.99 0.99 0 0 1 12.72 15.44L10.61 15.44",
+    "M19 10.41L19 5.13",
+    "M17.68 5.79L11.74 5.79C10.75 5.79 9.96 6.12 9.36 6.71L6.46 9.61A0.99 0.99 0 0 0 7.85 11L10.09 8.89",
+    "M17.68 9.75L15.37 9.75L14.05 10.54L11.28 10.54A0.99 0.99 0 0 1 11.28 8.56L13.39 8.56"
+   ],
+   "code": "ZZ"
   },
   {
    "id": "human-greatness",
@@ -4360,467 +4821,6 @@
    },
    "code": "UW",
    "loc": "UN01.CA01.TM01.CL04"
-  },
-  {
-   "id": "c13v0",
-   "name": "Helping Hands",
-   "icon": "hands",
-   "status": "active",
-   "items": [
-    {
-     "id": "care",
-     "word": "Care",
-     "person": "A rescue team",
-     "channel": "Earth Rangers",
-     "title": "Heroes Rescue Dolphin Just in Time to Save His Life | Earth Rangers",
-     "youtubeId": "zX7wznA-Vgc",
-     "channelUrl": "https://www.youtube.com/@EarthrangersOrg",
-     "segments": [
-      {
-       "start": 0.1,
-       "end": 76.6
-      },
-      {
-       "start": 82.8,
-       "end": 252.8
-      }
-     ],
-     "intro": "Care. Saying we care is easy. Real care needs many hands. They get wet and tired, for someone who cannot thank them.",
-     "quote": {
-      "text": "Only if we understand can we care. Only if we care will we help. Only if we help shall they be saved.",
-      "by": "Jane Goodall",
-      "source": "Jane Goodall: 40 Years at Gombe, 1999"
-     },
-     "clue": "Dolphin needs help",
-     "live": true,
-     "introAudio": {
-      "url": "https://piuli.app/voices/helping-hands/care.v1.m4a",
-      "seconds": 14.9
-     },
-     "glyph": [
-      "M2 11.5v8",
-      "M4 18.5h9c1.5 0 2.7-.5 3.6-1.4l4.4-4.4a1.5 1.5 0 0 0-2.1-2.1l-3.4 3.2",
-      "M4 12.5h3.5l2-1.2h4.2a1.5 1.5 0 0 1 0 3H10.5",
-      "M12.2 9.6s-3.4-2.1-3.4-4.6a1.9 1.9 0 0 1 3.4-1.2 1.9 1.9 0 0 1 3.4 1.2c0 2.5-3.4 4.6-3.4 4.6z"
-     ],
-     "code": "AA01",
-     "loc": "UN01.CA01.TM01.CL11.WD01"
-    },
-    {
-     "id": "duty",
-     "word": "Duty",
-     "person": "Two police officers",
-     "channel": "KGET News",
-     "title": "Caught on camera: Arizona cops lift car off trapped man",
-     "youtubeId": "NhQb0efskKw",
-     "channelUrl": "https://www.youtube.com/@KGETNews",
-     "segments": [
-      {
-       "start": 0,
-       "end": 119.4
-      }
-     ],
-     "intro": "Duty. For most of us, helping is a choice. For a few, it's the job, and some days it asks more.",
-     "quote": {
-      "text": "Don't be content in your life just to do no wrong. Be prepared every day to try and do some good.",
-      "by": "Nicholas Winton",
-      "source": "Advice to a school class; quoted in DailyGood, 2009"
-     },
-     "clue": "Two officers called",
-     "live": true,
-     "introAudio": {
-      "url": "https://piuli.app/voices/helping-hands/duty.v1.m4a",
-      "seconds": 12.3
-     },
-     "glyph": [
-      "M2.5 9.8C2.5 6.6 7 5 12 5s9.5 1.6 9.5 4.8c0 1.7-1.6 2.7-3.5 3.2c-3.8-1.1-8.2-1.1-12 0-1.9-.5-3.5-1.5-3.5-3.2z",
-      "M6 13v2.6c3.8-1.1 8.2-1.1 12 0V13",
-      "M6.1 15.6c-.1 0 .9 3.6 5.9 3.6s6-3.6 5.9-3.6",
-      "M11.5 9h1M12 8.5v1M11.65 8.65l.7.7M12.35 8.65l-.7.7"
-     ],
-     "code": "AA02",
-     "loc": "UN01.CA01.TM01.CL11.WD02"
-    },
-    {
-     "id": "integrity",
-     "word": "Integrity",
-     "person": "Two rival players",
-     "channel": "WGN Radio Video",
-     "title": "Softball player carried around bases by opponents",
-     "youtubeId": "xVlKtI7yd_s",
-     "channelUrl": "https://www.youtube.com/@wgnradiovideo",
-     "segments": [
-      {
-       "start": 2,
-       "end": 112
-      }
-     ],
-     "intro": "Integrity. Doing the right thing could cost us the game. Two players decide in seconds what to do.",
-     "quote": {
-      "text": "The time is always right to do what is right.",
-      "by": "Martin Luther King Jr.",
-      "source": "Speech at Oberlin College, October 22, 1964"
-     },
-     "clue": "Rivals carry the batter",
-     "live": true,
-     "introAudio": {
-      "url": "https://piuli.app/voices/helping-hands/integrity.v1.m4a",
-      "seconds": 11.2
-     },
-     "glyph": [
-      "M6.5 2.5h11",
-      "M7.6 2.5 8.6 5h6.8l1-2.5",
-      "M9 5v14.5M15 5v14.5",
-      "M11 5v14.5M13 5v14.5",
-      "M7.6 19.5h8.8l1 2H6.6z"
-     ],
-     "code": "AA03",
-     "loc": "UN01.CA01.TM01.CL11.WD03"
-    },
-    {
-     "id": "language",
-     "word": "Language",
-     "person": "A young cashier",
-     "channel": "News 5 Cleveland",
-     "title": "Taco Bell employee's act of kindness goes viral: He makes a customer feel welcomed and understood",
-     "youtubeId": "Tuwg86ypMG0",
-     "channelUrl": "https://www.youtube.com/@news5cleveland",
-     "segments": [
-      {
-       "start": 17.5,
-       "end": 103.5
-      }
-     ],
-     "intro": "Language. Most languages are spoken; a few are not. Learning one takes time. Then, one day, the moment comes.",
-     "quote": {
-      "text": "If you talk to a man in a language he understands, that goes to his head. If you talk to him in his own language, that goes to his heart.",
-      "by": "Nelson Mandela",
-      "source": "Attributed; original source unknown"
-     },
-     "clue": "Order in sign language",
-     "live": true,
-     "introAudio": {
-      "url": "https://piuli.app/voices/helping-hands/language.v1.m4a",
-      "seconds": 15.2
-     },
-     "glyph": [
-      "M14.4 22 l0.3 -2.8 C15.7 18.1 16 16.7 16 15.2 V5 a1 1 0 0 0 -2 0 V3.6 a1 1 0 0 0 -2 0 v0.8 a1 1 0 0 0 -2 0 v3.4 a1 1 0 0 0 -2 0 v7.8 c-0 1.6 0.5 2.8 1.4 3.6 l0.2 3",
-      "M14 5 v4.6 M12 4.4 v5 M10 7.8 v2.4",
-      "M15.95 12.4 c-1.3 -0.9 -3.1 -1.6 -4.9 -1.9 a1 1 0 0 0 -1.1 1.7 c2.2 0.4 4.2 1.4 5.6 2.4",
-      "M4.17 10.34A8 8 0 0 1 5.70 7.07M19.83 10.34A8 8 0 0 0 18.30 7.07",
-      "M1.83 9.84A10.4 10.4 0 0 1 3.80 5.60M22.17 9.84A10.4 10.4 0 0 0 20.20 5.60"
-     ],
-     "code": "AA04",
-     "loc": "UN01.CA01.TM01.CL11.WD04"
-    },
-    {
-     "id": "lifeline",
-     "word": "Lifeline",
-     "person": "80 beachgoers",
-     "channel": "Inside Edition",
-     "title": "80 Strangers Form Human Chain to Rescue Family From Ocean Riptide",
-     "youtubeId": "jYCWT3CU0RE",
-     "channelUrl": "https://www.youtube.com/@InsideEdition",
-     "segments": [
-      {
-       "start": 0,
-       "end": 118.5
-      }
-     ],
-     "intro": "Lifeline. Holding hands with people we know is much easier. With strangers, trust takes time. Unless time runs out.",
-     "quote": {
-      "text": "There is no strength without unity.",
-      "by": "Irish proverb",
-      "source": "\"Ní neart go cur le chéile\""
-     },
-     "clue": "80 strangers together",
-     "live": true,
-     "introAudio": {
-      "url": "https://piuli.app/voices/helping-hands/lifeline.v1.m4a",
-      "seconds": 13.9
-     },
-     "glyph": [
-      "M6.20 6.6a1.9 1.9 0 1 1-3.80 0 1.9 1.9 0 1 1 3.80 0zM13.90 6.6a1.9 1.9 0 1 1-3.80 0 1.9 1.9 0 1 1 3.80 0zM21.60 6.6a1.9 1.9 0 1 1-3.80 0 1.9 1.9 0 1 1 3.80 0z",
-      "M2.10 15.50V11.80a1.3 1.3 0 0 1 1.3-1.3h1.80a1.3 1.3 0 0 1 1.3 1.3V15.50M9.80 15.50V11.80a1.3 1.3 0 0 1 1.3-1.3h1.80a1.3 1.3 0 0 1 1.3 1.3V15.50M17.50 15.50V11.80a1.3 1.3 0 0 1 1.3-1.3h1.80a1.3 1.3 0 0 1 1.3 1.3V15.50",
-      "M6.50 12.30H9.80M14.20 12.30H17.50",
-      "M1.5 17.80c1.1-.9 2.3-.9 3.5 0s2.4.9 3.5 0c1.1-.9 2.3-.9 3.5 0s2.4.9 3.5 0c1.1-.9 2.3-.9 3.5 0s2.4.9 3.5 0",
-      "M12.90 6.6a0.9 0.9 0 1 1-1.80 0 0.9 0.9 0 1 1 1.80 0zM12 6.6h.01",
-      "M10.60 11.20H13.40M10.60 11.65H13.40M10.60 12.10H13.40M10.60 12.55H13.40M10.60 13.00H13.40M10.60 13.45H13.40M10.60 13.90H13.40M10.60 14.35H13.40M10.60 14.80H13.40M10.60 15.25H13.40",
-      "M4.3 6.6h.01"
-     ],
-     "code": "AA05",
-     "loc": "UN01.CA01.TM01.CL11.WD05"
-    },
-    {
-     "id": "presence",
-     "word": "Presence",
-     "person": "A teenager",
-     "channel": "Inside Edition",
-     "title": "2-Year-Old Girl Caught by Teen After Falling Out Window",
-     "youtubeId": "KBj-9m4dS_c",
-     "channelUrl": "https://www.youtube.com/@InsideEdition",
-     "segments": [
-      {
-       "start": 0,
-       "end": 65.3
-      }
-     ],
-     "intro": "Presence. Our future plans, our past memories. Meanwhile, life is happening now. One teenager is looking up.",
-     "quote": {
-      "text": "Attention is the rarest and purest form of generosity.",
-      "by": "Simone Weil",
-      "source": "Letter to Joë Bousquet, April 13, 1942"
-     },
-     "clue": "Right time, right place",
-     "live": true,
-     "introAudio": {
-      "url": "https://piuli.app/voices/helping-hands/presence.v1.m4a",
-      "seconds": 14.8
-     },
-     "glyph": [
-      "M15.00 8.2a3 3 0 1 1-6.00 0 3 3 0 1 1 6.00 0z",
-      "M5.8 21.5v-1.2a6.2 6.2 0 0 1 12.4 0v1.2",
-      "M6.83 10.61A5.7 5.7 0 0 1 6.83 5.79M17.17 10.61A5.7 5.7 0 0 0 17.17 5.79",
-      "M4.40 11.27A8.2 8.2 0 0 1 4.40 5.13M19.60 11.27A8.2 8.2 0 0 0 19.60 5.13"
-     ],
-     "code": "AA06",
-     "loc": "UN01.CA01.TM01.CL11.WD06"
-    },
-    {
-     "id": "reach",
-     "word": "Reach",
-     "person": "Passers-by",
-     "channel": "The Dodo",
-     "title": "Most Intense Human Chain Ever Rescues Dog Stranded in Canal | The Dodo",
-     "youtubeId": "smGQUH5ldTA",
-     "channelUrl": "https://www.youtube.com/@TheDodo",
-     "segments": [
-      {
-       "start": 0,
-       "end": 206
-      }
-     ],
-     "intro": "Reach. When we feel alone, the first step is to reach out. Even helpers, sometimes, must reach for more hands.",
-     "quote": {
-      "text": "I think I have learned that the best way to lift one's self up is to help someone else.",
-      "by": "Booker T. Washington",
-      "source": "The Story of My Life and Work, 1900"
-     },
-     "clue": "A chain to save a dog",
-     "live": true,
-     "introAudio": {
-      "url": "https://piuli.app/voices/helping-hands/reach.v1.m4a",
-      "seconds": 13.2
-     },
-     "glyph": [
-      "M17.20 12a5.2 5.2 0 1 1-10.40 0 5.2 5.2 0 1 1 10.40 0z",
-      "M13.60 10.2a1.6 1.6 0 1 1-3.20 0 1.6 1.6 0 1 1 3.20 0z",
-      "M8.8 15.8c.3-1.9 1.7-3.2 3.2-3.2s2.9 1.3 3.2 3.2",
-      "M12.00 5.10L12.00 4.00M16.88 7.12L17.66 6.34M18.90 12.00L20.00 12.00M16.88 16.88L17.66 17.66M12.00 18.90L12.00 20.00M7.12 16.88L6.34 17.66M5.10 12.00L4.00 12.00M7.12 7.12L6.34 6.34"
-     ],
-     "code": "AA07",
-     "loc": "UN01.CA01.TM01.CL11.WD07"
-    },
-    {
-     "id": "rescue",
-     "word": "Rescue",
-     "person": "One stranger",
-     "channel": "The Dodo",
-     "title": "Dog Stuck In Icy Lake Cries To Rescuers For Help | The Dodo",
-     "youtubeId": "8oclfptihD8",
-     "channelUrl": "https://www.youtube.com/@TheDodo",
-     "segments": [
-      {
-       "start": 0,
-       "end": 184.9
-      }
-     ],
-     "intro": "Rescue. Danger ahead. Most of us stop and ask: is it safe for me? Some go first, and ask later.",
-     "quote": {
-      "text": "A kindness is never wasted.",
-      "by": "Aesop",
-      "source": "The Aesop for Children, 1919 (\"The Ant & the Dove\")"
-     },
-     "clue": "Crying on the ice",
-     "live": true,
-     "introAudio": {
-      "url": "https://piuli.app/voices/helping-hands/rescue.v1.m4a",
-      "seconds": 15.2
-     },
-     "glyph": [
-      "M19.13 12A7.13 7.13 0 1 1 4.86 12A7.13 7.13 0 1 1 19.13 12Z",
-      "M16.18 12A4.18 4.18 0 1 1 7.82 12A4.18 4.18 0 1 1 16.18 12Z",
-      "M15.51 14.28L17.99 15.89M14.28 15.51L15.89 17.99M9.72 15.51L8.11 17.99M8.49 14.28L6.01 15.89M8.49 9.72L6.01 8.11M9.72 8.49L8.11 6.01M14.28 8.49L15.89 6.01M15.51 9.72L17.99 8.11"
-     ],
-     "code": "AA08",
-     "loc": "UN01.CA01.TM01.CL11.WD08"
-    },
-    {
-     "id": "shelter",
-     "word": "Shelter",
-     "person": "Football players",
-     "channel": "Miguel Delaney's Inside Football",
-     "title": "New York Red Bulls give coats to young mascots during torrential rain in heartwarming moment",
-     "youtubeId": "3AQOxfPeKvY",
-     "channelUrl": "https://www.youtube.com/@theindependentsport",
-     "segments": [
-      {
-       "start": 0,
-       "end": 44.9
-      }
-     ],
-     "intro": "Shelter. A roof, a coat, a hug. Sometimes, we all need shelter. It doesn't always take a hammer and nails.",
-     "quote": {
-      "text": "It is in the shelter of each other that the people live.",
-      "by": "Irish proverb",
-      "source": "\"Ar scáth a chéile a mhaireann na daoine\""
-     },
-     "clue": "Jackets in the rain",
-     "live": true,
-     "introAudio": {
-      "url": "https://piuli.app/voices/helping-hands/shelter.v1.m4a",
-      "seconds": 14.9
-     },
-     "glyph": [
-      "M2.5 11.5 12 3.5l9.5 8",
-      "M14.30 12.6a2.3 2.3 0 1 1-4.60 0 2.3 2.3 0 1 1 4.60 0z",
-      "M7.2 21.5v-.8a4.8 4.8 0 0 1 9.6 0v.8"
-     ],
-     "code": "AA09",
-     "loc": "UN01.CA01.TM01.CL11.WD09"
-    },
-    {
-     "id": "synergy",
-     "word": "Synergy",
-     "person": "Train commuters",
-     "channel": "ABC News (Australia)",
-     "title": "Faith in humanity restored as crowd lift train to save trapped man (2014) | ABC News",
-     "youtubeId": "nZx4MichXXE",
-     "channelUrl": "https://www.youtube.com/@abcnewsaustralia",
-     "segments": [
-      {
-       "start": 0,
-       "end": 62.5
-      }
-     ],
-     "intro": "Synergy. Alone, some things are too heavy. One plus one makes three. And bigger tasks need many more hands.",
-     "quote": {
-      "text": "The whole is more than the sum of its parts.",
-      "by": "Aristotle",
-      "source": "Attributed (a paraphrase of Metaphysics, Book VIII)"
-     },
-     "clue": "Tilting a train",
-     "live": true,
-     "introAudio": {
-      "url": "https://piuli.app/voices/helping-hands/synergy.v1.m4a",
-      "seconds": 14.8
-     },
-     "glyph": [
-      "M1.8 9.9 3.2 8.6v6.8",
-      "M5 12h2.8M6.4 10.6v2.8",
-      "M9.4 9.9l1.4-1.3v6.8",
-      "M13 10.9h2.8M13 13.1h2.8",
-      "M18.1 9.2c.5-.4 1.1-.6 1.8-.6 1.2 0 2.1.8 2.1 1.8s-.9 1.7-2.1 1.7h-.4h.4c1.3 0 2.3.8 2.3 1.9s-1 1.9-2.3 1.9c-.8 0-1.5-.3-2-.8"
-     ],
-     "code": "AA10",
-     "loc": "UN01.CA01.TM01.CL11.WD10"
-    },
-    {
-     "id": "teamwork",
-     "word": "Teamwork",
-     "person": "Two whole teams",
-     "channel": "Nebraska Huskers",
-     "title": "Jack Hoffman with a 69 yard touchdown in the 2013 Nebraska Spring Game",
-     "youtubeId": "_Jmisv1Spck",
-     "channelUrl": "https://www.youtube.com/@Huskers",
-     "segments": [
-      {
-       "start": 0,
-       "end": 70
-      }
-     ],
-     "intro": "Teamwork. What if we played together more often? A little effort can make a huge difference for someone.",
-     "quote": {
-      "text": "Talent wins games, but teamwork and intelligence win championships.",
-      "by": "Michael Jordan",
-      "source": "I Can't Accept Not Trying, 1994"
-     },
-     "clue": "7-year-old boy",
-     "live": true,
-     "introAudio": {
-      "url": "https://piuli.app/voices/helping-hands/teamwork.v1.m4a",
-      "seconds": 10.9
-     },
-     "glyph": [
-      "M2 12.4h20c-.8 2.2-2.6 3.4-5 3.4H7c-2.4 0-4.2-1.2-5-3.4z",
-      "M8.50 6.9a1.5 1.5 0 1 1 -3.00 0 1.5 1.5 0 1 1 3.00 0zM16.50 6.9a1.5 1.5 0 1 1 -3.00 0 1.5 1.5 0 1 1 3.00 0z",
-      "M4.5 12.4a2.5 2.5 0 0 1 5.0 0M12.5 12.4a2.5 2.5 0 0 1 5.0 0",
-      "M1.5 19c1.4-1 2.8-1 4.2 0s2.8 1 4.2 0 2.8-1 4.2 0 2.8 1 4.2 0 2.8-1 4.2 0",
-      "M9.1 11L12.53 20.60M17.1 11L20.53 20.60"
-     ],
-     "code": "AA11",
-     "loc": "UN01.CA01.TM01.CL11.WD11"
-    },
-    {
-     "id": "tenderness",
-     "word": "Tenderness",
-     "person": "A firefighter",
-     "channel": "GoPro",
-     "title": "GoPro: Fireman Saves Kitten",
-     "youtubeId": "CjB_oVeq8Lo",
-     "channelUrl": "https://www.youtube.com/@GoPro",
-     "segments": [
-      {
-       "start": 4,
-       "end": 103
-      }
-     ],
-     "intro": "Tenderness. Over time, hard work makes strong hands. But sometimes, those same hands must be gentle.",
-     "quote": {
-      "text": "Tenderness and kindness are not signs of weakness and despair, but manifestations of strength and resolution.",
-      "by": "Kahlil Gibran",
-      "source": "Attributed; original source unknown"
-     },
-     "clue": "Oxygen for a kitten",
-     "live": true,
-     "introAudio": {
-      "url": "https://piuli.app/voices/helping-hands/tenderness.v1.m4a",
-      "seconds": 13.1
-     },
-     "glyph": [
-      "M16.30 8.4a4.3 4.3 0 1 1-8.60 0 4.3 4.3 0 1 1 8.60 0z",
-      "M9.94 4.62A1.6 1.6 0 1 0 8.22 6.34M15.78 6.34A1.6 1.6 0 1 0 14.06 4.62",
-      "M10.2 7.7h.01M13.8 7.7h.01",
-      "M8.8 11.4C7 12.8 6.4 15 6.6 17.4c.3 2.6 2.6 4.1 5.4 4.1s5.1-1.5 5.4-4.1c.2-2.4-.4-4.6-2.2-6",
-      "M11.45 10h1.1l-.55.6z",
-      "M8.35 4.75h.01M7.90 4.40h.01M8.80 4.40h.01M8.35 4.25h.01M15.65 4.75h.01M15.20 4.40h.01M16.10 4.40h.01M15.65 4.25h.01",
-      "M7.78 12.43C5.78 12.63 4.74 15.18 6.74 14.78M16.22 12.43C18.22 12.63 19.26 15.18 17.26 14.78"
-     ],
-     "code": "AA12",
-     "loc": "UN01.CA01.TM01.CL11.WD12"
-    }
-   ],
-   "loc": "UN01.CA01.TM01.CL11",
-   "tagline": "Twelve times our hands came together.",
-   "intro": "Helping Hands. Look at your hands. They hold, lift, speak and do much more. In these twelve stories, people use theirs for someone else: a stranger, a child, an animal. Most of them never planned it. There were only seconds to decide. Watch what our hands do together.",
-   "introAudio": {
-    "url": "https://piuli.app/voices/helping-hands/welcome.v1.m4a",
-    "seconds": 29.1
-   },
-   "quote": {
-    "text": "As you grow older, you will discover that you have two hands, one for helping yourself, the other for helping others.",
-    "by": "Sam Levenson",
-    "source": "In One Era & Out the Other, 1973"
-   },
-   "glyph": [
-    "M5 13.59L5 18.87",
-    "M6.32 18.21L12.26 18.21C13.25 18.21 14.04 17.88 14.64 17.29L17.54 14.39A0.99 0.99 0 0 0 16.15 13L13.91 15.11",
-    "M6.32 14.25L8.63 14.25L9.95 13.46L12.72 13.46A0.99 0.99 0 0 1 12.72 15.44L10.61 15.44",
-    "M19 10.41L19 5.13",
-    "M17.68 5.79L11.74 5.79C10.75 5.79 9.96 6.12 9.36 6.71L6.46 9.61A0.99 0.99 0 0 0 7.85 11L10.09 8.89",
-    "M17.68 9.75L15.37 9.75L14.05 10.54L11.28 10.54A0.99 0.99 0 0 1 11.28 8.56L13.39 8.56"
-   ],
-   "code": "ZZ"
   }
  ]
 }
