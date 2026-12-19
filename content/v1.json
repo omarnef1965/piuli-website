@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "2026-12-16.1",
+ "version": "2026-12-18.1",
  "collections": [
   {
    "id": "c3v0",
@@ -40,7 +40,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/champions/belief.v1.m4a",
       "seconds": 12.0
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD01"
     },
     {
      "id": "dream",
@@ -71,7 +73,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/champions/dream.v1.m4a",
       "seconds": 10.1
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD02"
     },
     {
      "id": "endurance",
@@ -103,7 +107,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/champions/endurance.v1.m4a",
       "seconds": 11.9
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD03"
     },
     {
      "id": "excellence",
@@ -134,7 +140,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/champions/excellence.v1.m4a",
       "seconds": 12.4
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@CBCSports",
+     "loc": "UN01.CA01.TM01.CL05.WD04"
     },
     {
      "id": "heart",
@@ -166,7 +174,9 @@
       "seconds": 13.0
      },
      "captions": true,
-     "translateCaptions": true
+     "translateCaptions": true,
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD05"
     },
     {
      "id": "humility",
@@ -206,7 +216,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/champions/humility.v1.m4a",
       "seconds": 14.2
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD06"
     },
     {
      "id": "innovation",
@@ -240,7 +252,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/champions/innovation.v1.m4a",
       "seconds": 14.2
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD07"
     },
     {
      "id": "joy",
@@ -271,7 +285,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/champions/joy.v1.m4a",
       "seconds": 13.5
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@paralympics",
+     "loc": "UN01.CA01.TM01.CL05.WD08"
     },
     {
      "id": "limitless",
@@ -300,7 +316,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/champions/limitless.v1.m4a",
       "seconds": 12.8
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD09"
     },
     {
      "id": "roots",
@@ -332,7 +350,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/champions/roots.v1.m4a",
       "seconds": 9.2
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD10"
     },
     {
      "id": "simplicity",
@@ -366,7 +386,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/champions/simplicity.v1.m4a",
       "seconds": 11.0
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD11"
     },
     {
      "id": "together",
@@ -402,7 +424,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/champions/together.v1.m4a",
       "seconds": 10.4
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL05.WD12"
     }
    ],
    "tagline": "Twelve champions. What makes one?",
@@ -410,7 +434,8 @@
    "introAudio": {
     "url": "https://piuli.app/voices/champions/welcome.v1.m4a",
     "seconds": 28.0
-   }
+   },
+   "loc": "UN01.CA01.TM01.CL05"
   },
   {
    "id": "c14v0",
@@ -453,7 +478,9 @@
       "M2 9l10-4.5L22 9l-10 4.5z",
       "M6.5 11.2v4.6c0 1.6 2.5 2.9 5.5 2.9s5.5-1.3 5.5-2.9v-4.6",
       "M20 9.6v5.6"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@ABCNews",
+     "loc": "UN01.CA01.TM01.CL08.WD01"
     },
     {
      "id": "equality",
@@ -483,7 +510,9 @@
      "glyph": [
       "M7.5 9.5h9",
       "M7.5 14.5h9"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@HISTORY",
+     "loc": "UN01.CA01.TM01.CL08.WD02"
     },
     {
      "id": "forgiveness",
@@ -515,7 +544,9 @@
       "M8 11.5V6.5a4 4 0 0 1 8 0v1.5",
       "M11 15.2a1 1 0 1 0 2 0a1 1 0 1 0-2 0",
       "M12 16.2v1.8"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@BBCNews",
+     "loc": "UN01.CA01.TM01.CL08.WD03"
     },
     {
      "id": "gratitude",
@@ -545,7 +576,9 @@
      "glyph": [
       "M4.5 6h15a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 16.5v-9A1.5 1.5 0 0 1 4.5 6z",
       "M3.5 7l8.5 6.2L20.5 7"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@SmithsonianChannel",
+     "loc": "UN01.CA01.TM01.CL08.WD04"
     },
     {
      "id": "kindness",
@@ -577,7 +610,9 @@
       "M2.5 12c1.6-1.3 3.2-1.3 4.75 0c1.6-1.3 3.2-1.3 4.75 0c1.6-1.3 3.2-1.3 4.75 0c1.6-1.3 3.2-1.3 4.75 0",
       "M12 12v7.2a1.8 1.8 0 0 1-3.6 0",
       "M12 4V2.8"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@TheChaplinFilms",
+     "loc": "UN01.CA01.TM01.CL08.WD05"
     },
     {
      "id": "liberty",
@@ -613,7 +648,9 @@
       "M17 14h4.6v7H17z",
       "M19.3 14v7",
       "M2.5 21h13.6M4 12.8h12"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@TheHeritageFoundation",
+     "loc": "UN01.CA01.TM01.CL08.WD06"
     },
     {
      "id": "living",
@@ -646,7 +683,9 @@
      },
      "glyph": [
       "M2 12h5l1.8-3.5 2.6 9 2.8-12 2 6.5H22"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@cmu",
+     "loc": "UN01.CA01.TM01.CL08.WD07"
     },
     {
      "id": "quest",
@@ -680,7 +719,9 @@
       "M17.5 14h.9a.6.6 0 0 1 .6.6v6.3a.6.6 0 0 1-.6.6h-.9",
       "M9.5 13h5a1 1 0 0 1 1 1v5.2a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1V14a1 1 0 0 1 1-1z",
       "M10.2 14.8h3.6"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@aljazeeraenglish",
+     "loc": "UN01.CA01.TM01.CL08.WD08"
     },
     {
      "id": "solidarity-cv",
@@ -714,7 +755,9 @@
      "glyph": [
       "M4 8l3.12 0.00a1.52 1.52 0 1 1 1.76 0.00l3.12 0.00l0.00 3.12a1.52 1.52 0 1 1 0.00 1.76l0.00 3.12l-3.12 0.00a1.52 1.52 0 1 0 -1.76 0.00l-3.12 0.00l0.00 -3.12a1.52 1.52 0 1 1 0.00 -1.76l0.00 -3.12z",
       "M12 8l3.12 0.00a1.52 1.52 0 1 1 1.76 0.00l3.12 0.00l0.00 3.12a1.52 1.52 0 1 1 0.00 1.76l0.00 3.12l-3.12 0.00a1.52 1.52 0 1 1 -1.76 0.00l-3.12 0.00l0.00 -3.12a1.52 1.52 0 1 0 0.00 -1.76l0.00 -3.12z"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@NYTOpinion",
+     "loc": "UN01.CA01.TM01.CL08.WD09"
     },
     {
      "id": "spirit",
@@ -747,7 +790,9 @@
       "M8 12.5l-2.5 3v3L8 16.5",
       "M16 12.5l2.5 3v3L16 16.5",
       "M10.5 19l1.5 2.8 1.5-2.8"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@thevfoundation",
+     "loc": "UN01.CA01.TM01.CL08.WD10"
     },
     {
      "id": "understanding",
@@ -777,7 +822,9 @@
      "glyph": [
       "M4.5 3.5h8a1.5 1.5 0 0 1 1.5 1.5v4.5a1.5 1.5 0 0 1-1.5 1.5H8l-3 2.5V11h-.5A1.5 1.5 0 0 1 3 9.5V5a1.5 1.5 0 0 1 1.5-1.5z",
       "M16.5 9.5h3a1.5 1.5 0 0 1 1.5 1.5v4.5a1.5 1.5 0 0 1-1.5 1.5H19v2.5l-3-2.5h-4.5a1.5 1.5 0 0 1-1.5-1.5v-2"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@YuvalNoahHarari",
+     "loc": "UN01.CA01.TM01.CL08.WD11"
     },
     {
      "id": "youth",
@@ -813,9 +860,12 @@
       "M8.2 8.6h2.6",
       "M9.5 9.5l-.3-.9",
       "M16 9.5l-.6-2.4h2"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@bbcideas",
+     "loc": "UN01.CA01.TM01.CL08.WD12"
     }
-   ]
+   ],
+   "loc": "UN01.CA01.TM01.CL08"
   },
   {
    "id": "c12v0",
@@ -861,7 +911,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/everyday-gifts/alchemy.v1.m4a",
       "seconds": 12.8
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@RealEngineering",
+     "loc": "UN01.CA01.TM01.CL06.WD01"
     },
     {
      "id": "clarity",
@@ -894,7 +946,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/everyday-gifts/clarity.v1.m4a",
       "seconds": 13.3
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@HISTORY",
+     "loc": "UN01.CA01.TM01.CL06.WD02"
     },
     {
      "id": "connection",
@@ -924,7 +978,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/everyday-gifts/connection.v1.m4a",
       "seconds": 13.5
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@TEDEd",
+     "loc": "UN01.CA01.TM01.CL06.WD03"
     },
     {
      "id": "direction",
@@ -955,7 +1011,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/everyday-gifts/direction.v1.m4a",
       "seconds": 13.2
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL06.WD04"
     },
     {
      "id": "ease",
@@ -988,7 +1046,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/everyday-gifts/ease.v1.m4a",
       "seconds": 13.1
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@HappyLearningENG",
+     "loc": "UN01.CA01.TM01.CL06.WD05"
     },
     {
      "id": "healing",
@@ -1018,7 +1078,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/everyday-gifts/healing.v1.m4a",
       "seconds": 14.8
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@OpenLearn_OU",
+     "loc": "UN01.CA01.TM01.CL06.WD06"
     },
     {
      "id": "heritage",
@@ -1049,7 +1111,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/everyday-gifts/heritage.v1.m4a",
       "seconds": 15.9
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@extrahistory",
+     "loc": "UN01.CA01.TM01.CL06.WD07"
     },
     {
      "id": "immortality",
@@ -1079,7 +1143,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/everyday-gifts/immortality.v1.m4a",
       "seconds": 13.6
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@airandspace",
+     "loc": "UN01.CA01.TM01.CL06.WD08"
     },
     {
      "id": "knowledge",
@@ -1109,7 +1175,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/everyday-gifts/knowledge.v1.m4a",
       "seconds": 13.2
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@TEDEd",
+     "loc": "UN01.CA01.TM01.CL06.WD09"
     },
     {
      "id": "nourishment",
@@ -1140,7 +1208,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/everyday-gifts/nourishment.v1.m4a",
       "seconds": 11.7
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@TEDEd",
+     "loc": "UN01.CA01.TM01.CL06.WD10"
     },
     {
      "id": "protection",
@@ -1172,7 +1242,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/everyday-gifts/protection.v1.m4a",
       "seconds": 17.1
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@TEDEd",
+     "loc": "UN01.CA01.TM01.CL06.WD11"
     },
     {
      "id": "wings",
@@ -1201,9 +1273,12 @@
      "introAudio": {
       "url": "https://piuli.app/voices/everyday-gifts/wings.v1.m4a",
       "seconds": 13.3
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@SabinCivil",
+     "loc": "UN01.CA01.TM01.CL06.WD12"
     }
-   ]
+   ],
+   "loc": "UN01.CA01.TM01.CL06"
   },
   {
    "id": "human-greatness",
@@ -1240,7 +1315,9 @@
       "M19.3 10.5c.2.8.3 1.6.3 2.5",
       "M6.2 5.5A9.8 9.8 0 0 1 17.8 5.5"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@LiveAid",
+     "loc": "UN01.CA01.TM01.CL01.WD01"
     },
     {
      "id": "change",
@@ -1270,7 +1347,9 @@
       "M12 13c3.5 0 7 1.5 6 4.5s-4.5 1.5-6-2",
       "M12 8l-1.8-3.5M12 8l1.8-3.5"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@britishpathe",
+     "loc": "UN01.CA01.TM01.CL01.WD02"
     },
     {
      "id": "courage",
@@ -1294,7 +1373,9 @@
      "glyph": [
       "M12 21.5c-4.3 0-7-2.8-7-6.7 0-3.9 3.2-5.7 3.5-10.1 2.8 1.7 4.1 4.1 4.1 6.3 1.1-1 1.7-2.2 1.8-3.6 2.4 1.8 4.6 4.6 4.6 7.4 0 3.9-2.7 6.7-7 6.7z"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@NelsonMandelaFoundation",
+     "loc": "UN01.CA01.TM01.CL01.WD03"
     },
     {
      "id": "creativity",
@@ -1320,7 +1401,9 @@
       "M12 12.6V21",
       "M10.8 11.4a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0-2.4 0"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@SpaceX",
+     "loc": "UN01.CA01.TM01.CL01.WD04"
     },
     {
      "id": "curiosity",
@@ -1345,7 +1428,9 @@
       "M8 7.8a4 4 0 1 1 6 3.4c-1.3.7-2 1.7-2 3.1V15.5",
       "M12 19.5v.01"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@ABCNewsIndepth",
+     "loc": "UN01.CA01.TM01.CL01.WD05"
     },
     {
      "id": "dignity",
@@ -1370,7 +1455,9 @@
       "M9.6 5a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0-4.8 0",
       "M7.5 21v-7.5a4.5 4.5 0 0 1 9 0V21"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@BBCNews",
+     "loc": "UN01.CA01.TM01.CL01.WD06"
     },
     {
      "id": "discovery",
@@ -1395,7 +1482,9 @@
       "M4 10a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0-13 0",
       "M15 15l5.5 5.5"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@TEDEd",
+     "loc": "UN01.CA01.TM01.CL01.WD07"
     },
     {
      "id": "hope",
@@ -1421,7 +1510,9 @@
       "M8 18a4 4 0 0 1 8 0",
       "M6.2 16.4L4.3 15.9 M8.3 13.2L7.1 11.7 M12.0 12.0L12.0 10.0 M15.7 13.2L16.9 11.7 M17.8 16.4L19.7 15.9"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@theterryfoxfoundation",
+     "loc": "UN01.CA01.TM01.CL01.WD08"
     },
     {
      "id": "love",
@@ -1445,7 +1536,9 @@
      "glyph": [
       "M12 9.8C10.6 6.2 7.4 5 5.4 6.4S3.4 11.6 5.9 14.3L12 20l6.1-5.7c2.5-2.7 2.5-6.5.5-7.9S13.4 6.2 12 9.8z"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@60MinutesAU",
+     "loc": "UN01.CA01.TM01.CL01.WD09"
     },
     {
      "id": "mastery",
@@ -1469,7 +1562,9 @@
      "glyph": [
       "M3 20h5v-5h5v-5h5V5h3"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@Nbclearn",
+     "loc": "UN01.CA01.TM01.CL01.WD10"
     },
     {
      "id": "perseverance",
@@ -1493,7 +1588,9 @@
      "glyph": [
       "M3 20l6-8 3 3 5-8 4 13z"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@visionvideo",
+     "loc": "UN01.CA01.TM01.CL01.WD11"
     },
     {
      "id": "purpose",
@@ -1519,9 +1616,12 @@
       "M7 12a5 5 0 1 0 10 0a5 5 0 1 0-10 0",
       "M11 12a1 1 0 1 0 2 0a1 1 0 1 0-2 0"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@stanford",
+     "loc": "UN01.CA01.TM01.CL01.WD12"
     }
-   ]
+   ],
+   "loc": "UN01.CA01.TM01.CL01"
   },
   {
    "id": "c15v0",
@@ -1559,7 +1659,9 @@
       "M12 4.5V15M7 9.8h10",
       "M5.5 16.5h13",
       "M2.5 21h19"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@OWN",
+     "loc": "UN01.CA01.TM01.CL10.WD01"
     },
     {
      "id": "dying",
@@ -1590,7 +1692,9 @@
       "M3.5 20.5Q7.5 8.5 20 4",
       "M6.41 14.37A2.79 2.79 0 0 1 3.94 9.57A2.79 2.79 0 0 1 6.41 14.37z M6.41 14.37A2.79 2.79 0 0 1 11.80 14.63A2.79 2.79 0 0 1 6.41 14.37z M10.47 9.57A2.79 2.79 0 0 1 9.33 4.29A2.79 2.79 0 0 1 10.47 9.57z",
       "M10.47 9.57A2.79 2.79 0 0 1 15.61 11.22A2.79 2.79 0 0 1 10.47 9.57z M15.78 5.86A2.79 2.79 0 0 1 15.96 0.47A2.79 2.79 0 0 1 15.78 5.86z"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@JohnCahillChapel",
+     "loc": "UN01.CA01.TM01.CL10.WD02"
     },
     {
      "id": "empathy",
@@ -1623,7 +1727,9 @@
       "M4.97 12.50H18.93M5.55 12.92H18.40",
       "M8.3 16l-1.3 3M12.3 16l-1.3 3M16.3 16l-1.3 3",
       "M9.8 21.2h.01M13.8 21.2h.01M5.8 21.2h.01"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@theroyalsocietyofarts",
+     "loc": "UN01.CA01.TM01.CL10.WD03"
     },
     {
      "id": "energy",
@@ -1655,7 +1761,9 @@
       "M16.50 19.79A9 3.4 60 1 1 7.50 4.21A9 3.4 60 1 1 16.50 19.79z",
       "M16.50 4.21A9 3.4 -60 1 1 7.50 19.79A9 3.4 -60 1 1 16.50 4.21z",
       "M12 12h.01"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@LondonRealTV",
+     "loc": "UN01.CA01.TM01.CL10.WD04"
     },
     {
      "id": "grace",
@@ -1688,7 +1796,9 @@
       "M16.4 6.2l2.1.8",
       "M6.5 14.2c2.3.4 4.5 1.4 6 3",
       "M2.5 21h19"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@BabaRamDassChannel",
+     "loc": "UN01.CA01.TM01.CL10.WD05"
     },
     {
      "id": "happiness",
@@ -1719,7 +1829,9 @@
       "M16 12.3h1.5a2.1 2.1 0 0 1 0 4.2H16",
       "M8 8c-.8-1 .8-2 0-3M11 8c-.8-1 .8-2 0-3M14 8c-.8-1 .8-2 0-3",
       "M3.5 21.5h14"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@studybuddhism",
+     "loc": "UN01.CA01.TM01.CL10.WD06"
     },
     {
      "id": "listen",
@@ -1749,7 +1861,9 @@
       "M16.5 19.5s-6-3.9-6-8.2a3.2 3.2 0 0 1 6-1.5 3.2 3.2 0 0 1 6 1.5c0 4.3-6 8.2-6 8.2z",
       "M3.2 9.9a3 3 0 0 1 0 4.2",
       "M6.3 7.4a7.3 7.3 0 0 1 0 9.2"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@OWN",
+     "loc": "UN01.CA01.TM01.CL10.WD07"
     },
     {
      "id": "mindfulness",
@@ -1782,7 +1896,9 @@
       "M17.00 15.4a5 1.9 0 1 1-10.00 0 5 1.9 0 1 1 10.00 0z",
       "M15.60 11.6a3.6 1.6 0 1 1-7.20 0 3.6 1.6 0 1 1 7.20 0z",
       "M14.10 8.4a2.1 1.2 0 1 1-4.20 0 2.1 1.2 0 1 1 4.20 0z"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@masterclass",
+     "loc": "UN01.CA01.TM01.CL10.WD08"
     },
     {
      "id": "now",
@@ -1812,7 +1928,9 @@
      "glyph": [
       "M12 21.5s-6.5-6.3-6.5-11.5a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11.5-6.5 11.5z",
       "M14.3 10a2.3 2.3 0 1 1-4.6 0 2.3 2.3 0 1 1 4.6 0z"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@HubermanLabClips",
+     "loc": "UN01.CA01.TM01.CL10.WD09"
     },
     {
      "id": "own-path",
@@ -1842,7 +1960,9 @@
      "glyph": [
       "M6 4h12l-1.6 16.5H7.6z",
       "M10.2 4l.9 2.6-1.3 2.8 1.6 3.1-.9 3.3"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@CrazywiseFilm",
+     "loc": "UN01.CA01.TM01.CL10.WD10"
     },
     {
      "id": "rainbow",
@@ -1876,7 +1996,9 @@
       "M15.6 21.5L20.3 12.5l4.2 9",
       "M12.6 21.5L15.9 16.2L17.27 18.32",
       "M1 21.5h23"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@OWN",
+     "loc": "UN01.CA01.TM01.CL10.WD11"
     },
     {
      "id": "waking-up",
@@ -1909,7 +2031,9 @@
       "M9.4 12.3a2.8 2.8 0 1 0 5.2 0",
       "M12 13.6h.01",
       "M12 7.2V4M7.2 8.4 5.6 5.8M16.8 8.4l1.6-2.6M3.6 10.6 1.8 9.2M20.4 10.6l1.8-1.4"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@tradgedyandhope",
+     "loc": "UN01.CA01.TM01.CL10.WD12"
     }
    ],
    "tagline": "Twelve ideas to explore who we are.",
@@ -1917,7 +2041,8 @@
    "introAudio": {
     "url": "https://piuli.app/voices/inner-wisdom/welcome.v1.m4a",
     "seconds": 26.4
-   }
+   },
+   "loc": "UN01.CA01.TM01.CL10"
   },
   {
    "id": "c16v0",
@@ -1955,7 +2080,9 @@
       "M2.5 20.5h5M16.5 20.5h5",
       "M3.5 10h17",
       "M3.50 6h.01M5.62 6h.01M7.75 6h.01M9.88 6h.01M12.00 6h.01M14.12 6h.01M16.25 6h.01M18.38 6h.01M20.50 6h.01"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@yecto",
+     "loc": "UN01.CA01.TM01.CL09.WD01"
     },
     {
      "id": "enough",
@@ -1985,7 +2112,9 @@
      "glyph": [
       "M20.50 15.52L15.52 20.50L8.48 20.50L3.50 15.52L3.50 8.48L8.48 3.50L15.52 3.50L20.50 8.48Z",
       "M6.6 11.2h10.8v1.6H6.6zM6.6 12h10.8"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@JimRohnReal",
+     "loc": "UN01.CA01.TM01.CL09.WD02"
     },
     {
      "id": "fall-forward",
@@ -2020,7 +2149,9 @@
       "M1.20 3.50h.01M2.92 5.27h.01M3.84 7.67h.01M4.54 10.17h.01M5.12 12.67h.01M5.63 15.21h.01M6.08 17.75h.01M6.50 20.30h.01M7.17 17.66h.01M7.99 15.05h.01M9.06 12.56h.01M11.00 10.80h.01M12.93 12.56h.01M14.01 15.05h.01M14.82 17.66h.01M15.50 20.30h.01M16.69 17.80h.01M18.16 15.47h.01",
       "M23.00 13.32a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 1 1 2.4 0zM21.80 13.32h.01",
       "M1 22.2h22"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@Vidbi",
+     "loc": "UN01.CA01.TM01.CL09.WD03"
     },
     {
      "id": "influence",
@@ -2051,7 +2182,9 @@
       "M2.2 19.5l7.40 -6.12",
       "M6.6 19.5l4.90 -8.26",
       "M12.6 19.5V9.90M16.9 19.5V9.90M21.2 19.5V9.90"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@SCVHA",
+     "loc": "UN01.CA01.TM01.CL09.WD04"
     },
     {
      "id": "little-things",
@@ -2088,7 +2221,9 @@
       "M3 11.5h18v2.5",
       "M5.5 8.5h2.6a1 1 0 0 1 1 1v2H4.5v-2a1 1 0 0 1 1-1z",
       "M10.5 10.1h10.5v1.4"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@natewyliestudios",
+     "loc": "UN01.CA01.TM01.CL09.WD05"
     },
     {
      "id": "no-regrets",
@@ -2119,7 +2254,9 @@
       "M10.9 2.9a1.6 1.6 0 0 1 2.2 0l8 8a1.6 1.6 0 0 1 0 2.2l-8 8a1.6 1.6 0 0 1-2.2 0l-8-8a1.6 1.6 0 0 1 0-2.2z",
       "M12 16.5v-4L8.9 9M12 12.5L15.1 9",
       "M8.87 10.30L8.9 9L10.19 9.12M13.81 9.12L15.1 9L15.13 10.30"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@mickythompson",
+     "loc": "UN01.CA01.TM01.CL09.WD06"
     },
     {
      "id": "not-yet",
@@ -2149,7 +2286,9 @@
      "glyph": [
       "M12 4A8 8 0 1 1 5.07 8.00",
       "M6.86 5.87h.01M9.26 4.48h.01"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL09.WD07"
     },
     {
      "id": "paradox",
@@ -2182,7 +2321,9 @@
       "M9 12A12 12 0 0 1 20.5 20",
       "M14.5 3.2v3.6M12.7 5h3.6",
       "M12.7 19h3.6"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@FightMediocrity",
+     "loc": "UN01.CA01.TM01.CL09.WD08"
     },
     {
      "id": "question",
@@ -2213,7 +2354,9 @@
       "M5 4h14a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-6.5l-3.5 3.5V16H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z",
       "M10.5 8.4a1.6 1.6 0 1 1 2.2 1.5c-.45.2-.7.55-.7 1v.3",
       "M12 13.2h.01"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@SimonSinek",
+     "loc": "UN01.CA01.TM01.CL09.WD09"
     },
     {
      "id": "stamina",
@@ -2243,7 +2386,9 @@
       "M4.5 8h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2z",
       "M21.5 10.8v2.4",
       "M5.5 10.4h11a.6 .6 0 0 1 .6.6v2a.6 .6 0 0 1-.6.6h-11a.6 .6 0 0 1-.6-.6v-2a.6 .6 0 0 1 .6-.6zM5.7 11.4h10.6M5.7 12.6h10.6"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL09.WD10"
     },
     {
      "id": "talent",
@@ -2274,7 +2419,9 @@
       "M7 5h10l4 5-9 10L3 10z",
       "M3 10h18",
       "M9.5 5L8 10l4 10M14.5 5l1.5 5-4 10"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL09.WD11"
     },
     {
      "id": "today",
@@ -2307,7 +2454,9 @@
       "M7.2 2.4a.9 .9 0 0 1 1.6 0v3.4a.9 .9 0 0 1-1.6 0zM15.2 2.4a.9 .9 0 0 1 1.6 0v3.4a.9 .9 0 0 1-1.6 0z",
       "M7.5 12.4h.01M12 12.4h.01M16.5 12.4h.01M7.5 15.7h.01M12 15.7h.01M7.5 19.0h.01M12 19.0h.01M16.5 19.0h.01",
       "M17.8 15.7a1.3 1.3 0 1 1-2.6 0 1.3 1.3 0 1 1 2.6 0z"
-     ]
+     ],
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL09.WD12"
     }
    ],
    "tagline": "Twelve ideas to change how we act.",
@@ -2315,7 +2464,8 @@
    "introAudio": {
     "url": "https://piuli.app/voices/mind-shifts/welcome.v1.m4a",
     "seconds": 21.2
-   }
+   },
+   "loc": "UN01.CA01.TM01.CL09"
   },
   {
    "id": "more-than-gold",
@@ -2350,7 +2500,9 @@
       "M5 9.5V20h14V9.5",
       "M12 16.6s-3.4-2-3.4-4.6a1.9 1.9 0 0 1 3.4-1.2 1.9 1.9 0 0 1 3.4 1.2c0 2.6-3.4 4.6-3.4 4.6z"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL02.WD01"
     },
     {
      "id": "daring",
@@ -2375,7 +2527,9 @@
      "glyph": [
       "M 15.39 1.73 L 6.65 12.80 L 10.84 13.93 L 8.01 22.11 L 16.75 11.04 L 12.56 9.91 Z"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@CBC",
+     "loc": "UN01.CA01.TM01.CL02.WD02"
     },
     {
      "id": "fair-play",
@@ -2404,7 +2558,9 @@
       "M5 7l-3 6h6zM2 13a3 3 0 0 0 6 0",
       "M19 7l-3 6h6zM16 13a3 3 0 0 0 6 0"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL02.WD03"
     },
     {
      "id": "family",
@@ -2434,7 +2590,9 @@
       "M10.7 13a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0-2.6 0",
       "M10.5 20v-2.5a1.5 1.5 0 0 1 3 0V20"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL02.WD04"
     },
     {
      "id": "grit",
@@ -2460,7 +2618,9 @@
       "M3 19l4-5 3 3 4-7 2 3 5-6",
       "M17.5 7H21v3.5"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL02.WD05"
     },
     {
      "id": "humanity",
@@ -2488,7 +2648,9 @@
       "M12 4.5a5 7.5 0 0 1 0 15a5 7.5 0 0 1 0-15",
       "M12 4.5v15"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@HISTORY",
+     "loc": "UN01.CA01.TM01.CL02.WD06"
     },
     {
      "id": "opportunity",
@@ -2516,7 +2678,9 @@
       "M13 3l8.5 1.2v15.6L13 21z",
       "M19.3 12h.01"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@paralympics",
+     "loc": "UN01.CA01.TM01.CL02.WD07"
     },
     {
      "id": "possibility",
@@ -2544,7 +2708,9 @@
       "M10.00 12.60 L6.4 21 M10.00 12.60 L10 21 M10.00 12.60 L13.6 21",
       "M20.6 1.6l.5 1.4 1.4.5-1.4.5-.5 1.4-.5-1.4-1.4-.5 1.4-.5z"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@paralympics",
+     "loc": "UN01.CA01.TM01.CL02.WD08"
     },
     {
      "id": "resilience",
@@ -2570,7 +2736,9 @@
       "M3 10h18c0 5-4 9-9 9s-9-4-9-9z",
       "M10 10l1.5 3-2 2.5 1 3.5"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL02.WD09"
     },
     {
      "id": "sharing",
@@ -2596,7 +2764,9 @@
       "M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0",
       "M12 3.5v2.5M12 8.5v2.5M12 13v2.5M12 17.5v2.5"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@Olympics",
+     "loc": "UN01.CA01.TM01.CL02.WD10"
     },
     {
      "id": "trust",
@@ -2623,7 +2793,9 @@
       "M8.10 12.00A3.9 1.2 0 1 0 15.90 12.00A3.9 1.2 0 1 0 8.10 12.00Z",
       "M14.10 12.00A3.9 2.7 0 1 0 21.90 12.00A3.9 2.7 0 1 0 14.10 12.00Z"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@RioOlympics-mc6cf",
+     "loc": "UN01.CA01.TM01.CL02.WD11"
     },
     {
      "id": "vision",
@@ -2649,9 +2821,12 @@
       "M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z",
       "M9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0"
      ],
-     "live": true
+     "live": true,
+     "channelUrl": "https://www.youtube.com/@sothebys",
+     "loc": "UN01.CA01.TM01.CL02.WD12"
     }
-   ]
+   ],
+   "loc": "UN01.CA01.TM01.CL02"
   },
   {
    "id": "c17v0",
@@ -2696,7 +2871,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/quiet-heroes/bravery.v1.m4a",
       "seconds": 18.4
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@TEDEd",
+     "loc": "UN01.CA01.TM01.CL07.WD01"
     },
     {
      "id": "compassion",
@@ -2730,7 +2907,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/quiet-heroes/compassion.v1.m4a",
       "seconds": 14.8
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@VICE",
+     "loc": "UN01.CA01.TM01.CL07.WD02"
     },
     {
      "id": "conscience",
@@ -2763,7 +2942,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/quiet-heroes/conscience.v1.m4a",
       "seconds": 16.3
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@BBCNews",
+     "loc": "UN01.CA01.TM01.CL07.WD03"
     },
     {
      "id": "dedication",
@@ -2796,7 +2977,8 @@
       "url": "https://piuli.app/voices/quiet-heroes/dedication.v1.m4a",
       "seconds": 15.1
      },
-     "clue": "Muruganantham"
+     "channelUrl": "https://www.youtube.com/@aljazeeraenglish",
+     "loc": "UN01.CA01.TM01.CL07.WD04"
     },
     {
      "id": "empowerment",
@@ -2828,7 +3010,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/quiet-heroes/empowerment.v1.m4a",
       "seconds": 15.7
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@MuhammadYunus",
+     "loc": "UN01.CA01.TM01.CL07.WD05"
     },
     {
      "id": "ingenuity",
@@ -2864,7 +3048,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/quiet-heroes/ingenuity.v1.m4a",
       "seconds": 14.9
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL07.WD06"
     },
     {
      "id": "initiative",
@@ -2896,7 +3082,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/quiet-heroes/initiative.v1.m4a",
       "seconds": 15.8
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@Menemshafilms",
+     "loc": "UN01.CA01.TM01.CL07.WD07"
     },
     {
      "id": "peace",
@@ -2929,7 +3117,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/quiet-heroes/peace.v1.m4a",
       "seconds": 14.0
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@dogwoof",
+     "loc": "UN01.CA01.TM01.CL07.WD08"
     },
     {
      "id": "respect",
@@ -2961,7 +3151,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/quiet-heroes/respect.v1.m4a",
       "seconds": 14.0
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@TED",
+     "loc": "UN01.CA01.TM01.CL07.WD09"
     },
     {
      "id": "stewardship",
@@ -2997,7 +3189,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/quiet-heroes/stewardship.v1.m4a",
       "seconds": 14.5
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@Ecosia",
+     "loc": "UN01.CA01.TM01.CL07.WD10"
     },
     {
      "id": "willpower",
@@ -3030,7 +3224,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/quiet-heroes/willpower.v1.m4a",
       "seconds": 15.2
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@lingportal",
+     "loc": "UN01.CA01.TM01.CL07.WD11"
     },
     {
      "id": "zeal",
@@ -3063,9 +3259,12 @@
      "introAudio": {
       "url": "https://piuli.app/voices/quiet-heroes/zeal.v1.m4a",
       "seconds": 13.0
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@williamdmcmaster6828",
+     "loc": "UN01.CA01.TM01.CL07.WD12"
     }
-   ]
+   ],
+   "loc": "UN01.CA01.TM01.CL07"
   },
   {
    "id": "c1v0",
@@ -3104,7 +3303,9 @@
       "url": "https://piuli.app/voices/twelve-seeds/action.v3.m4a",
       "seconds": 12.4
      },
-     "clue": "Try or do"
+     "clue": "Try or do",
+     "channelUrl": "https://www.youtube.com/@piuliapp",
+     "loc": "UN01.CA01.TM01.CL03.WD01"
     },
     {
      "id": "choice",
@@ -3139,7 +3340,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/twelve-seeds/choice.v3.m4a",
       "seconds": 13.5
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@AnasaziFoundation",
+     "loc": "UN01.CA01.TM01.CL03.WD02"
     },
     {
      "id": "determination",
@@ -3170,7 +3373,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/twelve-seeds/determination.v3.m4a",
       "seconds": 14.7
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@NatGeoAnimals",
+     "loc": "UN01.CA01.TM01.CL03.WD03"
     },
     {
      "id": "freedom",
@@ -3201,7 +3406,9 @@
       "url": "https://piuli.app/voices/twelve-seeds/freedom.v3.m4a",
       "seconds": 12.1
      },
-     "clue": "Family's only cow"
+     "clue": "Family's only cow",
+     "channelUrl": "https://www.youtube.com/@piuliapp",
+     "loc": "UN01.CA01.TM01.CL03.WD04"
     },
     {
      "id": "leadership",
@@ -3234,7 +3441,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/twelve-seeds/leadership.v3.m4a",
       "seconds": 12.2
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@Seeker",
+     "loc": "UN01.CA01.TM01.CL03.WD05"
     },
     {
      "id": "leap",
@@ -3267,7 +3476,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/twelve-seeds/leap.v3.m4a",
       "seconds": 14.1
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@NatGeo",
+     "loc": "UN01.CA01.TM01.CL03.WD06"
     },
     {
      "id": "legacy",
@@ -3297,7 +3508,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/twelve-seeds/legacy.v3.m4a",
       "seconds": 10.2
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@NatGeo",
+     "loc": "UN01.CA01.TM01.CL03.WD07"
     },
     {
      "id": "letting-go",
@@ -3331,7 +3544,9 @@
       "url": "https://piuli.app/voices/twelve-seeds/letting-go.v3.m4a",
       "seconds": 14.3
      },
-     "clue": "Carrying the past"
+     "clue": "Carrying the past",
+     "channelUrl": "https://www.youtube.com/@piuliapp",
+     "loc": "UN01.CA01.TM01.CL03.WD08"
     },
     {
      "id": "patience",
@@ -3364,7 +3579,9 @@
       "url": "https://piuli.app/voices/twelve-seeds/patience.v3.m4a",
       "seconds": 13.3
      },
-     "clue": "Earth's largest grass"
+     "clue": "Earth's largest grass",
+     "channelUrl": "https://www.youtube.com/@piuliapp",
+     "loc": "UN01.CA01.TM01.CL03.WD09"
     },
     {
      "id": "perspective",
@@ -3395,7 +3612,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/twelve-seeds/perspective.v3.m4a",
       "seconds": 14.5
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@AfterSkool",
+     "loc": "UN01.CA01.TM01.CL03.WD10"
     },
     {
      "id": "responsibility",
@@ -3424,7 +3643,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/twelve-seeds/responsibility.v3.m4a",
       "seconds": 14.2
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@getdirty2009dirtthemovie",
+     "loc": "UN01.CA01.TM01.CL03.WD11"
     },
     {
      "id": "solidarity",
@@ -3456,13 +3677,16 @@
      "introAudio": {
       "url": "https://piuli.app/voices/twelve-seeds/unity.v1.m4a",
       "seconds": 13.7
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@naturepbs",
+     "loc": "UN01.CA01.TM01.CL03.WD12"
     }
    ],
    "introAudio": {
     "url": "https://piuli.app/voices/twelve-seeds/welcome.v3.m4a",
     "seconds": 24.5
-   }
+   },
+   "loc": "UN01.CA01.TM01.CL03"
   },
   {
    "id": "c2v0",
@@ -3500,7 +3724,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/upbeat-world/adventure.v3.m4a",
       "seconds": 10.6
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@MenAtWorkVEVO",
+     "loc": "UN01.CA01.TM01.CL04.WD01"
     },
     {
      "id": "brotherhood",
@@ -3533,7 +3759,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/upbeat-world/brotherhood.v3.m4a",
       "seconds": 12.6
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@bancosabadell",
+     "loc": "UN01.CA01.TM01.CL04.WD02"
     },
     {
      "id": "celebration",
@@ -3565,7 +3793,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/upbeat-world/celebration.v3.m4a",
       "seconds": 13.7
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@NobelPeacePrizeConcert",
+     "loc": "UN01.CA01.TM01.CL04.WD03"
     },
     {
      "id": "colour",
@@ -3596,7 +3826,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/upbeat-world/colour.v3.m4a",
       "seconds": 11.3
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@KissDanielVEVO",
+     "loc": "UN01.CA01.TM01.CL04.WD04"
     },
     {
      "id": "life",
@@ -3630,7 +3862,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/upbeat-world/life.v3.m4a",
       "seconds": 12.7
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@marcanthonyVEVO",
+     "loc": "UN01.CA01.TM01.CL04.WD05"
     },
     {
      "id": "light",
@@ -3662,7 +3896,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/upbeat-world/light.v3.m4a",
       "seconds": 10.8
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@coldplay",
+     "loc": "UN01.CA01.TM01.CL04.WD06"
     },
     {
      "id": "oneness",
@@ -3691,7 +3927,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/upbeat-world/oneness.v3.m4a",
       "seconds": 13.4
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@BobMarleyVEVO",
+     "loc": "UN01.CA01.TM01.CL04.WD07"
     },
     {
      "id": "play",
@@ -3724,7 +3962,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/upbeat-world/play.v3.m4a",
       "seconds": 12.1
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@officialpsy",
+     "loc": "UN01.CA01.TM01.CL04.WD08"
     },
     {
      "id": "rhythm",
@@ -3754,7 +3994,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/upbeat-world/rhythm.v3.m4a",
       "seconds": 15.5
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@NorthSeaJazzArchive",
+     "loc": "UN01.CA01.TM01.CL04.WD09"
     },
     {
      "id": "rise",
@@ -3785,7 +4027,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/upbeat-world/rise.v3.m4a",
       "seconds": 9.8
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@KnaanVEVO",
+     "loc": "UN01.CA01.TM01.CL04.WD10"
     },
     {
      "id": "smile",
@@ -3816,7 +4060,9 @@
      "introAudio": {
       "url": "https://piuli.app/voices/upbeat-world/smile.v3.m4a",
       "seconds": 10.6
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@PharrellWilliamsVEVO",
+     "loc": "UN01.CA01.TM01.CL04.WD11"
     },
     {
      "id": "triumph",
@@ -3847,20 +4093,444 @@
      "introAudio": {
       "url": "https://piuli.app/voices/upbeat-world/triumph.v3.m4a",
       "seconds": 11.3
-     }
+     },
+     "channelUrl": "https://www.youtube.com/@Queen",
+     "loc": "UN01.CA01.TM01.CL04.WD12"
     }
    ],
    "introAudio": {
     "url": "https://piuli.app/voices/upbeat-world/welcome.v3.m4a",
     "seconds": 24.2
-   }
+   },
+   "loc": "UN01.CA01.TM01.CL04"
   },
   {
    "id": "c13v0",
-   "name": "Acts of Kindness",
+   "name": "Helping Hands",
    "icon": "hands",
-   "status": "coming",
-   "items": []
+   "status": "active",
+   "items": [
+    {
+     "id": "care",
+     "word": "Care",
+     "person": "A rescue team",
+     "channel": "Earth Rangers",
+     "title": "Heroes Rescue Dolphin Just in Time to Save His Life | Earth Rangers",
+     "youtubeId": "zX7wznA-Vgc",
+     "channelUrl": "https://www.youtube.com/@EarthrangersOrg",
+     "segments": [
+      {
+       "start": 0.1,
+       "end": 76.6
+      },
+      {
+       "start": 82.8,
+       "end": 252.8
+      }
+     ],
+     "intro": "Care. Saying we care is easy. Real care needs many hands. They get wet and tired, for someone who cannot thank them.",
+     "quote": {
+      "text": "Only if we understand can we care. Only if we care will we help. Only if we help shall they be saved.",
+      "by": "Jane Goodall",
+      "source": "Jane Goodall: 40 Years at Gombe, 1999"
+     },
+     "clue": "Dolphin needs help",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/care.v1.m4a",
+      "seconds": 14.9
+     },
+     "glyph": [
+      "M2 11.5v8",
+      "M4 18.5h9c1.5 0 2.7-.5 3.6-1.4l4.4-4.4a1.5 1.5 0 0 0-2.1-2.1l-3.4 3.2",
+      "M4 12.5h3.5l2-1.2h4.2a1.5 1.5 0 0 1 0 3H10.5",
+      "M12.2 9.6s-3.4-2.1-3.4-4.6a1.9 1.9 0 0 1 3.4-1.2 1.9 1.9 0 0 1 3.4 1.2c0 2.5-3.4 4.6-3.4 4.6z"
+     ],
+     "loc": "UN01.CA01.TM01.CL11.WD01"
+    },
+    {
+     "id": "duty",
+     "word": "Duty",
+     "person": "Two police officers",
+     "channel": "KGET News",
+     "title": "Caught on camera: Arizona cops lift car off trapped man",
+     "youtubeId": "NhQb0efskKw",
+     "channelUrl": "https://www.youtube.com/@KGETNews",
+     "segments": [
+      {
+       "start": 0,
+       "end": 119.4
+      }
+     ],
+     "intro": "Duty. For most of us, helping is a choice. For a few, it's the job, and some days it asks more.",
+     "quote": {
+      "text": "Don't be content in your life just to do no wrong. Be prepared every day to try and do some good.",
+      "by": "Nicholas Winton",
+      "source": "Advice to a school class; quoted in DailyGood, 2009"
+     },
+     "clue": "Two officers called",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/duty.v1.m4a",
+      "seconds": 12.3
+     },
+     "glyph": [
+      "M2.5 9.8C2.5 6.6 7 5 12 5s9.5 1.6 9.5 4.8c0 1.7-1.6 2.7-3.5 3.2c-3.8-1.1-8.2-1.1-12 0-1.9-.5-3.5-1.5-3.5-3.2z",
+      "M6 13v2.6c3.8-1.1 8.2-1.1 12 0V13",
+      "M6.1 15.6c-.1 0 .9 3.6 5.9 3.6s6-3.6 5.9-3.6",
+      "M11.5 9h1M12 8.5v1M11.65 8.65l.7.7M12.35 8.65l-.7.7"
+     ],
+     "loc": "UN01.CA01.TM01.CL11.WD02"
+    },
+    {
+     "id": "integrity",
+     "word": "Integrity",
+     "person": "Two rival players",
+     "channel": "WGN Radio Video",
+     "title": "Softball player carried around bases by opponents",
+     "youtubeId": "xVlKtI7yd_s",
+     "channelUrl": "https://www.youtube.com/@wgnradiovideo",
+     "segments": [
+      {
+       "start": 2,
+       "end": 112
+      }
+     ],
+     "intro": "Integrity. Doing the right thing could cost us the game. Two players decide in seconds what to do.",
+     "quote": {
+      "text": "The time is always right to do what is right.",
+      "by": "Martin Luther King Jr.",
+      "source": "Speech at Oberlin College, October 22, 1964"
+     },
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/integrity.v1.m4a",
+      "seconds": 11.2
+     },
+     "glyph": [
+      "M6.5 2.5h11",
+      "M7.6 2.5 8.6 5h6.8l1-2.5",
+      "M9 5v14.5M15 5v14.5",
+      "M11 5v14.5M13 5v14.5",
+      "M7.6 19.5h8.8l1 2H6.6z"
+     ],
+     "loc": "UN01.CA01.TM01.CL11.WD03"
+    },
+    {
+     "id": "language",
+     "word": "Language",
+     "person": "A young cashier",
+     "channel": "News 5 Cleveland",
+     "title": "Taco Bell employee's act of kindness goes viral: He makes a customer feel welcomed and understood",
+     "youtubeId": "Tuwg86ypMG0",
+     "channelUrl": "https://www.youtube.com/@news5cleveland",
+     "segments": [
+      {
+       "start": 17.5,
+       "end": 103.5
+      }
+     ],
+     "intro": "Language. Most languages are spoken; a few are not. Learning one takes time. Then, one day, the moment comes.",
+     "quote": {
+      "text": "If you talk to a man in a language he understands, that goes to his head. If you talk to him in his own language, that goes to his heart.",
+      "by": "Nelson Mandela",
+      "source": "Attributed; original source unknown"
+     },
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/language.v1.m4a",
+      "seconds": 15.2
+     },
+     "glyph": [
+      "M14.4 22 l0.3 -2.8 C15.7 18.1 16 16.7 16 15.2 V5 a1 1 0 0 0 -2 0 V3.6 a1 1 0 0 0 -2 0 v0.8 a1 1 0 0 0 -2 0 v3.4 a1 1 0 0 0 -2 0 v7.8 c-0 1.6 0.5 2.8 1.4 3.6 l0.2 3",
+      "M14 5 v4.6 M12 4.4 v5 M10 7.8 v2.4",
+      "M15.95 12.4 c-1.3 -0.9 -3.1 -1.6 -4.9 -1.9 a1 1 0 0 0 -1.1 1.7 c2.2 0.4 4.2 1.4 5.6 2.4",
+      "M4.17 10.34A8 8 0 0 1 5.70 7.07M19.83 10.34A8 8 0 0 0 18.30 7.07",
+      "M1.83 9.84A10.4 10.4 0 0 1 3.80 5.60M22.17 9.84A10.4 10.4 0 0 0 20.20 5.60"
+     ],
+     "loc": "UN01.CA01.TM01.CL11.WD04"
+    },
+    {
+     "id": "lifeline",
+     "word": "Lifeline",
+     "person": "80 beachgoers",
+     "channel": "Inside Edition",
+     "title": "80 Strangers Form Human Chain to Rescue Family From Ocean Riptide",
+     "youtubeId": "jYCWT3CU0RE",
+     "channelUrl": "https://www.youtube.com/@InsideEdition",
+     "segments": [
+      {
+       "start": 0,
+       "end": 118.5
+      }
+     ],
+     "intro": "Lifeline. Holding hands with people we know is much easier. With strangers, trust takes time. Unless time runs out.",
+     "quote": {
+      "text": "There is no strength without unity.",
+      "by": "Irish proverb",
+      "source": "\"Ní neart go cur le chéile\""
+     },
+     "clue": "80 strangers together",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/lifeline.v1.m4a",
+      "seconds": 13.9
+     },
+     "glyph": [
+      "M6.20 6.6a1.9 1.9 0 1 1-3.80 0 1.9 1.9 0 1 1 3.80 0zM13.90 6.6a1.9 1.9 0 1 1-3.80 0 1.9 1.9 0 1 1 3.80 0zM21.60 6.6a1.9 1.9 0 1 1-3.80 0 1.9 1.9 0 1 1 3.80 0z",
+      "M2.10 15.50V11.80a1.3 1.3 0 0 1 1.3-1.3h1.80a1.3 1.3 0 0 1 1.3 1.3V15.50M9.80 15.50V11.80a1.3 1.3 0 0 1 1.3-1.3h1.80a1.3 1.3 0 0 1 1.3 1.3V15.50M17.50 15.50V11.80a1.3 1.3 0 0 1 1.3-1.3h1.80a1.3 1.3 0 0 1 1.3 1.3V15.50",
+      "M6.50 12.30H9.80M14.20 12.30H17.50",
+      "M1.5 17.80c1.1-.9 2.3-.9 3.5 0s2.4.9 3.5 0c1.1-.9 2.3-.9 3.5 0s2.4.9 3.5 0c1.1-.9 2.3-.9 3.5 0s2.4.9 3.5 0",
+      "M12.90 6.6a0.9 0.9 0 1 1-1.80 0 0.9 0.9 0 1 1 1.80 0zM12 6.6h.01",
+      "M10.60 11.20H13.40M10.60 11.65H13.40M10.60 12.10H13.40M10.60 12.55H13.40M10.60 13.00H13.40M10.60 13.45H13.40M10.60 13.90H13.40M10.60 14.35H13.40M10.60 14.80H13.40M10.60 15.25H13.40",
+      "M4.3 6.6h.01"
+     ],
+     "loc": "UN01.CA01.TM01.CL11.WD05"
+    },
+    {
+     "id": "presence",
+     "word": "Presence",
+     "person": "A teenager",
+     "channel": "Inside Edition",
+     "title": "2-Year-Old Girl Caught by Teen After Falling Out Window",
+     "youtubeId": "KBj-9m4dS_c",
+     "channelUrl": "https://www.youtube.com/@InsideEdition",
+     "segments": [
+      {
+       "start": 0,
+       "end": 65.3
+      }
+     ],
+     "intro": "Presence. Our future plans, our past memories. Meanwhile, life is happening now. One teenager is looking up.",
+     "quote": {
+      "text": "Attention is the rarest and purest form of generosity.",
+      "by": "Simone Weil",
+      "source": "Letter to Joë Bousquet, April 13, 1942"
+     },
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/presence.v1.m4a",
+      "seconds": 14.8
+     },
+     "glyph": [
+      "M15.00 8.2a3 3 0 1 1-6.00 0 3 3 0 1 1 6.00 0z",
+      "M5.8 21.5v-1.2a6.2 6.2 0 0 1 12.4 0v1.2",
+      "M6.83 10.61A5.7 5.7 0 0 1 6.83 5.79M17.17 10.61A5.7 5.7 0 0 0 17.17 5.79",
+      "M4.40 11.27A8.2 8.2 0 0 1 4.40 5.13M19.60 11.27A8.2 8.2 0 0 0 19.60 5.13"
+     ],
+     "loc": "UN01.CA01.TM01.CL11.WD06"
+    },
+    {
+     "id": "reach",
+     "word": "Reach",
+     "person": "Passers-by",
+     "channel": "The Dodo",
+     "title": "Most Intense Human Chain Ever Rescues Dog Stranded in Canal | The Dodo",
+     "youtubeId": "smGQUH5ldTA",
+     "channelUrl": "https://www.youtube.com/@TheDodo",
+     "segments": [
+      {
+       "start": 0,
+       "end": 206
+      }
+     ],
+     "intro": "Reach. When we feel alone, the first step is to reach out. Even helpers, sometimes, must reach for more hands.",
+     "quote": {
+      "text": "I think I have learned that the best way to lift one's self up is to help someone else.",
+      "by": "Booker T. Washington",
+      "source": "The Story of My Life and Work, 1900"
+     },
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/reach.v1.m4a",
+      "seconds": 13.2
+     },
+     "glyph": [
+      "M17.20 12a5.2 5.2 0 1 1-10.40 0 5.2 5.2 0 1 1 10.40 0z",
+      "M13.60 10.2a1.6 1.6 0 1 1-3.20 0 1.6 1.6 0 1 1 3.20 0z",
+      "M8.8 15.8c.3-1.9 1.7-3.2 3.2-3.2s2.9 1.3 3.2 3.2",
+      "M12.00 5.10L12.00 4.00M16.88 7.12L17.66 6.34M18.90 12.00L20.00 12.00M16.88 16.88L17.66 17.66M12.00 18.90L12.00 20.00M7.12 16.88L6.34 17.66M5.10 12.00L4.00 12.00M7.12 7.12L6.34 6.34"
+     ],
+     "loc": "UN01.CA01.TM01.CL11.WD07"
+    },
+    {
+     "id": "rescue",
+     "word": "Rescue",
+     "person": "One stranger",
+     "channel": "The Dodo",
+     "title": "Dog Stuck In Icy Lake Cries To Rescuers For Help | The Dodo",
+     "youtubeId": "8oclfptihD8",
+     "channelUrl": "https://www.youtube.com/@TheDodo",
+     "segments": [
+      {
+       "start": 0,
+       "end": 184.9
+      }
+     ],
+     "intro": "Rescue. Danger ahead. Most of us stop and ask: is it safe for me? Some go first, and ask later.",
+     "quote": {
+      "text": "A kindness is never wasted.",
+      "by": "Aesop",
+      "source": "The Aesop for Children, 1919 (\"The Ant & the Dove\")"
+     },
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/rescue.v1.m4a",
+      "seconds": 15.2
+     },
+     "glyph": [
+      "M19.13 12A7.13 7.13 0 1 1 4.86 12A7.13 7.13 0 1 1 19.13 12Z",
+      "M16.18 12A4.18 4.18 0 1 1 7.82 12A4.18 4.18 0 1 1 16.18 12Z",
+      "M15.51 14.28L17.99 15.89M14.28 15.51L15.89 17.99M9.72 15.51L8.11 17.99M8.49 14.28L6.01 15.89M8.49 9.72L6.01 8.11M9.72 8.49L8.11 6.01M14.28 8.49L15.89 6.01M15.51 9.72L17.99 8.11"
+     ],
+     "loc": "UN01.CA01.TM01.CL11.WD08"
+    },
+    {
+     "id": "shelter",
+     "word": "Shelter",
+     "person": "Football players",
+     "channel": "Miguel Delaney's Inside Football",
+     "title": "New York Red Bulls give coats to young mascots during torrential rain in heartwarming moment",
+     "youtubeId": "3AQOxfPeKvY",
+     "channelUrl": "https://www.youtube.com/@theindependentsport",
+     "segments": [
+      {
+       "start": 0,
+       "end": 44.9
+      }
+     ],
+     "intro": "Shelter. A roof, a coat, a hug. Sometimes, we all need shelter. It doesn't always take a hammer and nails.",
+     "quote": {
+      "text": "It is in the shelter of each other that the people live.",
+      "by": "Irish proverb",
+      "source": "\"Ar scáth a chéile a mhaireann na daoine\""
+     },
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/shelter.v1.m4a",
+      "seconds": 14.9
+     },
+     "glyph": [
+      "M2.5 11.5 12 3.5l9.5 8",
+      "M14.30 12.6a2.3 2.3 0 1 1-4.60 0 2.3 2.3 0 1 1 4.60 0z",
+      "M7.2 21.5v-.8a4.8 4.8 0 0 1 9.6 0v.8"
+     ],
+     "loc": "UN01.CA01.TM01.CL11.WD09"
+    },
+    {
+     "id": "synergy",
+     "word": "Synergy",
+     "person": "Train commuters",
+     "channel": "ABC News (Australia)",
+     "title": "Faith in humanity restored as crowd lift train to save trapped man (2014) | ABC News",
+     "youtubeId": "nZx4MichXXE",
+     "channelUrl": "https://www.youtube.com/@abcnewsaustralia",
+     "segments": [
+      {
+       "start": 0,
+       "end": 62.5
+      }
+     ],
+     "intro": "Synergy. Alone, some things are too heavy. One plus one makes three. And bigger tasks need many more hands.",
+     "quote": {
+      "text": "The whole is more than the sum of its parts.",
+      "by": "Aristotle",
+      "source": "Attributed (a paraphrase of Metaphysics, Book VIII)"
+     },
+     "clue": "Tilting a train",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/synergy.v1.m4a",
+      "seconds": 14.8
+     },
+     "glyph": [
+      "M1.8 9.9 3.2 8.6v6.8",
+      "M5 12h2.8M6.4 10.6v2.8",
+      "M9.4 9.9l1.4-1.3v6.8",
+      "M13 10.9h2.8M13 13.1h2.8",
+      "M18.1 9.2c.5-.4 1.1-.6 1.8-.6 1.2 0 2.1.8 2.1 1.8s-.9 1.7-2.1 1.7h-.4h.4c1.3 0 2.3.8 2.3 1.9s-1 1.9-2.3 1.9c-.8 0-1.5-.3-2-.8"
+     ],
+     "loc": "UN01.CA01.TM01.CL11.WD10"
+    },
+    {
+     "id": "teamwork",
+     "word": "Teamwork",
+     "person": "Two whole teams",
+     "channel": "Nebraska Huskers",
+     "title": "Jack Hoffman with a 69 yard touchdown in the 2013 Nebraska Spring Game",
+     "youtubeId": "_Jmisv1Spck",
+     "channelUrl": "https://www.youtube.com/@Huskers",
+     "segments": [
+      {
+       "start": 0,
+       "end": 70
+      }
+     ],
+     "intro": "Teamwork. What if we played together more often? A little effort can make a huge difference for someone.",
+     "quote": {
+      "text": "Talent wins games, but teamwork and intelligence win championships.",
+      "by": "Michael Jordan",
+      "source": "I Can't Accept Not Trying, 1994"
+     },
+     "clue": "7-year-old boy",
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/teamwork.v1.m4a",
+      "seconds": 10.9
+     },
+     "glyph": [
+      "M2 12.4h20c-.8 2.2-2.6 3.4-5 3.4H7c-2.4 0-4.2-1.2-5-3.4z",
+      "M8.50 6.9a1.5 1.5 0 1 1 -3.00 0 1.5 1.5 0 1 1 3.00 0zM16.50 6.9a1.5 1.5 0 1 1 -3.00 0 1.5 1.5 0 1 1 3.00 0z",
+      "M4.5 12.4a2.5 2.5 0 0 1 5.0 0M12.5 12.4a2.5 2.5 0 0 1 5.0 0",
+      "M1.5 19c1.4-1 2.8-1 4.2 0s2.8 1 4.2 0 2.8-1 4.2 0 2.8 1 4.2 0 2.8-1 4.2 0",
+      "M9.1 11L12.53 20.60M17.1 11L20.53 20.60"
+     ],
+     "loc": "UN01.CA01.TM01.CL11.WD11"
+    },
+    {
+     "id": "tenderness",
+     "word": "Tenderness",
+     "person": "A firefighter",
+     "channel": "GoPro",
+     "title": "GoPro: Fireman Saves Kitten",
+     "youtubeId": "CjB_oVeq8Lo",
+     "channelUrl": "https://www.youtube.com/@GoPro",
+     "segments": [
+      {
+       "start": 4,
+       "end": 103
+      }
+     ],
+     "intro": "Tenderness. Over time, hard work makes strong hands. But sometimes, those same hands must be gentle.",
+     "quote": {
+      "text": "Tenderness and kindness are not signs of weakness and despair, but manifestations of strength and resolution.",
+      "by": "Kahlil Gibran",
+      "source": "Attributed; original source unknown"
+     },
+     "live": true,
+     "introAudio": {
+      "url": "https://piuli.app/voices/helping-hands/tenderness.v1.m4a",
+      "seconds": 13.1
+     },
+     "glyph": [
+      "M16.30 8.4a4.3 4.3 0 1 1-8.60 0 4.3 4.3 0 1 1 8.60 0z",
+      "M9.94 4.62A1.6 1.6 0 1 0 8.22 6.34M15.78 6.34A1.6 1.6 0 1 0 14.06 4.62",
+      "M10.2 7.7h.01M13.8 7.7h.01",
+      "M8.8 11.4C7 12.8 6.4 15 6.6 17.4c.3 2.6 2.6 4.1 5.4 4.1s5.1-1.5 5.4-4.1c.2-2.4-.4-4.6-2.2-6",
+      "M11.45 10h1.1l-.55.6z",
+      "M8.35 4.75h.01M7.90 4.40h.01M8.80 4.40h.01M8.35 4.25h.01M15.65 4.75h.01M15.20 4.40h.01M16.10 4.40h.01M15.65 4.25h.01",
+      "M7.78 12.43C5.78 12.63 4.74 15.18 6.74 14.78M16.22 12.43C18.22 12.63 19.26 15.18 17.26 14.78"
+     ],
+     "loc": "UN01.CA01.TM01.CL11.WD12"
+    }
+   ],
+   "loc": "UN01.CA01.TM01.CL11",
+   "tagline": "Twelve times our hands came together.",
+   "intro": "Helping Hands. Look at your hands. They hold, lift, speak and do much more. In these twelve stories, people use theirs for someone else: a stranger, a child, an animal. Most of them never planned it. There were only seconds to decide. Watch what our hands do together.",
+   "introAudio": {
+    "url": "https://piuli.app/voices/helping-hands/welcome.v1.m4a",
+    "seconds": 29.1
+   }
   }
  ]
 }
