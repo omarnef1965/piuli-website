@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "2026-12-21.1",
+ "version": "2026-12-26.1",
  "collections": [
   {
    "id": "c3v0",
@@ -44,7 +44,13 @@
      "code": "CH01",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL05.WD01"
+     "loc": "UN01.CA01.TM01.CL05.WD01",
+     "feelings": [
+      "F-01",
+      "F-04",
+      "F-06"
+     ],
+     "step": "What will you keep at today, even if it looks lost?"
     },
     {
      "id": "dream",
@@ -78,7 +84,13 @@
      },
      "code": "CH02",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL05.WD02"
+     "loc": "UN01.CA01.TM01.CL05.WD02",
+     "feelings": [
+      "F-02",
+      "F-12",
+      "F-17"
+     ],
+     "step": "What big dream will you write down without shrinking it?"
     },
     {
      "id": "endurance",
@@ -114,7 +126,13 @@
      "code": "CH03",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL05.WD03"
+     "loc": "UN01.CA01.TM01.CL05.WD03",
+     "feelings": [
+      "F-02",
+      "F-04",
+      "F-28"
+     ],
+     "step": "What will you keep doing a few minutes longer today?"
     },
     {
      "id": "excellence",
@@ -148,7 +166,13 @@
      },
      "code": "CH04",
      "channelUrl": "https://www.youtube.com/@CBCSports",
-     "loc": "UN01.CA01.TM01.CL05.WD04"
+     "loc": "UN01.CA01.TM01.CL05.WD04",
+     "feelings": [
+      "F-19",
+      "F-12",
+      "F-09"
+     ],
+     "step": "What small task will you do to your highest standard today?"
     },
     {
      "id": "heart",
@@ -206,7 +230,13 @@
       }
      ],
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL05.WD05"
+     "loc": "UN01.CA01.TM01.CL05.WD05",
+     "feelings": [
+      "F-02",
+      "F-06",
+      "F-09"
+     ],
+     "step": "Which chance will you go for today, with your whole heart?"
     },
     {
      "id": "humility",
@@ -250,7 +280,13 @@
      "code": "CH06",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL05.WD06"
+     "loc": "UN01.CA01.TM01.CL05.WD06",
+     "feelings": [
+      "F-28",
+      "F-19",
+      "F-12"
+     ],
+     "step": "Which chore that feels beneath you will you do with care?"
     },
     {
      "id": "innovation",
@@ -287,7 +323,13 @@
      },
      "code": "CH07",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL05.WD07"
+     "loc": "UN01.CA01.TM01.CL05.WD07",
+     "feelings": [
+      "F-11",
+      "F-24",
+      "F-09"
+     ],
+     "step": "What problem will you solve today in a new way?"
     },
     {
      "id": "joy",
@@ -321,7 +363,13 @@
      },
      "code": "CH08",
      "channelUrl": "https://www.youtube.com/@paralympics",
-     "loc": "UN01.CA01.TM01.CL05.WD08"
+     "loc": "UN01.CA01.TM01.CL05.WD08",
+     "feelings": [
+      "F-01",
+      "F-04",
+      "F-11"
+     ],
+     "step": "What will you do today just because it makes you happy?"
     },
     {
      "id": "limitless",
@@ -354,7 +402,13 @@
      "code": "CH09",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL05.WD09"
+     "loc": "UN01.CA01.TM01.CL05.WD09",
+     "feelings": [
+      "F-19",
+      "F-17",
+      "F-24"
+     ],
+     "step": "What one limit of yours will you step past, just a little?"
     },
     {
      "id": "roots",
@@ -390,7 +444,13 @@
      "code": "CH10",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL05.WD10"
+     "loc": "UN01.CA01.TM01.CL05.WD10",
+     "feelings": [
+      "F-01",
+      "F-17",
+      "F-26"
+     ],
+     "step": "What will you do that the child you once were would cheer for?"
     },
     {
      "id": "simplicity",
@@ -428,7 +488,13 @@
      "code": "CH11",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL05.WD11"
+     "loc": "UN01.CA01.TM01.CL05.WD11",
+     "feelings": [
+      "F-28",
+      "F-24",
+      "F-26"
+     ],
+     "step": "Which one thing will you happily do without today?"
     },
     {
      "id": "together",
@@ -468,7 +534,13 @@
      "code": "CH12",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL05.WD12"
+     "loc": "UN01.CA01.TM01.CL05.WD12",
+     "feelings": [
+      "F-06",
+      "F-11",
+      "F-26"
+     ],
+     "step": "What will you do to be a better teammate at home or work?"
     }
    ],
    "tagline": "Twelve champions. What makes one?",
@@ -490,7 +562,22 @@
     "M 6.88,3.30 L 17.11,3.30 L 17.11,8.41 A 5.11,5.11 0.0 0,1 6.88,8.41 L 6.88,3.30",
     "M 17.11,5.34 L 20.18,5.34 A 3.07,3.07 0.0 0,1 17.11,9.44",
     "M 6.88,5.34 L 3.81,5.34 A 3.07,3.07 0.0 0,0 6.88,9.44"
-   ]
+   ],
+   "feelings": [
+    "F-01",
+    "F-02",
+    "F-04",
+    "F-06",
+    "F-09",
+    "F-11",
+    "F-12",
+    "F-17",
+    "F-19",
+    "F-24",
+    "F-26",
+    "F-28"
+   ],
+   "season": "S-01"
   },
   {
    "id": "c14v0",
@@ -537,7 +624,13 @@
      "contentNote": true,
      "code": "CV01",
      "channelUrl": "https://www.youtube.com/@ABCNews",
-     "loc": "UN01.CA01.TM01.CL08.WD01"
+     "loc": "UN01.CA01.TM01.CL08.WD01",
+     "feelings": [
+      "F-07",
+      "F-12",
+      "F-34"
+     ],
+     "step": "Which subject you once gave up on will you open up again?"
     },
     {
      "id": "equality",
@@ -570,7 +663,13 @@
      ],
      "code": "CV02",
      "channelUrl": "https://www.youtube.com/@HISTORY",
-     "loc": "UN01.CA01.TM01.CL08.WD02"
+     "loc": "UN01.CA01.TM01.CL08.WD02",
+     "feelings": [
+      "F-06",
+      "F-29",
+      "F-23"
+     ],
+     "step": "What quick judgment about someone will you choose to let go of?"
     },
     {
      "id": "forgiveness",
@@ -606,7 +705,13 @@
      "code": "CV03",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@BBCNews",
-     "loc": "UN01.CA01.TM01.CL08.WD03"
+     "loc": "UN01.CA01.TM01.CL08.WD03",
+     "feelings": [
+      "F-12",
+      "F-29",
+      "F-10"
+     ],
+     "step": "Who will you forgive today, even just a little?"
     },
     {
      "id": "gratitude",
@@ -655,7 +760,13 @@
       }
      ],
      "channelUrl": "https://www.youtube.com/@SmithsonianChannel",
-     "loc": "UN01.CA01.TM01.CL08.WD04"
+     "loc": "UN01.CA01.TM01.CL08.WD04",
+     "feelings": [
+      "F-07",
+      "F-16",
+      "F-10"
+     ],
+     "step": "Even on a hard day, what will you choose to feel lucky for?"
     },
     {
      "id": "kindness",
@@ -690,7 +801,13 @@
      ],
      "code": "CV05",
      "channelUrl": "https://www.youtube.com/@TheChaplinFilms",
-     "loc": "UN01.CA01.TM01.CL08.WD05"
+     "loc": "UN01.CA01.TM01.CL08.WD05",
+     "feelings": [
+      "F-06",
+      "F-16",
+      "F-35"
+     ],
+     "step": "What harsh thing you often say will you say more gently?"
     },
     {
      "id": "liberty",
@@ -729,7 +846,13 @@
      ],
      "code": "CV06",
      "channelUrl": "https://www.youtube.com/@TheHeritageFoundation",
-     "loc": "UN01.CA01.TM01.CL08.WD06"
+     "loc": "UN01.CA01.TM01.CL08.WD06",
+     "feelings": [
+      "F-09",
+      "F-28",
+      "F-36"
+     ],
+     "step": "What wall in your way will you take one brick out of today?"
     },
     {
      "id": "living",
@@ -765,7 +888,13 @@
      ],
      "code": "CV07",
      "channelUrl": "https://www.youtube.com/@cmu",
-     "loc": "UN01.CA01.TM01.CL08.WD07"
+     "loc": "UN01.CA01.TM01.CL08.WD07",
+     "feelings": [
+      "F-07",
+      "F-16",
+      "F-34"
+     ],
+     "step": "What will you do today that makes you feel truly alive?"
     },
     {
      "id": "quest",
@@ -802,7 +931,13 @@
      ],
      "code": "CV08",
      "channelUrl": "https://www.youtube.com/@aljazeeraenglish",
-     "loc": "UN01.CA01.TM01.CL08.WD08"
+     "loc": "UN01.CA01.TM01.CL08.WD08",
+     "feelings": [
+      "F-28",
+      "F-23",
+      "F-36"
+     ],
+     "step": "What step will you take today toward your one-year goal?"
     },
     {
      "id": "solidarity-cv",
@@ -840,7 +975,13 @@
      "code": "CV09",
      "cc": "burned",
      "channelUrl": "https://www.youtube.com/@NYTOpinion",
-     "loc": "UN01.CA01.TM01.CL08.WD09"
+     "loc": "UN01.CA01.TM01.CL08.WD09",
+     "feelings": [
+      "F-06",
+      "F-09",
+      "F-23"
+     ],
+     "step": "Who will you send a message of support to this week?"
     },
     {
      "id": "spirit",
@@ -876,7 +1017,13 @@
      ],
      "code": "CV10",
      "channelUrl": "https://www.youtube.com/@thevfoundation",
-     "loc": "UN01.CA01.TM01.CL08.WD10"
+     "loc": "UN01.CA01.TM01.CL08.WD10",
+     "feelings": [
+      "F-10",
+      "F-28",
+      "F-35"
+     ],
+     "step": "What will you do today to laugh, even if the day is heavy?"
     },
     {
      "id": "understanding",
@@ -910,7 +1057,13 @@
      "code": "CV11",
      "cc": "burned",
      "channelUrl": "https://www.youtube.com/@YuvalNoahHarari",
-     "loc": "UN01.CA01.TM01.CL08.WD11"
+     "loc": "UN01.CA01.TM01.CL08.WD11",
+     "feelings": [
+      "F-12",
+      "F-29",
+      "F-35"
+     ],
+     "step": "Whose puzzling choice will you find three possible reasons for?"
     },
     {
      "id": "youth",
@@ -949,7 +1102,13 @@
      ],
      "code": "CV12",
      "channelUrl": "https://www.youtube.com/@bbcideas",
-     "loc": "UN01.CA01.TM01.CL08.WD12"
+     "loc": "UN01.CA01.TM01.CL08.WD12",
+     "feelings": [
+      "F-09",
+      "F-34",
+      "F-36"
+     ],
+     "step": "Which one thing will you stop wasting today?"
     }
    ],
    "quote": {
@@ -963,7 +1122,22 @@
     "M 12.0,3.30 L 12.0,3.30 A 2.89,2.89 0.0 0,1 14.89,6.20 L 14.89,11.03 A 2.89,2.89 0.0 0,1 12.0,13.93 L 12.0,13.93 A 2.89,2.89 0.0 0,1 9.10,11.03 L 9.10,6.20 A 2.89,2.89 0.0 0,1 12.0,3.30",
     "M 5.23,11.03 A 6.76,6.76 0.0 0,0 18.76,11.03",
     "M 12.0,17.79 L 12.0,20.7"
-   ]
+   ],
+   "feelings": [
+    "F-06",
+    "F-07",
+    "F-09",
+    "F-10",
+    "F-12",
+    "F-16",
+    "F-23",
+    "F-28",
+    "F-29",
+    "F-34",
+    "F-35",
+    "F-36"
+   ],
+   "season": "S-01"
   },
   {
    "id": "c12v0",
@@ -1012,7 +1186,13 @@
      },
      "code": "EG01",
      "channelUrl": "https://www.youtube.com/@RealEngineering",
-     "loc": "UN01.CA01.TM01.CL06.WD01"
+     "loc": "UN01.CA01.TM01.CL06.WD01",
+     "feelings": [
+      "F-13",
+      "F-24",
+      "F-27"
+     ],
+     "step": "Which ordinary moment will you turn into something special today?"
     },
     {
      "id": "clarity",
@@ -1048,7 +1228,13 @@
      },
      "code": "EG02",
      "channelUrl": "https://www.youtube.com/@HISTORY",
-     "loc": "UN01.CA01.TM01.CL06.WD02"
+     "loc": "UN01.CA01.TM01.CL06.WD02",
+     "feelings": [
+      "F-01",
+      "F-27",
+      "F-35"
+     ],
+     "step": "What one muddled thing will you finally clear up?"
     },
     {
      "id": "connection",
@@ -1081,7 +1267,13 @@
      },
      "code": "EG03",
      "channelUrl": "https://www.youtube.com/@TEDEd",
-     "loc": "UN01.CA01.TM01.CL06.WD03"
+     "loc": "UN01.CA01.TM01.CL06.WD03",
+     "feelings": [
+      "F-14",
+      "F-17",
+      "F-24"
+     ],
+     "step": "Who will you reach out to today, just to connect?"
     },
     {
      "id": "direction",
@@ -1115,7 +1307,13 @@
      },
      "code": "EG04",
      "channelUrl": "https://www.youtube.com/@TED",
-     "loc": "UN01.CA01.TM01.CL06.WD04"
+     "loc": "UN01.CA01.TM01.CL06.WD04",
+     "feelings": [
+      "F-27",
+      "F-13",
+      "F-17"
+     ],
+     "step": "What will you say no to today to stay on course?"
     },
     {
      "id": "ease",
@@ -1151,7 +1349,13 @@
      },
      "code": "EG05",
      "channelUrl": "https://www.youtube.com/@HappyLearningENG",
-     "loc": "UN01.CA01.TM01.CL06.WD05"
+     "loc": "UN01.CA01.TM01.CL06.WD05",
+     "feelings": [
+      "F-12",
+      "F-08",
+      "F-35"
+     ],
+     "step": "What will you stop making harder than it needs to be?"
     },
     {
      "id": "healing",
@@ -1184,7 +1388,13 @@
      },
      "code": "EG06",
      "channelUrl": "https://www.youtube.com/@OpenLearn_OU",
-     "loc": "UN01.CA01.TM01.CL06.WD06"
+     "loc": "UN01.CA01.TM01.CL06.WD06",
+     "feelings": [
+      "F-01",
+      "F-30",
+      "F-14"
+     ],
+     "step": "What will you do this week to help your body or mind heal?"
     },
     {
      "id": "heritage",
@@ -1218,7 +1428,13 @@
      },
      "code": "EG07",
      "channelUrl": "https://www.youtube.com/@extrahistory",
-     "loc": "UN01.CA01.TM01.CL06.WD07"
+     "loc": "UN01.CA01.TM01.CL06.WD07",
+     "feelings": [
+      "F-08",
+      "F-07",
+      "F-35"
+     ],
+     "step": "What memory will you write down for someone to keep one day?"
     },
     {
      "id": "immortality",
@@ -1251,7 +1467,13 @@
      },
      "code": "EG08",
      "channelUrl": "https://www.youtube.com/@airandspace",
-     "loc": "UN01.CA01.TM01.CL06.WD08"
+     "loc": "UN01.CA01.TM01.CL06.WD08",
+     "feelings": [
+      "F-08",
+      "F-12",
+      "F-29"
+     ],
+     "step": "Which moment today is worth a photo, or a long, slow look?"
     },
     {
      "id": "knowledge",
@@ -1284,7 +1506,13 @@
      },
      "code": "EG09",
      "channelUrl": "https://www.youtube.com/@TEDEd",
-     "loc": "UN01.CA01.TM01.CL06.WD09"
+     "loc": "UN01.CA01.TM01.CL06.WD09",
+     "feelings": [
+      "F-29",
+      "F-12",
+      "F-13"
+     ],
+     "step": "What will you read this week that makes you a little wiser?"
     },
     {
      "id": "nourishment",
@@ -1318,7 +1546,13 @@
      },
      "code": "EG10",
      "channelUrl": "https://www.youtube.com/@TEDEd",
-     "loc": "UN01.CA01.TM01.CL06.WD10"
+     "loc": "UN01.CA01.TM01.CL06.WD10",
+     "feelings": [
+      "F-30",
+      "F-07",
+      "F-14"
+     ],
+     "step": "What healthy choice will you make for your body today?"
     },
     {
      "id": "protection",
@@ -1353,7 +1587,13 @@
      },
      "code": "EG11",
      "channelUrl": "https://www.youtube.com/@TEDEd",
-     "loc": "UN01.CA01.TM01.CL06.WD11"
+     "loc": "UN01.CA01.TM01.CL06.WD11",
+     "feelings": [
+      "F-01",
+      "F-07",
+      "F-30"
+     ],
+     "step": "What will you do now to prevent a small problem later?"
     },
     {
      "id": "wings",
@@ -1385,7 +1625,13 @@
      },
      "code": "EG12",
      "channelUrl": "https://www.youtube.com/@SabinCivil",
-     "loc": "UN01.CA01.TM01.CL06.WD12"
+     "loc": "UN01.CA01.TM01.CL06.WD12",
+     "feelings": [
+      "F-29",
+      "F-17",
+      "F-24"
+     ],
+     "step": "What 'impossible' idea of yours will you test today?"
     }
    ],
    "quote": {
@@ -1401,7 +1647,22 @@
     "M 12.0,6.57 L 12.0,19.87",
     "M 12.0,6.57 C 9.95,3.50 5.85,3.50 5.85,5.54 C 5.85,7.59 9.95,6.57 12.0,6.57",
     "M 12.0,6.57 C 14.04,3.50 18.14,3.50 18.14,5.54 C 18.14,7.59 14.04,6.57 12.0,6.57"
-   ]
+   ],
+   "feelings": [
+    "F-01",
+    "F-07",
+    "F-08",
+    "F-12",
+    "F-13",
+    "F-14",
+    "F-17",
+    "F-24",
+    "F-27",
+    "F-29",
+    "F-30",
+    "F-35"
+   ],
+   "season": "S-01"
   },
   {
    "id": "c13v0",
@@ -1446,7 +1707,13 @@
       "M12.5 10.48C12.5 10.48 9.43 8.59 9.43 6.34A1.71 1.71 0 0 1 12.5 5.25A1.71 1.71 0 0 1 15.56 6.34C15.56 8.59 12.5 10.48 12.5 10.48"
      ],
      "code": "AA01",
-     "loc": "UN01.CA01.TM01.CL11.WD01"
+     "loc": "UN01.CA01.TM01.CL11.WD01",
+     "feelings": [
+      "F-08",
+      "F-14",
+      "F-25"
+     ],
+     "step": "What have you been neglecting that you'll care for again?"
     },
     {
      "id": "duty",
@@ -1481,7 +1748,13 @@
       "M11.54 9.16L12.46 9.16M12 8.7L12 9.62M11.68 8.84L12.32 9.48M12.32 8.84L11.68 9.48"
      ],
      "code": "AA02",
-     "loc": "UN01.CA01.TM01.CL11.WD02"
+     "loc": "UN01.CA01.TM01.CL11.WD02",
+     "feelings": [
+      "F-34",
+      "F-14",
+      "F-36"
+     ],
+     "step": "What promise to yourself will you keep today?"
     },
     {
      "id": "integrity",
@@ -1517,7 +1790,13 @@
       "M7.97 18.87L16.03 18.87L16.95 20.7L7.05 20.7L7.97 18.87"
      ],
      "code": "AA03",
-     "loc": "UN01.CA01.TM01.CL11.WD03"
+     "loc": "UN01.CA01.TM01.CL11.WD03",
+     "feelings": [
+      "F-31",
+      "F-08",
+      "F-36"
+     ],
+     "step": "What corner will you refuse to cut, even if no one would know?"
     },
     {
      "id": "language",
@@ -1553,7 +1832,13 @@
       "M3.3 9.81A8.9 8.9 0 0 1 4.99 6.18M20.7 9.81A8.9 8.9 0 0 0 19.01 6.18"
      ],
      "code": "AA04",
-     "loc": "UN01.CA01.TM01.CL11.WD04"
+     "loc": "UN01.CA01.TM01.CL11.WD04",
+     "feelings": [
+      "F-05",
+      "F-25",
+      "F-06"
+     ],
+     "step": "What will you learn to say in another language this week?"
     },
     {
      "id": "lifeline",
@@ -1591,7 +1876,13 @@
       "M5.62 7.87L5.63 7.87"
      ],
      "code": "AA05",
-     "loc": "UN01.CA01.TM01.CL11.WD05"
+     "loc": "UN01.CA01.TM01.CL11.WD05",
+     "feelings": [
+      "F-04",
+      "F-03",
+      "F-31"
+     ],
+     "step": "Who will you offer a hand to this week, even just by phone?"
     },
     {
      "id": "presence",
@@ -1626,7 +1917,13 @@
       "M3.93 9.83A8.7 8.7 0 0 1 3.93 3.31M20.07 9.83A8.7 8.7 0 0 0 20.07 3.31"
      ],
      "code": "AA06",
-     "loc": "UN01.CA01.TM01.CL11.WD06"
+     "loc": "UN01.CA01.TM01.CL11.WD06",
+     "feelings": [
+      "F-08",
+      "F-14",
+      "F-34"
+     ],
+     "step": "What will you put your phone down for, to give it full attention?"
     },
     {
      "id": "reach",
@@ -1661,7 +1958,13 @@
       "M12 4.5L12 3.3M17.31 6.69L18.16 5.84M19.5 12L20.7 12M17.31 17.31L18.16 18.16M12 19.5L12 20.7M6.69 17.31L5.84 18.16M4.5 12L3.3 12M6.69 6.69L5.84 5.84"
      ],
      "code": "AA07",
-     "loc": "UN01.CA01.TM01.CL11.WD07"
+     "loc": "UN01.CA01.TM01.CL11.WD07",
+     "feelings": [
+      "F-03",
+      "F-31",
+      "F-34"
+     ],
+     "step": "What will you do for someone today to lift your own spirits?"
     },
     {
      "id": "rescue",
@@ -1695,7 +1998,13 @@
       "M16.29 14.78L19.31 16.74M14.79 16.28L16.75 19.3M9.23 16.28L7.26 19.3M7.73 14.78L4.7 16.74M7.73 9.22L4.7 7.26M9.23 7.72L7.26 4.7M14.79 7.72L16.75 4.7M16.29 9.22L19.31 7.26"
      ],
      "code": "AA08",
-     "loc": "UN01.CA01.TM01.CL11.WD08"
+     "loc": "UN01.CA01.TM01.CL11.WD08",
+     "feelings": [
+      "F-03",
+      "F-01",
+      "F-30"
+     ],
+     "step": "Who has seemed down lately that you'll check on?"
     },
     {
      "id": "shelter",
@@ -1729,7 +2038,13 @@
       "M7.6 20.24L7.6 19.51A4.4 4.4 0 0 1 16.4 19.51L16.4 20.24"
      ],
      "code": "AA09",
-     "loc": "UN01.CA01.TM01.CL11.WD09"
+     "loc": "UN01.CA01.TM01.CL11.WD09",
+     "feelings": [
+      "F-04",
+      "F-06",
+      "F-30"
+     ],
+     "step": "What old coat or blanket will you set aside to give away?"
     },
     {
      "id": "synergy",
@@ -1765,7 +2080,13 @@
       "M17.2 9.4C17.63 9.06 18.14 8.89 18.74 8.89C19.76 8.89 20.53 9.57 20.53 10.42C20.53 11.28 19.76 11.87 18.74 11.87L18.4 11.87L18.74 11.87C19.85 11.87 20.7 12.55 20.7 13.49C20.7 14.43 19.85 15.11 18.74 15.11C18.06 15.11 17.46 14.86 17.03 14.43"
      ],
      "code": "AA10",
-     "loc": "UN01.CA01.TM01.CL11.WD10"
+     "loc": "UN01.CA01.TM01.CL11.WD10",
+     "feelings": [
+      "F-01",
+      "F-06",
+      "F-30"
+     ],
+     "step": "What two habits will you pair so one helps the other?"
     },
     {
      "id": "teamwork",
@@ -1801,7 +2122,13 @@
       "M9.6 10.34L12.44 18.3M16.23 10.34L19.07 18.3"
      ],
      "code": "AA11",
-     "loc": "UN01.CA01.TM01.CL11.WD11"
+     "loc": "UN01.CA01.TM01.CL11.WD11",
+     "feelings": [
+      "F-01",
+      "F-05",
+      "F-36"
+     ],
+     "step": "What will you do to help someone close to you score a win?"
     },
     {
      "id": "tenderness",
@@ -1839,7 +2166,13 @@
       "M8 12.1C6.1 12.29 5.12 14.71 7.01 14.33M16 12.1C17.9 12.29 18.88 14.71 16.99 14.33"
      ],
      "code": "AA12",
-     "loc": "UN01.CA01.TM01.CL11.WD12"
+     "loc": "UN01.CA01.TM01.CL11.WD12",
+     "feelings": [
+      "F-04",
+      "F-05",
+      "F-25"
+     ],
+     "step": "What soft feeling will you stop hiding as if it were weak?"
     }
    ],
    "loc": "UN01.CA01.TM01.CL11",
@@ -1862,7 +2195,22 @@
     "M 19.05,4.28 L 11.67,4.28 C 10.44,4.28 9.46,4.69 8.71,5.42 L 5.11,9.02 A 1.23,1.23 0.0 0,0 6.84,10.75 L 9.62,8.13",
     "M 19.05,9.20 L 16.18,9.20 L 14.54,10.18 L 11.10,10.18 A 1.23,1.23 0.0 0,1 11.10,7.72 L 13.72,7.72"
    ],
-   "code": "ZZ"
+   "code": "ZZ",
+   "feelings": [
+    "F-01",
+    "F-03",
+    "F-04",
+    "F-05",
+    "F-06",
+    "F-08",
+    "F-14",
+    "F-25",
+    "F-30",
+    "F-31",
+    "F-34",
+    "F-36"
+   ],
+   "season": "S-01"
   },
   {
    "id": "human-greatness",
@@ -1903,7 +2251,17 @@
      "code": "HG01",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@LiveAid",
-     "loc": "UN01.CA01.TM01.CL01.WD01"
+     "loc": "UN01.CA01.TM01.CL01.WD01",
+     "introAudio": {
+      "url": "https://piuli.app/voices/human-greatness/authenticity.v1.m4a",
+      "seconds": 15.7
+     },
+     "feelings": [
+      "F-12",
+      "F-28",
+      "F-27"
+     ],
+     "step": "What part of the real you will you show a bit more today?"
     },
     {
      "id": "change",
@@ -1936,7 +2294,17 @@
      "live": true,
      "code": "HG02",
      "channelUrl": "https://www.youtube.com/@britishpathe",
-     "loc": "UN01.CA01.TM01.CL01.WD02"
+     "loc": "UN01.CA01.TM01.CL01.WD02",
+     "introAudio": {
+      "url": "https://piuli.app/voices/human-greatness/change.v1.m4a",
+      "seconds": 14.9
+     },
+     "feelings": [
+      "F-12",
+      "F-34",
+      "F-36"
+     ],
+     "step": "What small change in yourself will you begin with today?"
     },
     {
      "id": "courage",
@@ -1964,7 +2332,17 @@
      "code": "HG03",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@NelsonMandelaFoundation",
-     "loc": "UN01.CA01.TM01.CL01.WD03"
+     "loc": "UN01.CA01.TM01.CL01.WD03",
+     "introAudio": {
+      "url": "https://piuli.app/voices/human-greatness/courage.v1.m4a",
+      "seconds": 16.7
+     },
+     "feelings": [
+      "F-03",
+      "F-35",
+      "F-36"
+     ],
+     "step": "What small fear will you face instead of avoiding it?"
     },
     {
      "id": "creativity",
@@ -1994,7 +2372,17 @@
      "code": "HG04",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@SpaceX",
-     "loc": "UN01.CA01.TM01.CL01.WD04"
+     "loc": "UN01.CA01.TM01.CL01.WD04",
+     "introAudio": {
+      "url": "https://piuli.app/voices/human-greatness/creativity.v1.m4a",
+      "seconds": 16.0
+     },
+     "feelings": [
+      "F-03",
+      "F-27",
+      "F-24"
+     ],
+     "step": "What will you make today, even if it turns out imperfect?"
     },
     {
      "id": "curiosity",
@@ -2022,7 +2410,17 @@
      "live": true,
      "code": "HG05",
      "channelUrl": "https://www.youtube.com/@ABCNewsIndepth",
-     "loc": "UN01.CA01.TM01.CL01.WD05"
+     "loc": "UN01.CA01.TM01.CL01.WD05",
+     "introAudio": {
+      "url": "https://piuli.app/voices/human-greatness/curiosity.v1.m4a",
+      "seconds": 13.9
+     },
+     "feelings": [
+      "F-08",
+      "F-13",
+      "F-34"
+     ],
+     "step": "What will you watch closely today and jot down in a note?"
     },
     {
      "id": "dignity",
@@ -2050,7 +2448,17 @@
      "live": true,
      "code": "HG06",
      "channelUrl": "https://www.youtube.com/@BBCNews",
-     "loc": "UN01.CA01.TM01.CL01.WD06"
+     "loc": "UN01.CA01.TM01.CL01.WD06",
+     "introAudio": {
+      "url": "https://piuli.app/voices/human-greatness/dignity.v1.m4a",
+      "seconds": 15.5
+     },
+     "feelings": [
+      "F-03",
+      "F-28",
+      "F-36"
+     ],
+     "step": "What will you stop giving in to, calmly and firmly?"
     },
     {
      "id": "discovery",
@@ -2078,7 +2486,17 @@
      "live": true,
      "code": "HG07",
      "channelUrl": "https://www.youtube.com/@TEDEd",
-     "loc": "UN01.CA01.TM01.CL01.WD07"
+     "loc": "UN01.CA01.TM01.CL01.WD07",
+     "introAudio": {
+      "url": "https://piuli.app/voices/human-greatness/discovery.v1.m4a",
+      "seconds": 13.3
+     },
+     "feelings": [
+      "F-13",
+      "F-02",
+      "F-24"
+     ],
+     "step": "What have you always wondered about that you'll look into?"
     },
     {
      "id": "hope",
@@ -2107,7 +2525,17 @@
      "live": true,
      "code": "HG08",
      "channelUrl": "https://www.youtube.com/@theterryfoxfoundation",
-     "loc": "UN01.CA01.TM01.CL01.WD08"
+     "loc": "UN01.CA01.TM01.CL01.WD08",
+     "introAudio": {
+      "url": "https://piuli.app/voices/human-greatness/hope.v1.m4a",
+      "seconds": 15.4
+     },
+     "feelings": [
+      "F-01",
+      "F-24",
+      "F-02"
+     ],
+     "step": "What will you work toward today, believing it's possible?"
     },
     {
      "id": "love",
@@ -2129,12 +2557,29 @@
      },
      "clue": "India's slums",
      "glyph": [
-      "M12 8.63C10.49 4.74 7.02 3.44 4.86 4.95C2.7 6.47 2.7 10.58 5.4 13.5L12 19.66L18.6 13.5C21.3 10.58 21.3 6.47 19.14 4.95C16.98 3.44 13.51 4.74 12 8.63"
+      "M6.8 7.8c0 3.4 2.2 5.8 5.2 5.8s5.2-2.4 5.2-5.8",
+      "M6.8 7.8c.3-.3.6-.5 1-.6",
+      "M17.2 7.8c-.6-.6-1.2-1.1-1.9-1.3",
+      "M8.8 8.2c-.3-2.7 1.6-4.6 3.9-4.6 1.8 0 3 1.4 2.6 2.9-.4 1.4-2 2-3.1 1.3-.8-.5-.9-1.5-.2-2",
+      "M8.80 8.20 L9.05 8.64 L9.35 9.04 L9.71 9.41 L10.11 9.72 L10.56 9.99 L11.03 10.19 L11.54 10.33 L12.05 10.40 L12.58 10.40 L13.10 10.34 L13.61 10.20 L14.11 10.00",
+      "M12 13.6v7.6",
+      "M12 18.4c1.3-1.9 3.3-2.6 5.2-2.2-.5 1.9-2.6 2.8-5.2 2.2z",
+      "M12 17.4l-1.6-1"
      ],
      "live": true,
      "code": "HG09",
      "channelUrl": "https://www.youtube.com/@60MinutesAU",
-     "loc": "UN01.CA01.TM01.CL01.WD09"
+     "loc": "UN01.CA01.TM01.CL01.WD09",
+     "introAudio": {
+      "url": "https://piuli.app/voices/human-greatness/love.v1.m4a",
+      "seconds": 13.4
+     },
+     "feelings": [
+      "F-08",
+      "F-34",
+      "F-35"
+     ],
+     "step": "What small thing will you do for someone with great love?"
     },
     {
      "id": "mastery",
@@ -2161,7 +2606,17 @@
      "live": true,
      "code": "HG10",
      "channelUrl": "https://www.youtube.com/@Nbclearn",
-     "loc": "UN01.CA01.TM01.CL01.WD10"
+     "loc": "UN01.CA01.TM01.CL01.WD10",
+     "introAudio": {
+      "url": "https://piuli.app/voices/human-greatness/mastery.v1.m4a",
+      "seconds": 15.1
+     },
+     "feelings": [
+      "F-12",
+      "F-13",
+      "F-27"
+     ],
+     "step": "Which skill will you practice for ten minutes today?"
     },
     {
      "id": "perseverance",
@@ -2188,7 +2643,17 @@
      "live": true,
      "code": "HG11",
      "channelUrl": "https://www.youtube.com/@visionvideo",
-     "loc": "UN01.CA01.TM01.CL01.WD11"
+     "loc": "UN01.CA01.TM01.CL01.WD11",
+     "introAudio": {
+      "url": "https://piuli.app/voices/human-greatness/perseverance.v1.m4a",
+      "seconds": 11.2
+     },
+     "feelings": [
+      "F-01",
+      "F-28",
+      "F-02"
+     ],
+     "step": "What will you try again today, all by yourself?"
     },
     {
      "id": "purpose",
@@ -2217,7 +2682,17 @@
      "live": true,
      "code": "HG12",
      "channelUrl": "https://www.youtube.com/@stanford",
-     "loc": "UN01.CA01.TM01.CL01.WD12"
+     "loc": "UN01.CA01.TM01.CL01.WD12",
+     "introAudio": {
+      "url": "https://piuli.app/voices/human-greatness/purpose.v1.m4a",
+      "seconds": 12.2
+     },
+     "feelings": [
+      "F-01",
+      "F-08",
+      "F-35"
+     ],
+     "step": "Which step will you take today simply because it feels right?"
     }
    ],
    "quote": {
@@ -2229,7 +2704,26 @@
    "loc": "UN01.CA01.TM01.CL01",
    "glyph": [
     "M 12.0,3.70 L 14.63,9.36 L 20.7,10.07 L 16.14,14.22 L 17.36,20.29 L 12.0,17.36 L 6.63,20.29 L 7.85,14.22 L 3.30,10.07 L 9.36,9.36 L 12.0,3.70"
-   ]
+   ],
+   "introAudio": {
+    "url": "https://piuli.app/voices/human-greatness/welcome.v1.m4a",
+    "seconds": 36.1
+   },
+   "feelings": [
+    "F-01",
+    "F-02",
+    "F-03",
+    "F-08",
+    "F-12",
+    "F-13",
+    "F-24",
+    "F-27",
+    "F-28",
+    "F-34",
+    "F-35",
+    "F-36"
+   ],
+   "season": "S-01"
   },
   {
    "id": "c15v0",
@@ -2270,7 +2764,13 @@
      ],
      "code": "IW01",
      "channelUrl": "https://www.youtube.com/@OWN",
-     "loc": "UN01.CA01.TM01.CL10.WD01"
+     "loc": "UN01.CA01.TM01.CL10.WD01",
+     "feelings": [
+      "F-20",
+      "F-29",
+      "F-35"
+     ],
+     "step": "When will you pause today and notice what you're feeling?"
     },
     {
      "id": "dying",
@@ -2304,7 +2804,13 @@
      ],
      "code": "IW02",
      "channelUrl": "https://www.youtube.com/@JohnCahillChapel",
-     "loc": "UN01.CA01.TM01.CL10.WD02"
+     "loc": "UN01.CA01.TM01.CL10.WD02",
+     "feelings": [
+      "F-16",
+      "F-10",
+      "F-11"
+     ],
+     "step": "Which thing you used to love will you do again today?"
     },
     {
      "id": "empathy",
@@ -2341,7 +2847,13 @@
      ],
      "code": "IW03",
      "channelUrl": "https://www.youtube.com/@theroyalsocietyofarts",
-     "loc": "UN01.CA01.TM01.CL10.WD03"
+     "loc": "UN01.CA01.TM01.CL10.WD03",
+     "feelings": [
+      "F-10",
+      "F-14",
+      "F-25"
+     ],
+     "step": "Who annoys you that you'll choose to see with kinder eyes?"
     },
     {
      "id": "energy",
@@ -2376,7 +2888,13 @@
      ],
      "code": "IW04",
      "channelUrl": "https://www.youtube.com/@LondonRealTV",
-     "loc": "UN01.CA01.TM01.CL10.WD04"
+     "loc": "UN01.CA01.TM01.CL10.WD04",
+     "feelings": [
+      "F-32",
+      "F-19",
+      "F-16"
+     ],
+     "step": "Where will you put your best energy today?"
     },
     {
      "id": "grace",
@@ -2412,7 +2930,13 @@
      ],
      "code": "IW05",
      "channelUrl": "https://www.youtube.com/@BabaRamDassChannel",
-     "loc": "UN01.CA01.TM01.CL10.WD05"
+     "loc": "UN01.CA01.TM01.CL10.WD05",
+     "feelings": [
+      "F-10",
+      "F-29",
+      "F-35"
+     ],
+     "step": "What hard thing will you choose to be gentle with yourself about?"
     },
     {
      "id": "happiness",
@@ -2447,7 +2971,13 @@
      ],
      "code": "IW06",
      "channelUrl": "https://www.youtube.com/@studybuddhism",
-     "loc": "UN01.CA01.TM01.CL10.WD06"
+     "loc": "UN01.CA01.TM01.CL10.WD06",
+     "feelings": [
+      "F-33",
+      "F-15",
+      "F-20"
+     ],
+     "step": "What simple thing will you fully enjoy today?"
     },
     {
      "id": "listen",
@@ -2481,7 +3011,13 @@
      ],
      "code": "IW07",
      "channelUrl": "https://www.youtube.com/@OWN",
-     "loc": "UN01.CA01.TM01.CL10.WD07"
+     "loc": "UN01.CA01.TM01.CL10.WD07",
+     "feelings": [
+      "F-33",
+      "F-14",
+      "F-25"
+     ],
+     "step": "What is your body telling you that you'll finally listen to?"
     },
     {
      "id": "mindfulness",
@@ -2517,7 +3053,13 @@
      ],
      "code": "IW08",
      "channelUrl": "https://www.youtube.com/@masterclass",
-     "loc": "UN01.CA01.TM01.CL10.WD08"
+     "loc": "UN01.CA01.TM01.CL10.WD08",
+     "feelings": [
+      "F-15",
+      "F-33",
+      "F-19"
+     ],
+     "step": "What will you choose to give less attention to today?"
     },
     {
      "id": "now",
@@ -2550,7 +3092,13 @@
      ],
      "code": "IW09",
      "channelUrl": "https://www.youtube.com/@HubermanLabClips",
-     "loc": "UN01.CA01.TM01.CL10.WD09"
+     "loc": "UN01.CA01.TM01.CL10.WD09",
+     "feelings": [
+      "F-15",
+      "F-19",
+      "F-20"
+     ],
+     "step": "Right now, in the next five minutes, what will you do?"
     },
     {
      "id": "own-path",
@@ -2583,7 +3131,13 @@
      ],
      "code": "IW10",
      "channelUrl": "https://www.youtube.com/@CrazywiseFilm",
-     "loc": "UN01.CA01.TM01.CL10.WD10"
+     "loc": "UN01.CA01.TM01.CL10.WD10",
+     "feelings": [
+      "F-11",
+      "F-16",
+      "F-35"
+     ],
+     "step": "What will you do today for you, not to please others?"
     },
     {
      "id": "rainbow",
@@ -2620,7 +3174,13 @@
      ],
      "code": "IW11",
      "channelUrl": "https://www.youtube.com/@OWN",
-     "loc": "UN01.CA01.TM01.CL10.WD11"
+     "loc": "UN01.CA01.TM01.CL10.WD11",
+     "feelings": [
+      "F-32",
+      "F-14",
+      "F-25"
+     ],
+     "step": "Whose cloudy day will you brighten with a kind word?"
     },
     {
      "id": "waking-up",
@@ -2656,7 +3216,13 @@
      ],
      "code": "IW12",
      "channelUrl": "https://www.youtube.com/@tradgedyandhope",
-     "loc": "UN01.CA01.TM01.CL10.WD12"
+     "loc": "UN01.CA01.TM01.CL10.WD12",
+     "feelings": [
+      "F-11",
+      "F-32",
+      "F-29"
+     ],
+     "step": "Which autopilot habit will you catch yourself doing?"
     }
    ],
    "tagline": "Twelve ideas to explore who we are",
@@ -2674,7 +3240,22 @@
     "M 20.7,13.27 A 8.75,8.75 0.0 1,1 10.72,3.30 A 7.05,7.05 0.0 0,0 20.7,13.27"
    ],
    "code": "IW",
-   "loc": "UN01.CA01.TM01.CL10"
+   "loc": "UN01.CA01.TM01.CL10",
+   "feelings": [
+    "F-10",
+    "F-11",
+    "F-14",
+    "F-15",
+    "F-16",
+    "F-19",
+    "F-20",
+    "F-25",
+    "F-29",
+    "F-32",
+    "F-33",
+    "F-35"
+   ],
+   "season": "S-01"
   },
   {
    "id": "c16v0",
@@ -2716,7 +3297,13 @@
      ],
      "code": "MS01",
      "channelUrl": "https://www.youtube.com/@yecto",
-     "loc": "UN01.CA01.TM01.CL09.WD01"
+     "loc": "UN01.CA01.TM01.CL09.WD01",
+     "feelings": [
+      "F-29",
+      "F-34",
+      "F-35"
+     ],
+     "step": "What will you do today that aims higher than before?"
     },
     {
      "id": "enough",
@@ -2749,7 +3336,13 @@
      ],
      "code": "MS02",
      "channelUrl": "https://www.youtube.com/@JimRohnReal",
-     "loc": "UN01.CA01.TM01.CL09.WD02"
+     "loc": "UN01.CA01.TM01.CL09.WD02",
+     "feelings": [
+      "F-04",
+      "F-09",
+      "F-11"
+     ],
+     "step": "What are you sick and tired of that you'll begin to change?"
     },
     {
      "id": "fall-forward",
@@ -2787,7 +3380,13 @@
      ],
      "code": "MS03",
      "channelUrl": "https://www.youtube.com/@Vidbi",
-     "loc": "UN01.CA01.TM01.CL09.WD03"
+     "loc": "UN01.CA01.TM01.CL09.WD03",
+     "feelings": [
+      "F-02",
+      "F-11",
+      "F-28"
+     ],
+     "step": "What recent mistake will you write one lesson from?"
     },
     {
      "id": "influence",
@@ -2821,7 +3420,13 @@
      ],
      "code": "MS04",
      "channelUrl": "https://www.youtube.com/@SCVHA",
-     "loc": "UN01.CA01.TM01.CL09.WD04"
+     "loc": "UN01.CA01.TM01.CL09.WD04",
+     "feelings": [
+      "F-09",
+      "F-22",
+      "F-34"
+     ],
+     "step": "What spot will you leave a little better than you found it?"
     },
     {
      "id": "little-things",
@@ -2861,7 +3466,13 @@
      ],
      "code": "MS05",
      "channelUrl": "https://www.youtube.com/@natewyliestudios",
-     "loc": "UN01.CA01.TM01.CL09.WD05"
+     "loc": "UN01.CA01.TM01.CL09.WD05",
+     "feelings": [
+      "F-04",
+      "F-19",
+      "F-18"
+     ],
+     "step": "Which little thing, like making your bed, will you do first today?"
     },
     {
      "id": "no-regrets",
@@ -2895,7 +3506,13 @@
      ],
      "code": "MS06",
      "channelUrl": "https://www.youtube.com/@mickythompson",
-     "loc": "UN01.CA01.TM01.CL09.WD06"
+     "loc": "UN01.CA01.TM01.CL09.WD06",
+     "feelings": [
+      "F-16",
+      "F-22",
+      "F-35"
+     ],
+     "step": "What will you start today that you'd regret never trying?"
     },
     {
      "id": "not-yet",
@@ -2928,7 +3545,13 @@
      ],
      "code": "MS07",
      "channelUrl": "https://www.youtube.com/@TED",
-     "loc": "UN01.CA01.TM01.CL09.WD07"
+     "loc": "UN01.CA01.TM01.CL09.WD07",
+     "feelings": [
+      "F-11",
+      "F-28",
+      "F-29"
+     ],
+     "step": "What 'I can't' will you change to 'I can't yet'?"
     },
     {
      "id": "paradox",
@@ -2964,7 +3587,13 @@
      ],
      "code": "MS08",
      "channelUrl": "https://www.youtube.com/@FightMediocrity",
-     "loc": "UN01.CA01.TM01.CL09.WD08"
+     "loc": "UN01.CA01.TM01.CL09.WD08",
+     "feelings": [
+      "F-18",
+      "F-19",
+      "F-28"
+     ],
+     "step": "Which tiny step, easy to skip, will you take anyway today?"
     },
     {
      "id": "question",
@@ -2998,7 +3627,13 @@
      ],
      "code": "MS09",
      "channelUrl": "https://www.youtube.com/@SimonSinek",
-     "loc": "UN01.CA01.TM01.CL09.WD09"
+     "loc": "UN01.CA01.TM01.CL09.WD09",
+     "feelings": [
+      "F-16",
+      "F-29",
+      "F-35"
+     ],
+     "step": "What will you ask 'why' about instead of just accepting?"
     },
     {
      "id": "stamina",
@@ -3032,7 +3667,13 @@
      ],
      "code": "MS10",
      "channelUrl": "https://www.youtube.com/@TED",
-     "loc": "UN01.CA01.TM01.CL09.WD10"
+     "loc": "UN01.CA01.TM01.CL09.WD10",
+     "feelings": [
+      "F-02",
+      "F-04",
+      "F-18"
+     ],
+     "step": "Once the fun wears off, what will you stick with today?"
     },
     {
      "id": "talent",
@@ -3066,7 +3707,13 @@
      ],
      "code": "MS11",
      "channelUrl": "https://www.youtube.com/@TED",
-     "loc": "UN01.CA01.TM01.CL09.WD11"
+     "loc": "UN01.CA01.TM01.CL09.WD11",
+     "feelings": [
+      "F-16",
+      "F-22",
+      "F-34"
+     ],
+     "step": "What do you love and do well that you'll use today?"
     },
     {
      "id": "today",
@@ -3102,7 +3749,13 @@
      ],
      "code": "MS12",
      "channelUrl": "https://www.youtube.com/@TED",
-     "loc": "UN01.CA01.TM01.CL09.WD12"
+     "loc": "UN01.CA01.TM01.CL09.WD12",
+     "feelings": [
+      "F-02",
+      "F-09",
+      "F-19"
+     ],
+     "step": "What have you been putting off that you'll do today?"
     }
    ],
    "tagline": "Twelve ideas to change how we act",
@@ -3122,7 +3775,22 @@
     "M 3.30,16.64 L 3.30,16.64 M 4.86,18.21 L 4.87,18.21 M 6.43,19.77 L 6.43,19.77 M 4.86,15.08 L 4.87,15.08 M 6.43,13.51 L 6.43,13.51 M 7.25,16.64 L 7.26,16.64 M 9.74,16.64 L 9.75,16.64 M 12.23,16.64 L 12.23,16.64 M 14.71,16.64 L 14.72,16.64"
    ],
    "code": "MS",
-   "loc": "UN01.CA01.TM01.CL09"
+   "loc": "UN01.CA01.TM01.CL09",
+   "feelings": [
+    "F-02",
+    "F-04",
+    "F-09",
+    "F-11",
+    "F-16",
+    "F-18",
+    "F-19",
+    "F-22",
+    "F-28",
+    "F-29",
+    "F-34",
+    "F-35"
+   ],
+   "season": "S-01"
   },
   {
    "id": "more-than-gold",
@@ -3160,7 +3828,17 @@
      "live": true,
      "code": "MG01",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL02.WD01"
+     "loc": "UN01.CA01.TM01.CL02.WD01",
+     "introAudio": {
+      "url": "https://piuli.app/voices/more-than-gold/belonging.v1.m4a",
+      "seconds": 10.7
+     },
+     "feelings": [
+      "F-06",
+      "F-29",
+      "F-26"
+     ],
+     "step": "What label will you stop letting define who you are?"
     },
     {
      "id": "daring",
@@ -3188,7 +3866,17 @@
      "live": true,
      "code": "MG02",
      "channelUrl": "https://www.youtube.com/@CBC",
-     "loc": "UN01.CA01.TM01.CL02.WD02"
+     "loc": "UN01.CA01.TM01.CL02.WD02",
+     "introAudio": {
+      "url": "https://piuli.app/voices/more-than-gold/daring.v1.m4a",
+      "seconds": 9.5
+     },
+     "feelings": [
+      "F-05",
+      "F-17",
+      "F-26"
+     ],
+     "step": "Which unlikely thing will you dare to do today?"
     },
     {
      "id": "fair-play",
@@ -3221,7 +3909,17 @@
      "code": "MG03",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL02.WD03"
+     "loc": "UN01.CA01.TM01.CL02.WD03",
+     "introAudio": {
+      "url": "https://piuli.app/voices/more-than-gold/fair-play.v1.m4a",
+      "seconds": 9.8
+     },
+     "feelings": [
+      "F-08",
+      "F-31",
+      "F-23"
+     ],
+     "step": "Whose success will you be glad for, even if you wanted it too?"
     },
     {
      "id": "family",
@@ -3255,7 +3953,17 @@
      "code": "MG04",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL02.WD04"
+     "loc": "UN01.CA01.TM01.CL02.WD04",
+     "introAudio": {
+      "url": "https://piuli.app/voices/more-than-gold/family.v1.m4a",
+      "seconds": 11.7
+     },
+     "feelings": [
+      "F-04",
+      "F-06",
+      "F-10"
+     ],
+     "step": "Who close to you will you remind that they're not alone?"
     },
     {
      "id": "grit",
@@ -3284,7 +3992,17 @@
      "live": true,
      "code": "MG05",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL02.WD05"
+     "loc": "UN01.CA01.TM01.CL02.WD05",
+     "introAudio": {
+      "url": "https://piuli.app/voices/more-than-gold/grit.v1.m4a",
+      "seconds": 12.1
+     },
+     "feelings": [
+      "F-03",
+      "F-04",
+      "F-26"
+     ],
+     "step": "Which unfinished thing will you finish today?"
     },
     {
      "id": "humanity",
@@ -3315,7 +4033,17 @@
      "live": true,
      "code": "MG06",
      "channelUrl": "https://www.youtube.com/@HISTORY",
-     "loc": "UN01.CA01.TM01.CL02.WD06"
+     "loc": "UN01.CA01.TM01.CL02.WD06",
+     "introAudio": {
+      "url": "https://piuli.app/voices/more-than-gold/humanity.v1.m4a",
+      "seconds": 12.9
+     },
+     "feelings": [
+      "F-08",
+      "F-23",
+      "F-16"
+     ],
+     "step": "Who do you compete with that you'll choose to see as a friend?"
     },
     {
      "id": "opportunity",
@@ -3346,7 +4074,17 @@
      "live": true,
      "code": "MG07",
      "channelUrl": "https://www.youtube.com/@paralympics",
-     "loc": "UN01.CA01.TM01.CL02.WD07"
+     "loc": "UN01.CA01.TM01.CL02.WD07",
+     "introAudio": {
+      "url": "https://piuli.app/voices/more-than-gold/opportunity.v1.m4a",
+      "seconds": 13.0
+     },
+     "feelings": [
+      "F-10",
+      "F-29",
+      "F-16"
+     ],
+     "step": "What recent setback will you choose to see as a new chance?"
     },
     {
      "id": "possibility",
@@ -3377,7 +4115,17 @@
      "live": true,
      "code": "MG08",
      "channelUrl": "https://www.youtube.com/@paralympics",
-     "loc": "UN01.CA01.TM01.CL02.WD08"
+     "loc": "UN01.CA01.TM01.CL02.WD08",
+     "introAudio": {
+      "url": "https://piuli.app/voices/more-than-gold/possibility.v1.m4a",
+      "seconds": 10.6
+     },
+     "feelings": [
+      "F-05",
+      "F-17",
+      "F-29"
+     ],
+     "step": "What will you do differently today?"
     },
     {
      "id": "resilience",
@@ -3406,7 +4154,17 @@
      "live": true,
      "code": "MG09",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL02.WD09"
+     "loc": "UN01.CA01.TM01.CL02.WD09",
+     "introAudio": {
+      "url": "https://piuli.app/voices/more-than-gold/resilience.v1.m4a",
+      "seconds": 11.4
+     },
+     "feelings": [
+      "F-03",
+      "F-04",
+      "F-10"
+     ],
+     "step": "Which hard thing will you face today, one small step at a time?"
     },
     {
      "id": "sharing",
@@ -3436,7 +4194,17 @@
      "code": "MG10",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@Olympics",
-     "loc": "UN01.CA01.TM01.CL02.WD10"
+     "loc": "UN01.CA01.TM01.CL02.WD10",
+     "introAudio": {
+      "url": "https://piuli.app/voices/more-than-gold/sharing.v1.m4a",
+      "seconds": 14.8
+     },
+     "feelings": [
+      "F-05",
+      "F-31",
+      "F-23"
+     ],
+     "step": "What will you share instead of keeping it all to yourself?"
     },
     {
      "id": "trust",
@@ -3466,7 +4234,17 @@
      "live": true,
      "code": "MG11",
      "channelUrl": "https://www.youtube.com/@RioOlympics-mc6cf",
-     "loc": "UN01.CA01.TM01.CL02.WD11"
+     "loc": "UN01.CA01.TM01.CL02.WD11",
+     "introAudio": {
+      "url": "https://piuli.app/voices/more-than-gold/trust.v1.m4a",
+      "seconds": 12.6
+     },
+     "feelings": [
+      "F-03",
+      "F-06",
+      "F-31"
+     ],
+     "step": "Who will you give the benefit of the doubt to this week?"
     },
     {
      "id": "vision",
@@ -3496,7 +4274,17 @@
      "code": "MG12",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@sothebys",
-     "loc": "UN01.CA01.TM01.CL02.WD12"
+     "loc": "UN01.CA01.TM01.CL02.WD12",
+     "introAudio": {
+      "url": "https://piuli.app/voices/more-than-gold/vision.v1.m4a",
+      "seconds": 11.8
+     },
+     "feelings": [
+      "F-08",
+      "F-17",
+      "F-16"
+     ],
+     "step": "What future will you picture today and write down in one sentence?"
     }
    ],
    "quote": {
@@ -3507,8 +4295,30 @@
    "code": "MG",
    "loc": "UN01.CA01.TM01.CL02",
    "glyph": [
-    "M 12.0,20.67 C 12.0,20.67 3.30,15.20 3.30,8.24 A 4.97,4.97 0.0 0,1 12.0,5.01 A 4.97,4.97 0.0 0,1 20.7,8.24 C 20.7,15.20 12.00,20.67 12.00,20.67"
-   ]
+    "M11 20.5C7.2 19.6 5 16.6 4.9 12.5 4.8 9.6 5.6 7 7.4 4.6",
+    "M6.2 16.5c-1.7.6-3.1.1-3.6-.9 1.4-.8 2.8-.6 3.6.9zM4.9 12.5c-1.6-.1-2.7-1.1-2.9-2.2 1.5-.4 2.7.3 2.9 2.2zM5.6 8.6c-1.3-.7-1.9-1.9-1.6-3 1.4.1 2.1 1.1 1.6 3z",
+    "M 13 20.5 C 16.8 19.6 19 16.6 19.1 12.5 19.2 9.6 18.4 7 16.6 4.6",
+    "M 17.8 16.5 c 1.7 0.6 3.1 0.1 3.6 -0.9 -1.4 -0.8 -2.8 -0.6 -3.6 0.9 z M 19.1 12.5 c 1.6 -0.1 2.7 -1.1 2.9 -2.2 -1.5 -0.4 -2.7 0.3 -2.9 2.2 z M 18.4 8.6 c 1.3 -0.7 1.9 -1.9 1.6 -3 -1.4 0.1 -2.1 1.1 -1.6 3 z"
+   ],
+   "introAudio": {
+    "url": "https://piuli.app/voices/more-than-gold/welcome.v1.m4a",
+    "seconds": 28.1
+   },
+   "feelings": [
+    "F-03",
+    "F-04",
+    "F-05",
+    "F-06",
+    "F-08",
+    "F-10",
+    "F-16",
+    "F-17",
+    "F-23",
+    "F-26",
+    "F-29",
+    "F-31"
+   ],
+   "season": "S-01"
   },
   {
    "id": "c17v0",
@@ -3556,7 +4366,13 @@
      },
      "code": "QH01",
      "channelUrl": "https://www.youtube.com/@TEDEd",
-     "loc": "UN01.CA01.TM01.CL07.WD01"
+     "loc": "UN01.CA01.TM01.CL07.WD01",
+     "feelings": [
+      "F-03",
+      "F-25",
+      "F-36"
+     ],
+     "step": "Which right thing will you do today, even if it feels small?"
     },
     {
      "id": "compassion",
@@ -3593,7 +4409,13 @@
      },
      "code": "QH02",
      "channelUrl": "https://www.youtube.com/@VICE",
-     "loc": "UN01.CA01.TM01.CL07.WD02"
+     "loc": "UN01.CA01.TM01.CL07.WD02",
+     "feelings": [
+      "F-14",
+      "F-25",
+      "F-36"
+     ],
+     "step": "Whose pain will you ease a little today?"
     },
     {
      "id": "conscience",
@@ -3630,7 +4452,13 @@
      "contentNote": true,
      "code": "QH03",
      "channelUrl": "https://www.youtube.com/@BBCNews",
-     "loc": "UN01.CA01.TM01.CL07.WD03"
+     "loc": "UN01.CA01.TM01.CL07.WD03",
+     "feelings": [
+      "F-03",
+      "F-23",
+      "F-36"
+     ],
+     "step": "What have you been quietly going along with that you'll stop?"
     },
     {
      "id": "dedication",
@@ -3666,7 +4494,13 @@
      },
      "code": "QH04",
      "channelUrl": "https://www.youtube.com/@aljazeeraenglish",
-     "loc": "UN01.CA01.TM01.CL07.WD04"
+     "loc": "UN01.CA01.TM01.CL07.WD04",
+     "feelings": [
+      "F-13",
+      "F-18",
+      "F-19"
+     ],
+     "step": "Even if no one notices, what will you work on today?"
     },
     {
      "id": "empowerment",
@@ -3701,7 +4535,13 @@
      },
      "code": "QH05",
      "channelUrl": "https://www.youtube.com/@MuhammadYunus",
-     "loc": "UN01.CA01.TM01.CL07.WD05"
+     "loc": "UN01.CA01.TM01.CL07.WD05",
+     "feelings": [
+      "F-11",
+      "F-14",
+      "F-34"
+     ],
+     "step": "What will you stop waiting for others to do for you?"
     },
     {
      "id": "ingenuity",
@@ -3740,7 +4580,13 @@
      },
      "code": "QH06",
      "channelUrl": "https://www.youtube.com/@TED",
-     "loc": "UN01.CA01.TM01.CL07.WD06"
+     "loc": "UN01.CA01.TM01.CL07.WD06",
+     "feelings": [
+      "F-13",
+      "F-24",
+      "F-28"
+     ],
+     "step": "What will you fix today using only what you already have?"
     },
     {
      "id": "initiative",
@@ -3775,7 +4621,13 @@
      },
      "code": "QH07",
      "channelUrl": "https://www.youtube.com/@Menemshafilms",
-     "loc": "UN01.CA01.TM01.CL07.WD07"
+     "loc": "UN01.CA01.TM01.CL07.WD07",
+     "feelings": [
+      "F-14",
+      "F-25",
+      "F-34"
+     ],
+     "step": "Without being asked, what will you start today that needs doing?"
     },
     {
      "id": "peace",
@@ -3811,7 +4663,13 @@
      },
      "code": "QH08",
      "channelUrl": "https://www.youtube.com/@dogwoof",
-     "loc": "UN01.CA01.TM01.CL07.WD08"
+     "loc": "UN01.CA01.TM01.CL07.WD08",
+     "feelings": [
+      "F-03",
+      "F-23",
+      "F-28"
+     ],
+     "step": "What recent argument will you make peace with in your own heart?"
     },
     {
      "id": "respect",
@@ -3846,7 +4704,13 @@
      },
      "code": "QH09",
      "channelUrl": "https://www.youtube.com/@TED",
-     "loc": "UN01.CA01.TM01.CL07.WD09"
+     "loc": "UN01.CA01.TM01.CL07.WD09",
+     "feelings": [
+      "F-13",
+      "F-23",
+      "F-24"
+     ],
+     "step": "Whose quiet skill have you overlooked that you'll learn from?"
     },
     {
      "id": "stewardship",
@@ -3885,7 +4749,13 @@
      },
      "code": "QH10",
      "channelUrl": "https://www.youtube.com/@Ecosia",
-     "loc": "UN01.CA01.TM01.CL07.WD10"
+     "loc": "UN01.CA01.TM01.CL07.WD10",
+     "feelings": [
+      "F-11",
+      "F-18",
+      "F-34"
+     ],
+     "step": "What little piece of nature will you look after today?"
     },
     {
      "id": "willpower",
@@ -3921,7 +4791,13 @@
      },
      "code": "QH11",
      "channelUrl": "https://www.youtube.com/@lingportal",
-     "loc": "UN01.CA01.TM01.CL07.WD11"
+     "loc": "UN01.CA01.TM01.CL07.WD11",
+     "feelings": [
+      "F-24",
+      "F-28",
+      "F-19"
+     ],
+     "step": "Bit by bit, which big job will you chip away at today?"
     },
     {
      "id": "zeal",
@@ -3957,7 +4833,13 @@
      },
      "code": "QH12",
      "channelUrl": "https://www.youtube.com/@williamdmcmaster6828",
-     "loc": "UN01.CA01.TM01.CL07.WD12"
+     "loc": "UN01.CA01.TM01.CL07.WD12",
+     "feelings": [
+      "F-11",
+      "F-18",
+      "F-19"
+     ],
+     "step": "What will you plant today, a seed or a new habit?"
     }
    ],
    "quote": {
@@ -3970,7 +4852,22 @@
    "glyph": [
     "M 6.37,20.7 L 6.37,3.30",
     "M 6.37,3.30 L 17.62,3.30 L 15.58,7.39 L 17.62,11.48 L 6.37,11.48"
-   ]
+   ],
+   "feelings": [
+    "F-03",
+    "F-11",
+    "F-13",
+    "F-14",
+    "F-18",
+    "F-19",
+    "F-23",
+    "F-24",
+    "F-25",
+    "F-28",
+    "F-34",
+    "F-36"
+   ],
+   "season": "S-01"
   },
   {
    "id": "c1v0",
@@ -4012,7 +4909,13 @@
      "clue": "Try or do",
      "code": "TS01",
      "channelUrl": "https://www.youtube.com/@piuliapp",
-     "loc": "UN01.CA01.TM01.CL03.WD01"
+     "loc": "UN01.CA01.TM01.CL03.WD01",
+     "feelings": [
+      "F-02",
+      "F-09",
+      "F-11"
+     ],
+     "step": "What will you stop 'trying' and simply do today?"
     },
     {
      "id": "choice",
@@ -4050,7 +4953,13 @@
      },
      "code": "TS02",
      "channelUrl": "https://www.youtube.com/@AnasaziFoundation",
-     "loc": "UN01.CA01.TM01.CL03.WD02"
+     "loc": "UN01.CA01.TM01.CL03.WD02",
+     "feelings": [
+      "F-08",
+      "F-12",
+      "F-15"
+     ],
+     "step": "Which choice will you make today to feed your kinder side?"
     },
     {
      "id": "determination",
@@ -4084,7 +4993,13 @@
      },
      "code": "TS03",
      "channelUrl": "https://www.youtube.com/@NatGeoAnimals",
-     "loc": "UN01.CA01.TM01.CL03.WD03"
+     "loc": "UN01.CA01.TM01.CL03.WD03",
+     "feelings": [
+      "F-02",
+      "F-04",
+      "F-18"
+     ],
+     "step": "What recent stumble will you get back up from?"
     },
     {
      "id": "freedom",
@@ -4118,7 +5033,13 @@
      "clue": "Family's only cow",
      "code": "TS04",
      "channelUrl": "https://www.youtube.com/@piuliapp",
-     "loc": "UN01.CA01.TM01.CL03.WD04"
+     "loc": "UN01.CA01.TM01.CL03.WD04",
+     "feelings": [
+      "F-03",
+      "F-09",
+      "F-20"
+     ],
+     "step": "Which comfort zone will you step out of today?"
     },
     {
      "id": "leadership",
@@ -4154,7 +5075,13 @@
      },
      "code": "TS05",
      "channelUrl": "https://www.youtube.com/@Seeker",
-     "loc": "UN01.CA01.TM01.CL03.WD05"
+     "loc": "UN01.CA01.TM01.CL03.WD05",
+     "feelings": [
+      "F-04",
+      "F-14",
+      "F-24"
+     ],
+     "step": "What will you go first on so others have it easier?"
     },
     {
      "id": "leap",
@@ -4191,7 +5118,13 @@
      "code": "TS06",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@NatGeo",
-     "loc": "UN01.CA01.TM01.CL03.WD06"
+     "loc": "UN01.CA01.TM01.CL03.WD06",
+     "feelings": [
+      "F-02",
+      "F-03",
+      "F-11"
+     ],
+     "step": "What small leap will you take today, even if you're nervous?"
     },
     {
      "id": "legacy",
@@ -4224,7 +5157,13 @@
      },
      "code": "TS07",
      "channelUrl": "https://www.youtube.com/@NatGeo",
-     "loc": "UN01.CA01.TM01.CL03.WD07"
+     "loc": "UN01.CA01.TM01.CL03.WD07",
+     "feelings": [
+      "F-08",
+      "F-14",
+      "F-18"
+     ],
+     "step": "What will you do today that still helps someone years from now?"
     },
     {
      "id": "letting-go",
@@ -4261,7 +5200,13 @@
      "clue": "Carrying the past",
      "code": "TS08",
      "channelUrl": "https://www.youtube.com/@piuliapp",
-     "loc": "UN01.CA01.TM01.CL03.WD08"
+     "loc": "UN01.CA01.TM01.CL03.WD08",
+     "feelings": [
+      "F-11",
+      "F-15",
+      "F-20"
+     ],
+     "step": "Which old worry or grudge will you put down today?"
     },
     {
      "id": "patience",
@@ -4297,7 +5242,13 @@
      "clue": "Earth's largest grass",
      "code": "TS09",
      "channelUrl": "https://www.youtube.com/@piuliapp",
-     "loc": "UN01.CA01.TM01.CL03.WD09"
+     "loc": "UN01.CA01.TM01.CL03.WD09",
+     "feelings": [
+      "F-12",
+      "F-18",
+      "F-24"
+     ],
+     "step": "Which thing will you keep tending today, even if you see no growth?"
     },
     {
      "id": "perspective",
@@ -4331,7 +5282,13 @@
      },
      "code": "TS10",
      "channelUrl": "https://www.youtube.com/@AfterSkool",
-     "loc": "UN01.CA01.TM01.CL03.WD10"
+     "loc": "UN01.CA01.TM01.CL03.WD10",
+     "feelings": [
+      "F-08",
+      "F-15",
+      "F-20"
+     ],
+     "step": "What looks bad right now that you'll choose to see differently?"
     },
     {
      "id": "responsibility",
@@ -4363,7 +5320,13 @@
      },
      "code": "TS11",
      "channelUrl": "https://www.youtube.com/@getdirty2009dirtthemovie",
-     "loc": "UN01.CA01.TM01.CL03.WD11"
+     "loc": "UN01.CA01.TM01.CL03.WD11",
+     "feelings": [
+      "F-03",
+      "F-09",
+      "F-12"
+     ],
+     "step": "What small part will you do today, even if the problem is big?"
     },
     {
      "id": "solidarity",
@@ -4399,7 +5362,13 @@
      "code": "TS12",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@naturepbs",
-     "loc": "UN01.CA01.TM01.CL03.WD12"
+     "loc": "UN01.CA01.TM01.CL03.WD12",
+     "feelings": [
+      "F-04",
+      "F-14",
+      "F-24"
+     ],
+     "step": "What tough shared job will you take your turn at this week?"
     }
    ],
    "introAudio": {
@@ -4417,7 +5386,22 @@
     "M 12.0,20.7 L 12.0,8.27",
     "M 12.0,12.0 C 7.02,12.0 4.54,9.51 4.54,4.54 C 9.51,4.54 12.0,7.02 12.0,12.0",
     "M 12.0,9.51 C 12.0,5.78 14.48,3.30 19.45,3.30 C 19.45,7.02 16.97,9.51 12.0,9.51"
-   ]
+   ],
+   "feelings": [
+    "F-02",
+    "F-03",
+    "F-04",
+    "F-08",
+    "F-09",
+    "F-11",
+    "F-12",
+    "F-14",
+    "F-15",
+    "F-18",
+    "F-20",
+    "F-24"
+   ],
+   "season": "S-01"
   },
   {
    "id": "c2v0",
@@ -4458,7 +5442,13 @@
      },
      "code": "UW01",
      "channelUrl": "https://www.youtube.com/@MenAtWorkVEVO",
-     "loc": "UN01.CA01.TM01.CL04.WD01"
+     "loc": "UN01.CA01.TM01.CL04.WD01",
+     "feelings": [
+      "F-05",
+      "F-26",
+      "F-09"
+     ],
+     "step": "Where will you go today that you've never been, even nearby?"
     },
     {
      "id": "brotherhood",
@@ -4495,7 +5485,13 @@
      "code": "UW02",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@bancosabadell",
-     "loc": "UN01.CA01.TM01.CL04.WD02"
+     "loc": "UN01.CA01.TM01.CL04.WD02",
+     "feelings": [
+      "F-06",
+      "F-07",
+      "F-25"
+     ],
+     "step": "Who nearby will you start seeing as a brother or sister?"
     },
     {
      "id": "celebration",
@@ -4531,7 +5527,13 @@
      "code": "UW03",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@NobelPeacePrizeConcert",
-     "loc": "UN01.CA01.TM01.CL04.WD03"
+     "loc": "UN01.CA01.TM01.CL04.WD03",
+     "feelings": [
+      "F-10",
+      "F-21",
+      "F-25"
+     ],
+     "step": "What small win of yours will you take a moment to celebrate?"
     },
     {
      "id": "colour",
@@ -4565,7 +5567,13 @@
      },
      "code": "UW04",
      "channelUrl": "https://www.youtube.com/@KissDanielVEVO",
-     "loc": "UN01.CA01.TM01.CL04.WD04"
+     "loc": "UN01.CA01.TM01.CL04.WD04",
+     "feelings": [
+      "F-21",
+      "F-22",
+      "F-26"
+     ],
+     "step": "What will you do to add a splash of colour to your day?"
     },
     {
      "id": "life",
@@ -4602,7 +5610,13 @@
      },
      "code": "UW05",
      "channelUrl": "https://www.youtube.com/@marcanthonyVEVO",
-     "loc": "UN01.CA01.TM01.CL04.WD05"
+     "loc": "UN01.CA01.TM01.CL04.WD05",
+     "feelings": [
+      "F-10",
+      "F-22",
+      "F-32"
+     ],
+     "step": "What will you enjoy today, even if things aren't perfect?"
     },
     {
      "id": "light",
@@ -4637,7 +5651,13 @@
      },
      "code": "UW06",
      "channelUrl": "https://www.youtube.com/@coldplay",
-     "loc": "UN01.CA01.TM01.CL04.WD06"
+     "loc": "UN01.CA01.TM01.CL04.WD06",
+     "feelings": [
+      "F-05",
+      "F-07",
+      "F-32"
+     ],
+     "step": "What good news of yours will you share instead of playing down?"
     },
     {
      "id": "oneness",
@@ -4669,7 +5689,13 @@
      },
      "code": "UW07",
      "channelUrl": "https://www.youtube.com/@BobMarleyVEVO",
-     "loc": "UN01.CA01.TM01.CL04.WD07"
+     "loc": "UN01.CA01.TM01.CL04.WD07",
+     "feelings": [
+      "F-01",
+      "F-06",
+      "F-25"
+     ],
+     "step": "Who have you drifted from that you'll take one step toward?"
     },
     {
      "id": "play",
@@ -4706,7 +5732,13 @@
      "code": "UW08",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@officialpsy",
-     "loc": "UN01.CA01.TM01.CL04.WD08"
+     "loc": "UN01.CA01.TM01.CL04.WD08",
+     "feelings": [
+      "F-21",
+      "F-22",
+      "F-09"
+     ],
+     "step": "What song will you dance to today, just for fun?"
     },
     {
      "id": "rhythm",
@@ -4739,7 +5771,13 @@
      },
      "code": "UW09",
      "channelUrl": "https://www.youtube.com/@NorthSeaJazzArchive",
-     "loc": "UN01.CA01.TM01.CL04.WD09"
+     "loc": "UN01.CA01.TM01.CL04.WD09",
+     "feelings": [
+      "F-07",
+      "F-32",
+      "F-09"
+     ],
+     "step": "What small routine will you begin today and repeat tomorrow?"
     },
     {
      "id": "rise",
@@ -4773,7 +5811,13 @@
      },
      "code": "UW10",
      "channelUrl": "https://www.youtube.com/@KnaanVEVO",
-     "loc": "UN01.CA01.TM01.CL04.WD10"
+     "loc": "UN01.CA01.TM01.CL04.WD10",
+     "feelings": [
+      "F-01",
+      "F-02",
+      "F-10"
+     ],
+     "step": "What tough thing right now will you choose to rise above?"
     },
     {
      "id": "smile",
@@ -4807,7 +5851,13 @@
      },
      "code": "UW11",
      "channelUrl": "https://www.youtube.com/@PharrellWilliamsVEVO",
-     "loc": "UN01.CA01.TM01.CL04.WD11"
+     "loc": "UN01.CA01.TM01.CL04.WD11",
+     "feelings": [
+      "F-01",
+      "F-02",
+      "F-05"
+     ],
+     "step": "Which small annoyance will you choose to smile at?"
     },
     {
      "id": "triumph",
@@ -4842,7 +5892,13 @@
      "code": "UW12",
      "cc": "none",
      "channelUrl": "https://www.youtube.com/@Queen",
-     "loc": "UN01.CA01.TM01.CL04.WD12"
+     "loc": "UN01.CA01.TM01.CL04.WD12",
+     "feelings": [
+      "F-02",
+      "F-06",
+      "F-26"
+     ],
+     "step": "What will you join in on today instead of watching from the side?"
     }
    ],
    "introAudio": {
@@ -4860,7 +5916,22 @@
     "M 9.58,17.79 L 9.58,5.23 L 20.21,3.30 L 20.21,15.86",
     "M 3.78,17.79 A 2.89,2.89 0.0 1,0 9.58,17.79 A 2.89,2.89 0.0 1,0 3.78,17.79",
     "M 14.41,15.86 A 2.89,2.89 0.0 1,0 20.21,15.86 A 2.89,2.89 0.0 1,0 14.41,15.86"
-   ]
+   ],
+   "feelings": [
+    "F-01",
+    "F-02",
+    "F-05",
+    "F-06",
+    "F-07",
+    "F-09",
+    "F-10",
+    "F-21",
+    "F-22",
+    "F-25",
+    "F-26",
+    "F-32"
+   ],
+   "season": "S-01"
   }
  ],
  "home": {
@@ -4871,7 +5942,492 @@
    "M 6.71,16.83 L 8.12,15.65",
    "M 15.15,9.75 L 17.96,7.39 M 12.77,7.22 L 14.14,3.94 M 17.22,12.54 L 20.7,11.75"
   ],
-  "note": "New collections coming in 2027",
+  "note": "New collections coming soon",
   "voteNote": "Tap a coming-soon collection to vote"
- }
+ },
+ "texts": {
+  "dailyLines": [
+   "Rest, reflect, live piuli",
+   "Watch beautiful moments",
+   "Greatness lives in you",
+   "Choose the positive",
+   "The best of humanity",
+   "Joy is worth your time",
+   "Change is the only constant"
+  ],
+  "about": [
+   "Piuli is a word I created more than 25 years ago, to show that we can create our own reality.",
+   "Piuli is a place for what lifts us up: people who reached greatness, words that change minds, moments that bring joy.",
+   "Think of it as a deck of word cards: one word a day, each card a short video, twelve in every collection.",
+   "Because a beautiful life is made of beautiful moments. Here's to your piuli life."
+  ],
+  "aboutNotes": [
+   "Every video plays from the official YouTube channel of its owner, who keeps all rights and credit.",
+   "Piuli does not host or change any video.",
+   "Videos play in the YouTube player. By watching, you agree to the YouTube Terms of Service. YouTube may collect data as described in the Google Privacy Policy."
+  ],
+  "sendWord": "I thought of you when I watched “{word}” on Piuli: the story of {person}. {link}",
+  "sendWordUnwatched": "Have a look at “{word}” on Piuli: the story of {person}. {link}",
+  "shareWord": "I just watched “{word}” on Piuli: the story of {person}. {link}",
+  "sendCollection": "Have a look at the “{collection}” collection on Piuli: {tagline}. {link}",
+  "tellFriend": "I think you'll like Piuli: like a deck of word cards, but each card is a short video that lifts you up. One word a day, free, no ads. {link}",
+  "noAppLine": "No Piuli yet? Download it, then tap the link again.",
+  "unknownLink": "That word isn’t in Piuli right now. Here is its collection.",
+  "unknownLinkHome": "That link isn’t in Piuli right now.",
+  "lines": {
+   "TA-01": "Watch beautiful moments",
+   "TA-02": "Greatness lives in you",
+   "TA-03": "Choose the positive",
+   "TA-04": "The best of humanity",
+   "TA-05": "Joy is worth your time",
+   "TA-06": "Change is the only constant",
+   "TA-07": "Rest, reflect, live piuli",
+   "TB-01": "Start small, start today",
+   "TB-02": "One story can change your day",
+   "TB-03": "Be the reason someone smiles",
+   "TB-04": "Every strength grows when you use it",
+   "TB-05": "Today we can change something",
+   "TB-06": "Watch, then learn by doing",
+   "TB-07": "Breathe in, breathe out, live piuli"
+  },
+  "halfway": "Halfway there! {n} of 12 words in {collection}"
+ },
+ "feelings": [
+  {
+   "id": "F-01",
+   "label": "Need hope",
+   "glyph": [
+    "M3.3 15.87L20.7 15.87",
+    "M8.13 15.87A3.87 3.87 0 0 1 15.87 15.87",
+    "M6.39 14.32L4.56 13.84M8.42 11.23L7.26 9.78M12 10.07L12 8.13M15.58 11.23L16.74 9.78M17.61 14.32L19.44 13.84"
+   ]
+  },
+  {
+   "id": "F-02",
+   "label": "Need a push",
+   "glyph": [
+    "M10.07 12L20.7 12",
+    "M16.83 8.13L20.7 12L16.83 15.87",
+    "M4.27 8.13L8.13 8.13M3.3 12L7.17 12M4.27 15.87L8.13 15.87"
+   ]
+  },
+  {
+   "id": "F-03",
+   "label": "Need courage",
+   "glyph": [
+    "M12 20.7C7.55 20.7 4.75 17.8 4.75 13.76C4.75 9.72 8.06 7.86 8.38 3.3C11.28 5.06 12.62 7.55 12.62 9.83C13.76 8.79 14.38 7.55 14.49 6.1C16.97 7.96 19.25 10.86 19.25 13.76C19.25 17.8 16.45 20.7 12 20.7"
+   ]
+  },
+  {
+   "id": "F-04",
+   "label": "Tired",
+   "glyph": [
+    "M5 7c2-1 4-1.5 7-1.5S17 6 19 7c1 2.5 1 7.5 0 10-2 1-4 1.5-7 1.5S7 18 5 17c-1-2.5-1-7.5 0-10z",
+    "M2.6 6L5 7 3.8 4.6M21.4 6L19 7l1.2-2.4M2.6 18L5 17l-1.2 2.4M21.4 18L19 17l1.2 2.4"
+   ]
+  },
+  {
+   "id": "F-05",
+   "label": "Need a smile",
+   "glyph": [
+    "M3.3 12A8.7 8.7 0 1 0 20.7 12A8.7 8.7 0 1 0 3.3 12",
+    "M8.13 14.42C9.1 16.16 10.45 16.93 12 16.93C13.55 16.93 14.9 16.16 15.87 14.42",
+    "M9.1 9.58L9.1 10.74M14.9 9.58L14.9 10.74"
+   ]
+  },
+  {
+   "id": "F-06",
+   "label": "Need people",
+   "glyph": [
+    "M3.47 6.17A1.57 1.57 0 1 0 6.61 6.17A1.57 1.57 0 1 0 3.47 6.17",
+    "M5.04 8.78L5.04 14.52L3.47 19.39M5.04 14.52L6.61 19.39",
+    "M10.43 6.17A1.57 1.57 0 1 0 13.57 6.17A1.57 1.57 0 1 0 10.43 6.17",
+    "M12 8.78L12 14.52L10.43 19.39M12 14.52L13.57 19.39",
+    "M17.39 6.17A1.57 1.57 0 1 0 20.53 6.17A1.57 1.57 0 1 0 17.39 6.17",
+    "M18.96 8.78L18.96 14.52L17.39 19.39M18.96 14.52L20.53 19.39",
+    "M5.04 9.83L8.52 12.61L12 9.83L15.48 12.61L18.96 9.83",
+    "M5.04 9.83L3.3 13.31M18.96 9.83L20.7 13.31"
+   ]
+  },
+  {
+   "id": "F-07",
+   "label": "Grateful",
+   "glyph": [
+    "M4.75 6.2L19.25 6.2A1.45 1.45 0 0 1 20.7 7.65L20.7 16.35A1.45 1.45 0 0 1 19.25 17.8L4.75 17.8A1.45 1.45 0 0 1 3.3 16.35L3.3 7.65A1.45 1.45 0 0 1 4.75 6.2",
+    "M3.78 7.17L12 13.16L20.22 7.17"
+   ]
+  },
+  {
+   "id": "F-08",
+   "label": "Reflective",
+   "glyph": [
+    "M7.7 5L8.6 17.2",
+    "M8.2 9.8H13.5",
+    "M8.6 12.9H14.9",
+    "M8.6 14.5V17.4M14.2 12.9V17",
+    "M4.7 16.8Q11.5 21.2 19.2 15.9"
+   ]
+  },
+  {
+   "id": "F-09",
+   "label": "Restless",
+   "glyph": [
+    "M12 9.5V5.3A4 4 0 0 1 15.4 7.4Z",
+    "M12 9.5H16.2A4 4 0 0 1 14.1 12.9Z",
+    "M12 9.5V13.7A4 4 0 0 1 8.6 11.6Z",
+    "M12 9.5H7.8A4 4 0 0 1 9.9 6.1Z",
+    "M12 13.7V20.6"
+   ]
+  },
+  {
+   "id": "F-10",
+   "label": "Healing",
+   "glyph": [
+    "M10.49 19.51L19.51 10.49A4.25 4.25 0 0 0 13.51 4.49L4.49 13.51A4.25 4.25 0 0 0 10.49 19.51",
+    "M15 15L9 9"
+   ]
+  },
+  {
+   "id": "F-11",
+   "label": "New start",
+   "glyph": [
+    "M4.61 19.83L4.61 4.17L13.3 4.17L13.3 19.83",
+    "M3.3 19.83L13.74 19.83",
+    "M13.3 4.17L20.7 5.21L20.7 18.79L13.3 19.83L13.3 4.17",
+    "M18.79 12L18.79 12"
+   ]
+  },
+  {
+   "id": "F-12",
+   "label": "Ready to grow",
+   "glyph": [
+    "M3.3 19.25L8.13 19.25L8.13 14.42L12.97 14.42L12.97 9.58L17.8 9.58L17.8 4.75L20.7 4.75"
+   ]
+  },
+  {
+   "id": "F-13",
+   "label": "Curious",
+   "glyph": [
+    "M7.59 7.78A4.41 4.41 0 1 1 14.21 11.53C12.77 12.31 12 13.41 12 14.95L12 16.28",
+    "M12 20.69L12 20.7"
+   ]
+  },
+  {
+   "id": "F-14",
+   "label": "Giving",
+   "glyph": [
+    "M3.3 12A8.7 8.7 0 1 0 20.7 12A8.7 8.7 0 1 0 3.3 12",
+    "M12 3.78L12 6.2M12 8.62L12 11.03M12 12.97L12 15.38M12 17.32L12 19.73"
+   ]
+  },
+  {
+   "id": "F-15",
+   "label": "Need calm",
+   "glyph": [
+    "M3.3 12.95C4.2 11.32 6.18 10.87 7.71 11.86C9.61 13.13 12.31 14.57 14.83 15.56L15.01 17.72C12.31 19.7 8.25 19.43 6.36 16.55C5.37 15.11 4.56 14.03 3.3 12.95",
+    "M14.83 15.56L19.51 14.75Q20.59 15.65 19.96 16.64Q21.23 17.36 20.32 18.53Q20.87 19.79 19.42 20.24L15.01 17.72",
+    "M8.74 12.52C8.92 8.44 12.31 5.2 17.89 4.12C17.44 5.74 16.54 6.37 15.46 6.55C16 7.63 15.28 8.62 14.2 8.62C14.56 9.88 13.84 10.78 12.76 10.78C13.3 11.95 13.21 13.13 11.93 14.27",
+    "M8.07 12.09C7.34 8.62 8.52 5.38 11.23 3.76C11.59 5.74 10.82 7.67 9.74 9.11",
+    "M5.37 12.59L5.38 12.59"
+   ]
+  },
+  {
+   "id": "F-16",
+   "label": "Need meaning",
+   "glyph": [
+    "M3.3 12A8.7 8.7 0 1 0 20.7 12A8.7 8.7 0 1 0 3.3 12",
+    "M7.17 12A4.83 4.83 0 1 0 16.83 12A4.83 4.83 0 1 0 7.17 12",
+    "M11.03 12A0.97 0.97 0 1 0 12.97 12A0.97 0.97 0 1 0 11.03 12"
+   ]
+  },
+  {
+   "id": "F-17",
+   "label": "Dreaming big",
+   "glyph": [
+    "M6.28 20.56L14.96 20.56A2.9 2.9 0 0 0 15.29 14.78A4.55 4.55 0 0 0 6.61 13.37A3.64 3.64 0 0 0 6.28 20.56",
+    "M18.83 6.15L19.53 7.31L20.7 8.01L19.53 8.71L18.83 9.88L18.13 8.71L16.97 8.01L18.13 7.31L18.83 6.15",
+    "M12.47 3.43L12.92 4.17L13.66 4.62L12.92 5.06L12.47 5.81L12.03 5.06L11.29 4.62L12.03 4.17L12.47 3.43"
+   ]
+  },
+  {
+   "id": "F-18",
+   "label": "Need patience",
+   "glyph": [
+    "M6.2 3.3L17.8 3.3",
+    "M6.2 20.7L17.8 20.7",
+    "M7.17 3.3C7.17 8.13 12 9.1 12 12C12 14.9 7.17 15.87 7.17 20.7",
+    "M16.83 3.3C16.83 8.13 12 9.1 12 12C12 14.9 16.83 15.87 16.83 20.7",
+    "M9.58 18.77L14.42 18.77"
+   ]
+  },
+  {
+   "id": "F-19",
+   "label": "Need focus",
+   "glyph": [
+    "M3.4 20.8L15.4 5.8",
+    "M15.4 5.8c-.5-1.3 0-2.9 1.1-3.4s2 .3 1.6 1.7c-.3 1.1-1.3 1.9-2.7 1.7z",
+    "M17.3 3.1c2.4-.5 3.9 1.3 3.2 3.6-.8 2.3-3 3.1-3 5.7 0 1.7 1 2.8 1.8 3.6",
+    "!M3.32 22.02L10.65 14.30",
+    "!M2.23 21.14L8.15 12.30"
+   ]
+  },
+  {
+   "id": "F-20",
+   "label": "Letting go",
+   "glyph": [
+    "M4.57 11.41A3.89 4.48 0 1 0 12.34 11.41A3.89 4.48 0 1 0 4.57 11.41",
+    "M7.78 15.89L8.45 16.73L9.13 15.89",
+    "M8.45 16.73C7.61 18.17 7.61 19.26 8.79 20.7",
+    "M14.7 6A2.37 2.7 0 1 0 19.43 6A2.37 2.7 0 1 0 14.7 6",
+    "M16.56 8.71L17.07 9.3L17.57 8.71",
+    "M17.07 9.3C16.48 10.4 16.48 11.24 17.32 12.51"
+   ]
+  },
+  {
+   "id": "F-21",
+   "label": "Celebrating",
+   "glyph": [
+    "M3.3 20.7L7.39 9.44L14.56 16.61L3.3 20.7",
+    "M14.56 3.3L14.56 5.35M19.68 6.37L18.14 7.39M20.7 11.49L18.65 11.49M10.46 3.3L10.98 4.84",
+    "M13.02 9.95C13.54 7.91 15.58 6.88 17.63 6.88"
+   ]
+  },
+  {
+   "id": "F-22",
+   "label": "Being myself",
+   "glyph": [
+    "M7.88 20.19C7.06 18.13 6.65 16.07 6.65 13.49A5.35 5.35 0 0 1 17.35 13.49C17.35 14.52 17.35 15.55 17.15 16.58",
+    "M10.97 20.7C10.15 18.43 9.74 16.17 9.74 13.49A2.27 2.27 0 0 1 14.27 13.49C14.27 16.07 14.78 18.43 15.6 20.29",
+    "M12 13.49C12 16.17 12.51 18.64 13.44 20.7",
+    "M4.79 16.07C4.38 15.04 4.18 14.01 4.18 12.98A7.82 7.82 0 0 1 17.56 7.42",
+    "M19.52 10.4C19.72 11.23 19.82 12.05 19.82 12.98",
+    "M6.03 5.26A10.09 10.09 0 0 1 17.97 5.26"
+   ]
+  },
+  {
+   "id": "F-23",
+   "label": "Want fairness",
+   "glyph": [
+    "M12 5.04L12 18.96",
+    "M8.52 18.96L15.48 18.96",
+    "M5.91 7.65L18.09 7.65",
+    "M5.91 7.65L3.3 12.87L8.52 12.87L5.91 7.65M3.3 12.87A2.61 2.61 0 0 0 8.52 12.87",
+    "M18.09 7.65L15.48 12.87L20.7 12.87L18.09 7.65M15.48 12.87A2.61 2.61 0 0 0 20.7 12.87"
+   ]
+  },
+  {
+   "id": "F-24",
+   "label": "Seeking wonder",
+   "glyph": [
+    "M3 20.5h18",
+    "M3.5 20.5l4-5.5 2.6 3.2 2.2-2.4 4 4.7",
+    "M3.5 4.8c5.5-.4 12 .3 12 2.3S9.5 9.4 9.5 11s5 1.8 11 1.4",
+    "M5.5 2.4v1.4M8 2.2v1.6M10.5 2.2v1.6M13 2.5v1.5",
+    "M10.6 8.2v1.4M12.6 7.7v1.4",
+    "M16 9.6v1.6M18.2 9.4v1.8M20.4 9.6v1.6"
+   ]
+  },
+  {
+   "id": "F-25",
+   "label": "Need kindness",
+   "glyph": [
+    "M3.3 12.09A8.7 7.33 0 0 1 20.7 12.09",
+    "M3.3 12.09C4.77 10.9 6.23 10.9 7.65 12.09C9.12 10.9 10.58 10.9 12 12.09C13.47 10.9 14.93 10.9 16.35 12.09C17.82 10.9 19.28 10.9 20.7 12.09",
+    "M12 12.09L12 18.69A1.65 1.65 0 0 1 8.7 18.69",
+    "M12 4.77L12 3.67"
+   ]
+  },
+  {
+   "id": "F-26",
+   "label": "Feeling proud",
+   "glyph": [
+    "M9.77 5.53A2.23 2.23 0 1 0 14.23 5.53A2.23 2.23 0 1 0 9.77 5.53",
+    "M7.95 20.7L7.95 14.12A4.05 4.05 0 0 1 16.05 14.12L16.05 20.7",
+    "M8.66 11.8L5.12 3.7M15.34 11.8L18.88 3.7"
+   ]
+  },
+  {
+   "id": "F-27",
+   "label": "Want to create",
+   "glyph": [
+    "M12 20.7L6.37 9.95L8.93 3.3L15.07 3.3L17.63 9.95L12 20.7",
+    "M12 12.1L12 20.7",
+    "M10.77 10.87A1.23 1.23 0 1 0 13.23 10.87A1.23 1.23 0 1 0 10.77 10.87"
+   ]
+  },
+  {
+   "id": "F-28",
+   "label": "Determined",
+   "glyph": [
+    "M3.3 12L16.83 12",
+    "M12.97 7.17L17.8 12L12.97 16.83",
+    "M20.7 3.3L20.7 9.1M20.7 14.9L20.7 20.7"
+   ]
+  },
+  {
+   "id": "F-29",
+   "label": "Open-minded",
+   "glyph": [
+    "M12 3.3L19.73 7.65L19.73 16.35L12 20.7L4.27 16.35L4.27 7.65L12 3.3",
+    "M4.27 7.65L12 12L19.73 7.65",
+    "M12 12L12 20.7"
+   ]
+  },
+  {
+   "id": "F-30",
+   "label": "Need safety",
+   "glyph": [
+    "M3.3 11.08L12 3.76L20.7 11.08",
+    "M14.11 12.09A2.11 2.11 0 1 1 9.89 12.09A2.11 2.11 0 1 1 14.11 12.09",
+    "M7.6 20.24L7.6 19.51A4.4 4.4 0 0 1 16.4 19.51L16.4 20.24"
+   ]
+  },
+  {
+   "id": "F-31",
+   "label": "Want to trust",
+   "glyph": [
+    "M3.3 12A3.43 2.37 0 1 0 10.15 12A3.43 2.37 0 1 0 3.3 12",
+    "M8.57 12A3.43 1.05 0 1 0 15.43 12A3.43 1.05 0 1 0 8.57 12",
+    "M13.85 12A3.43 2.37 0 1 0 20.7 12A3.43 2.37 0 1 0 13.85 12"
+   ]
+  },
+  {
+   "id": "F-32",
+   "label": "Feeling alive",
+   "glyph": [
+    "M3.3 12.44L7.65 12.44L9.22 9.39L11.48 17.22L13.91 6.78L15.65 12.44L20.7 12.44"
+   ]
+  },
+  {
+   "id": "F-33",
+   "label": "Slowing down",
+   "glyph": [
+    "M3.5 18.6h14.8c1.3 0 2.2-1 2.2-2.3v-2",
+    "M20.5 14.3l-1-2.9M20.5 14.3l1.3-2.7",
+    "M14.2 17a5.2 5.2 0 1 0-9.6-2.8c0 1.9 1.5 3.3 3.3 3.3s3-1.3 3-2.8-1.1-2.5-2.4-2.5c-1 0-1.6.7-1.6 1.5"
+   ]
+  },
+  {
+   "id": "F-34",
+   "label": "Want to matter",
+   "glyph": [
+    "M3.3 16.4L10.08 10.79",
+    "M7.33 16.4L11.82 8.83",
+    "M12.82 16.4L12.82 7.6M16.76 16.4L16.76 7.6M20.7 16.4L20.7 7.6"
+   ]
+  },
+  {
+   "id": "F-35",
+   "label": "Want wisdom",
+   "glyph": [
+    "M12 6.16C9.75 4.52 6.68 4.01 3.3 4.52L3.3 18.03C6.68 17.52 9.75 18.03 12 19.67C14.25 18.03 17.32 17.52 20.7 18.03L20.7 4.52C17.32 4.01 14.25 4.52 12 6.16",
+    "M12 6.16L12 19.67"
+   ]
+  },
+  {
+   "id": "F-36",
+   "label": "Doing right",
+   "glyph": [
+    "M7.47 9.1A4.53 5.8 0 1 0 16.53 9.1A4.53 5.8 0 1 0 7.47 9.1",
+    "M12 14.9L12 17.98",
+    "M8.01 19.79C9.1 18.34 14.9 18.34 15.99 19.79",
+    "M5.2 20.7L18.8 20.7",
+    "M10.37 7.83A1.99 1.99 0 0 1 11.64 6.2"
+   ]
+  }
+ ],
+ "seasons": [
+  {
+   "id": "S-01",
+   "name": "Season 1 · Mentors",
+   "glyph": [
+    "M 3.66,17.00 L 8.89,12.60 L 11.25,15.42 L 6.02,19.81 A 1.01,1.01 -40.0 0,1 4.58,19.68 L 3.53,18.43 A 1.01,1.01 -40.0 0,1 3.66,17.00",
+    "M 8.89,12.60 L 9.60,9.48 L 10.85,8.43 L 15.70,14.21 L 14.45,15.26 L 11.25,15.42 L 8.89,12.60",
+    "M 6.71,16.83 L 8.12,15.65",
+    "M 15.15,9.75 L 17.96,7.39 M 12.77,7.22 L 14.14,3.94 M 17.22,12.54 L 20.7,11.75"
+   ],
+   "note": "{collections} collections · {words} words. Watch one a day"
+  }
+ ],
+ "breath": {
+  "BR-01": 1,
+  "BR-02": 1,
+  "BR-03": 1
+ },
+ "my12": {
+  "show": true
+ },
+ "stores": {
+  "appStore": "https://apps.apple.com/app/piuli/id6826094056",
+  "googlePlay": "https://play.google.com/store/apps/details?id=app.piuli"
+ },
+ "reactions": [
+  {
+   "id": "R-01",
+   "name": "Inspired",
+   "glyph": [
+    "M8.8 11.6c.3 3.6 1.1 6.6 2.4 9.4",
+    "*M7.6 10.2a1 1 0 1 0 2 0a1 1 0 1 0 -2 0z",
+    "M8.83 8.92L9.57 4.69M7.85 9.14L5.39 5.61M7.32 9.97L3.09 9.23M7.54 10.95L4.01 13.41",
+    "*M8.52 4.69a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0 -2.1 0z",
+    "*M4.34 5.61a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0 -2.1 0z",
+    "*M2.04 9.23a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0 -2.1 0z",
+    "*M2.96 13.41a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0 -2.1 0z",
+    "M15.20 6.40L17.04 4.56",
+    "*M15.99 4.56a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0 -2.1 0z",
+    "M17.40 11.60L19.65 10.30",
+    "*M18.6 10.3a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0 -2.1 0z"
+   ]
+  },
+  {
+   "id": "R-02",
+   "name": "Calm",
+   "glyph": [
+    "M12 5.5c1.9 1.9 2.7 4.1 2.7 6.4 0 2.2-1 3.9-2.7 5-1.7-1.1-2.7-2.8-2.7-5 0-2.3.8-4.5 2.7-6.4z",
+    "M9.6 10.2C7.4 9.3 5.3 9.5 3.8 10.4c.4 3.5 2.9 6.1 8.2 6.5",
+    "M14.4 10.2c2.2-.9 4.3-.7 5.8.2-.4 3.5-2.9 6.1-8.2 6.5",
+    "M5 20.2h14"
+   ]
+  },
+  {
+   "id": "R-03",
+   "name": "Hopeful",
+   "glyph": [
+    "M3.5 20.5v-8a8.5 8.5 0 0 1 17 0v8",
+    "M2 20.5h20",
+    "M6 20.5v-7.4a6 6 0 0 1 12 0v7.4",
+    "*M9.2 20.5v-4.6a2.8 2.8 0 0 1 5.6 0v4.6z"
+   ]
+  },
+  {
+   "id": "R-04",
+   "name": "Motivated",
+   "glyph": [
+    "M4.4 17.5a8.2 8.2 0 1 1 15.2 0",
+    "M6.3 10.3l1.2.8M12 6.2v1.4M17.7 10.3l-1.2.8",
+    "M12 15.2l4.3-4.6",
+    "*M10.6 15.2a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0z"
+   ]
+  },
+  {
+   "id": "R-05",
+   "name": "Thoughtful",
+   "glyph": [
+    "M7.2 8.4 6.6 4.2l3.4 2h4l3.4-2-.6 4.2v5.8c0 2.7-2.3 4.8-4.8 4.8s-4.8-2.1-4.8-4.8z",
+    "M8.4 9.9a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0z",
+    "M12.4 9.9a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0z",
+    "*M12 12.1l-.7 1.2h1.4z",
+    "M4.5 21h15M10.6 19.1v1.9M13.4 19.1v1.9"
+   ]
+  },
+  {
+   "id": "R-06",
+   "name": "Moved",
+   "glyph": [
+    "M4.2 6.6c2.2 2.6 4.8 3.9 7.8 3.9s5.6-1.3 7.8-3.9",
+    "M6.6 9.2l-1 1.6M10 10.4l-.4 1.8M14 10.4l.4 1.8M17.4 9.2l1 1.6",
+    "*M18.6 14.2c.9 1.2 1.4 2.1 1.4 2.8a1.4 1.4 0 0 1-2.8 0c0-.7.5-1.6 1.4-2.8z"
+   ]
+  }
+ ]
 }
