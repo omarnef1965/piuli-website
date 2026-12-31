@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "2026-12-26.1",
+ "version": "2026-12-31.1",
  "collections": [
   {
    "id": "c3v0",
@@ -23,7 +23,7 @@
      ],
      "intro": "Belief. An Olympic final. Two sets down. Twice, they are one point from silver. Is it over?",
      "quote": {
-      "text": "A lot of things didn't work for us today, but I think that it's a victory of the entire team.",
+      "text": "A lot of things didn’t work for us today, but I think that it’s a victory of the entire team.",
       "by": "Dmitriy Muserskiy",
       "source": "AP, August 12, 2012"
      },
@@ -67,7 +67,7 @@
      ],
      "intro": "Dream. His mother takes her energetic boy to a pool. Years later, Michael goes for eight golds.",
      "quote": {
-      "text": "You can't put a limit on anything. The more you dream, the farther you get.",
+      "text": "You can’t put a limit on anything. The more you dream, the farther you get.",
       "by": "Michael Phelps",
       "source": "in an interview"
      },
@@ -149,7 +149,7 @@
      ],
      "intro": "Excellence. At six, a coach spots her doing cartwheels in a schoolyard. Eight years later, the world is watching Nadia.",
      "quote": {
-      "text": "I don't run away from a challenge because I am afraid. Instead, I run toward it because the only way to escape fear is to trample it beneath your feet.",
+      "text": "I don’t run away from a challenge because I am afraid. Instead, I run toward it because the only way to escape fear is to trample it beneath your feet.",
       "by": "Nadia Comăneci",
       "source": "Letters to a Young Gymnast, 2004"
      },
@@ -544,13 +544,13 @@
     }
    ],
    "tagline": "Twelve champions. What makes one?",
-   "intro": "Champions. Every four years, the world watches them for seconds, minutes or hours. We don't see the years of preparation. Early alarms. Missed birthdays. Injuries. Doubts. The same drill, repeated thousands of times. Every athlete lives them. But… what makes only a few of them champions?",
+   "intro": "Champions. Every four years, the world watches them for seconds, minutes or hours. We don’t see the years of preparation. Early alarms. Missed birthdays. Injuries. Doubts. The same drill, repeated thousands of times. Every athlete lives them. But… what makes only a few of them champions?",
    "introAudio": {
     "url": "https://piuli.app/voices/champions/welcome.v1.m4a",
     "seconds": 28.0
    },
    "quote": {
-    "text": "I've failed over and over and over again in my life. And that is why I succeed.",
+    "text": "I’ve failed over and over and over again in my life. And that is why I succeed.",
     "source": "Nike “Failure” ad, 1997",
     "by": "Michael Jordan"
    },
@@ -686,7 +686,7 @@
      ],
      "intro": "Forgiveness. In prison for twenty-seven years, he later became president. Nelson Mandela walks back into his old cell, without hate.",
      "quote": {
-      "text": "A man who takes away another man's freedom is a prisoner of hatred.",
+      "text": "A man who takes away another man’s freedom is a prisoner of hatred.",
       "by": "Nelson Mandela",
       "source": "Long Walk to Freedom, 1994"
      },
@@ -873,7 +873,7 @@
      ],
      "intro": "Living. With cancer and only a few months to live, professor Randy Pausch gives one last lecture at his university.",
      "quote": {
-      "text": "It's not about how to achieve your dreams. It's about how to lead your life.",
+      "text": "It’s not about how to achieve your dreams. It’s about how to lead your life.",
       "by": "Randy Pausch",
       "source": "The Last Lecture, 2007"
      },
@@ -909,7 +909,7 @@
        "end": 118
       }
      ],
-     "intro": "Quest. Iran. 2023. Jailed again and again for women's rights. From her cell, Narges Mohammadi speaks for freedom.",
+     "intro": "Quest. Iran. 2023. Jailed again and again for women’s rights. From her cell, Narges Mohammadi speaks for freedom.",
      "quote": {
       "text": "Resistance is alive, and the struggle endures.",
       "by": "Narges Mohammadi",
@@ -1078,9 +1078,9 @@
        "end": 274.7
       }
      ],
-     "intro": "Youth. 1992. Leaders meet to talk about the planet. Twelve-year-old Severn Cullis-Suzuki tells them what they don't want to hear.",
+     "intro": "Youth. 1992. Leaders meet to talk about the planet. Twelve-year-old Severn Cullis-Suzuki tells them what they don’t want to hear.",
      "quote": {
-      "text": "If you don't know how to fix it, please stop breaking it!",
+      "text": "If you don’t know how to fix it, please stop breaking it!",
       "by": "Severn Cullis-Suzuki",
       "source": "Earth Summit, Rio, 1992"
      },
@@ -1145,7 +1145,7 @@
    "icon": "gift",
    "status": "active",
    "tagline": "Twelve gifts we give thanks for",
-   "intro": "Everyday Gifts. Today, we use gifts a king never dreamed of. Light on a dark night. Medicine for a dangerous cut. The world's knowledge in our pocket. Others, before us, made them possible. We stand on the shoulders of giants. To them, for these twelve gifts: thank you.",
+   "intro": "Everyday Gifts. Today, we use gifts a king never dreamed of. Light on a dark night. Medicine for a dangerous cut. The world’s knowledge in our pocket. Others, before us, made them possible. We stand on the shoulders of giants. To them, for these twelve gifts: thank you.",
    "introAudio": {
     "url": "https://piuli.app/voices/everyday-gifts/welcome.v1.m4a",
     "seconds": 28.6
@@ -1370,7 +1370,7 @@
        "end": 72.8
       }
      ],
-     "intro": "Healing. Once, a small cut could kill. Even a president's son. A scientist came back from holiday, observed, and wondered.",
+     "intro": "Healing. Once, a small cut could kill. Even a president’s son. A scientist came back from holiday, observed, and wondered.",
      "quote": {
       "text": "Could you patent the sun?",
       "by": "Jonas Salk",
@@ -1529,7 +1529,7 @@
      ],
      "intro": "Nourishment. A century ago, the world feared famine. Nowadays, about half of us eat thanks to one idea.",
      "quote": {
-      "text": "You can't build peace on empty stomachs.",
+      "text": "You can’t build peace on empty stomachs.",
       "by": "Norman Borlaug",
       "source": "Nobel Peace Prize lecture, 1970"
      },
@@ -1631,7 +1631,7 @@
       "F-17",
       "F-24"
      ],
-     "step": "What 'impossible' idea of yours will you test today?"
+     "step": "What ‘impossible’ idea of yours will you test today?"
     }
    ],
    "quote": {
@@ -1713,7 +1713,7 @@
       "F-14",
       "F-25"
      ],
-     "step": "What have you been neglecting that you'll care for again?"
+     "step": "What have you been neglecting that you’ll care for again?"
     },
     {
      "id": "duty",
@@ -1729,9 +1729,9 @@
        "end": 119.4
       }
      ],
-     "intro": "Duty. For most of us, helping is a choice. For a few, it's the job, and some days it asks more.",
+     "intro": "Duty. For most of us, helping is a choice. For a few, it’s the job, and some days it asks more.",
      "quote": {
-      "text": "Don't be content in your life just to do no wrong. Be prepared every day to try and do some good.",
+      "text": "Don’t be content in your life just to do no wrong. Be prepared every day to try and do some good.",
       "by": "Nicholas Winton",
       "source": "Advice to a school class; quoted in DailyGood, 2009"
      },
@@ -1858,7 +1858,7 @@
      "quote": {
       "text": "There is no strength without unity.",
       "by": "Irish proverb",
-      "source": "\"Ní neart go cur le chéile\""
+      "source": "“Ní neart go cur le chéile”"
      },
      "clue": "80 strangers together",
      "live": true,
@@ -1941,7 +1941,7 @@
      ],
      "intro": "Reach. When we feel alone, the first step is to reach out. Even helpers, sometimes, must reach for more hands.",
      "quote": {
-      "text": "I think I have learned that the best way to lift one's self up is to help someone else.",
+      "text": "I think I have learned that the best way to lift one’s self up is to help someone else.",
       "by": "Booker T. Washington",
       "source": "The Story of My Life and Work, 1900"
      },
@@ -1984,7 +1984,7 @@
      "quote": {
       "text": "A kindness is never wasted.",
       "by": "Aesop",
-      "source": "The Aesop for Children, 1919 (\"The Ant & the Dove\")"
+      "source": "The Aesop for Children, 1919 (“The Ant & the Dove”)"
      },
      "clue": "Crying on the ice",
      "live": true,
@@ -2004,7 +2004,7 @@
       "F-01",
       "F-30"
      ],
-     "step": "Who has seemed down lately that you'll check on?"
+     "step": "Who has seemed down lately that you’ll check on?"
     },
     {
      "id": "shelter",
@@ -2020,11 +2020,11 @@
        "end": 44.9
       }
      ],
-     "intro": "Shelter. A roof, a coat, a hug. Sometimes, we all need shelter. It doesn't always take a hammer and nails.",
+     "intro": "Shelter. A roof, a coat, a hug. Sometimes, we all need shelter. It doesn’t always take a hammer and nails.",
      "quote": {
       "text": "It is in the shelter of each other that the people live.",
       "by": "Irish proverb",
-      "source": "\"Ar scáth a chéile a mhaireann na daoine\""
+      "source": "“Ar scáth a chéile a mhaireann na daoine”"
      },
      "clue": "Jackets in the rain",
      "live": true,
@@ -2106,7 +2106,7 @@
      "quote": {
       "text": "Talent wins games, but teamwork and intelligence win championships.",
       "by": "Michael Jordan",
-      "source": "I Can't Accept Not Trying, 1994"
+      "source": "I Can’t Accept Not Trying, 1994"
      },
      "clue": "7-year-old boy",
      "live": true,
@@ -2357,7 +2357,7 @@
        "end": 128
       }
      ],
-     "intro": "Creativity. For sixty years, first-stage rockets flew once. Elon Musk challenged this: Why can't rockets come back? Then his team did this…",
+     "intro": "Creativity. For sixty years, first-stage rockets flew once. Elon Musk challenged this: Why can’t rockets come back? Then his team did this…",
      "quote": {
       "text": "If something’s important enough, you should try, even if the probable outcome is failure.",
       "source": "60 Minutes, March 30, 2014"
@@ -2496,7 +2496,7 @@
       "F-02",
       "F-24"
      ],
-     "step": "What have you always wondered about that you'll look into?"
+     "step": "What have you always wondered about that you’ll look into?"
     },
     {
      "id": "hope",
@@ -2535,7 +2535,7 @@
       "F-24",
       "F-02"
      ],
-     "step": "What will you work toward today, believing it's possible?"
+     "step": "What will you work toward today, believing it’s possible?"
     },
     {
      "id": "love",
@@ -2555,7 +2555,7 @@
       "text": "It is not how much we do, but how much love we put in the action that we do.",
       "source": "Nobel lecture, 1979"
      },
-     "clue": "India's slums",
+     "clue": "India’s slums",
      "glyph": [
       "M6.8 7.8c0 3.4 2.2 5.8 5.2 5.8s5.2-2.4 5.2-5.8",
       "M6.8 7.8c.3-.3.6-.5 1-.6",
@@ -2770,7 +2770,7 @@
       "F-29",
       "F-35"
      ],
-     "step": "When will you pause today and notice what you're feeling?"
+     "step": "When will you pause today and notice what you’re feeling?"
     },
     {
      "id": "dying",
@@ -2829,7 +2829,7 @@
      "quote": {
       "text": "What is a weed? A plant whose virtues have not yet been discovered.",
       "by": "Ralph Waldo Emerson",
-      "source": "\"Fortune of the Republic\", lecture, 1878"
+      "source": "“Fortune of the Republic”, lecture, 1878"
      },
      "clue": "Researcher Brené Brown",
      "live": true,
@@ -2853,7 +2853,7 @@
       "F-14",
       "F-25"
      ],
-     "step": "Who annoys you that you'll choose to see with kinder eyes?"
+     "step": "Who annoys you that you’ll choose to see with kinder eyes?"
     },
     {
      "id": "energy",
@@ -2913,7 +2913,7 @@
      "quote": {
       "text": "Your pain is the breaking of the shell that encloses your understanding.",
       "by": "Kahlil Gibran",
-      "source": "The Prophet, 1923 (\"On Pain\")"
+      "source": "The Prophet, 1923 (“On Pain”)"
      },
      "clue": "Psychologist Ram Dass",
      "live": true,
@@ -3017,7 +3017,7 @@
       "F-14",
       "F-25"
      ],
-     "step": "What is your body telling you that you'll finally listen to?"
+     "step": "What is your body telling you that you’ll finally listen to?"
     },
     {
      "id": "mindfulness",
@@ -3113,9 +3113,9 @@
        "end": 253.3
       }
      ],
-     "intro": "Own path. As children, we choose love over being ourselves. Breaking free is one of life's hardest changes. Physician Gabor Maté explains.",
+     "intro": "Own path. As children, we choose love over being ourselves. Breaking free is one of life’s hardest changes. Physician Gabor Maté explains.",
      "quote": {
-      "text": "I wish I'd had the courage to live a life true to myself, not the life others expected of me.",
+      "text": "I wish I’d had the courage to live a life true to myself, not the life others expected of me.",
       "by": "Bronnie Ware",
       "source": "The Top Five Regrets of the Dying, 2011"
      },
@@ -3156,7 +3156,7 @@
      "quote": {
       "text": "My heart leaps up when I behold / A rainbow in the sky.",
       "by": "William Wordsworth",
-      "source": "\"My Heart Leaps Up\", 1802"
+      "source": "“My Heart Leaps Up”, 1802"
      },
      "clue": "Poet Maya Angelou",
      "live": true,
@@ -3195,7 +3195,7 @@
        "end": 223
       }
      ],
-     "intro": "Waking up. We often feel small and separate, a 'poor little me.' Philosopher Alan Watts sees something much bigger.",
+     "intro": "Waking up. We often feel small and separate, a ‘poor little me.’ Philosopher Alan Watts sees something much bigger.",
      "quote": {
       "text": "Only that day dawns to which we are awake.",
       "by": "Henry David Thoreau",
@@ -3280,7 +3280,7 @@
      "quote": {
       "text": "When we take people merely as they are, we make them worse; when we treat them as if they were what they should be, we improve them as far as they can be improved.",
       "by": "Goethe",
-      "source": "Wilhelm Meister's Apprenticeship, 1795–96 (tr. Carlyle)"
+      "source": "Wilhelm Meister’s Apprenticeship, 1795–96 (tr. Carlyle)"
      },
      "clue": "Psychiatrist Viktor Frankl",
      "live": true,
@@ -3342,7 +3342,7 @@
       "F-09",
       "F-11"
      ],
-     "step": "What are you sick and tired of that you'll begin to change?"
+     "step": "What are you sick and tired of that you’ll begin to change?"
     },
     {
      "id": "fall-forward",
@@ -3363,7 +3363,7 @@
      ],
      "intro": "Fall forward. Fear of failing stops many of us before we start. Denzel Washington knows that fear, but never let it win.",
      "quote": {
-      "text": "Results! Why, man, I have gotten a lot of results! I know several thousand things that won't work.",
+      "text": "Results! Why, man, I have gotten a lot of results! I know several thousand things that won’t work.",
       "by": "Thomas Edison",
       "source": "Edison: His Life and Inventions, 1910"
      },
@@ -3405,7 +3405,7 @@
      "quote": {
       "text": "The people who are crazy enough to think they can change the world are the ones who do.",
       "by": "Apple",
-      "source": "\"Think Different\" ad, 1997"
+      "source": "“Think Different” ad, 1997"
      },
      "clue": "Entrepreneur Steve Jobs",
      "live": true,
@@ -3447,7 +3447,7 @@
      ],
      "intro": "Little things. We want to change the world, but where do we start? Navy SEAL William McRaven has a surprising answer.",
      "quote": {
-      "text": "For the great doesn't happen through impulse alone, and is a succession of little things that are brought together.",
+      "text": "For the great doesn’t happen through impulse alone, and is a succession of little things that are brought together.",
       "by": "Vincent van Gogh",
       "source": "Letter to his brother Theo, 1882"
      },
@@ -3491,7 +3491,7 @@
      "quote": {
       "text": "Alas for those that never sing, / But die with all their music in them!",
       "by": "Oliver Wendell Holmes",
-      "source": "\"The Voiceless,\" 1858"
+      "source": "“The Voiceless,” 1858"
      },
      "clue": "Founder Jeff Bezos",
      "live": true,
@@ -3512,7 +3512,7 @@
       "F-22",
       "F-35"
      ],
-     "step": "What will you start today that you'd regret never trying?"
+     "step": "What will you start today that you’d regret never trying?"
     },
     {
      "id": "not-yet",
@@ -3527,7 +3527,7 @@
        "end": 279
       }
      ],
-     "intro": "Not yet. We fail a test, and decide we're just not good at it. Psychologist Carol Dweck sees it another way.",
+     "intro": "Not yet. We fail a test, and decide we’re just not good at it. Psychologist Carol Dweck sees it another way.",
      "quote": {
       "text": "Failure is only the opportunity more intelligently to begin again.",
       "by": "Henry Ford",
@@ -3551,7 +3551,7 @@
       "F-28",
       "F-29"
      ],
-     "step": "What 'I can't' will you change to 'I can't yet'?"
+     "step": "What ‘I can’t’ will you change to ‘I can’t yet’?"
     },
     {
      "id": "paradox",
@@ -3570,7 +3570,7 @@
      "quote": {
       "text": "The height charms us, the steps to it do not; with the summit in our eye, we love to walk along the plain.",
       "by": "Goethe",
-      "source": "Wilhelm Meister's Apprenticeship, 1795–96 (tr. Carlyle)"
+      "source": "Wilhelm Meister’s Apprenticeship, 1795–96 (tr. Carlyle)"
      },
      "clue": "Author Jeff Olson",
      "live": true,
@@ -3608,7 +3608,7 @@
        "end": 133.2
       }
      ],
-     "intro": "Question. In a meeting, something isn't clear, but many of us just nod along. Author Simon Sinek does the opposite.",
+     "intro": "Question. In a meeting, something isn’t clear, but many of us just nod along. Author Simon Sinek does the opposite.",
      "quote": {
       "text": "The important thing is not to stop questioning. Curiosity has its own reason for existing.",
       "by": "Albert Einstein",
@@ -3633,7 +3633,7 @@
       "F-29",
       "F-35"
      ],
-     "step": "What will you ask 'why' about instead of just accepting?"
+     "step": "What will you ask ‘why’ about instead of just accepting?"
     },
     {
      "id": "stamina",
@@ -3713,7 +3713,7 @@
       "F-22",
       "F-34"
      ],
-     "step": "What do you love and do well that you'll use today?"
+     "step": "What do you love and do well that you’ll use today?"
     },
     {
      "id": "today",
@@ -3755,7 +3755,7 @@
       "F-09",
       "F-19"
      ],
-     "step": "What have you been putting off that you'll do today?"
+     "step": "What have you been putting off that you’ll do today?"
     }
    ],
    "tagline": "Twelve ideas to change how we act",
@@ -3767,7 +3767,7 @@
    "quote": {
     "text": "Progress is impossible without change; and those who cannot change their minds, cannot change anything.",
     "by": "George Bernard Shaw",
-    "source": "Everybody's Political What's What?, 1944"
+    "source": "Everybody’s Political What’s What?, 1944"
    },
    "glyph": [
     "M 20.7,16.64 L 17.47,16.64 A 4.14,4.14 0.0 0,1 13.33,12.50 L 13.33,4.22",
@@ -3963,7 +3963,7 @@
       "F-06",
       "F-10"
      ],
-     "step": "Who close to you will you remind that they're not alone?"
+     "step": "Who close to you will you remind that they’re not alone?"
     },
     {
      "id": "grit",
@@ -4043,7 +4043,7 @@
       "F-23",
       "F-16"
      ],
-     "step": "Who do you compete with that you'll choose to see as a friend?"
+     "step": "Who do you compete with that you’ll choose to see as a friend?"
     },
     {
      "id": "opportunity",
@@ -4265,7 +4265,7 @@
       "source": "the Olympic Creed",
       "by": "Pierre de Coubertin"
      },
-     "clue": "Pierre's pen",
+     "clue": "Pierre’s pen",
      "glyph": [
       "M3.3 12C3.3 12 6.35 6.35 12 6.35C17.65 6.35 20.7 12 20.7 12C20.7 12 17.66 17.65 12 17.66C6.35 17.66 3.3 12 3.3 12",
       "M9.39 12A2.61 2.61 0 1 0 14.61 12A2.61 2.61 0 1 0 9.39 12"
@@ -4288,8 +4288,8 @@
     }
    ],
    "quote": {
-    "text": "You can melt down all the medals and cups I have and they wouldn't be a plating on the 24-karat friendship I felt for Luz Long at that moment.",
-    "source": "“My Greatest Olympic Prize”, Reader's Digest, 1960",
+    "text": "You can melt down all the medals and cups I have and they wouldn’t be a plating on the 24-karat friendship I felt for Luz Long at that moment.",
+    "source": "“My Greatest Olympic Prize”, Reader’s Digest, 1960",
     "by": "Jesse Owens"
    },
    "code": "MG",
@@ -4387,7 +4387,7 @@
        "end": 297.7
       }
      ],
-     "intro": "Compassion. Abandoned babies, the sick, the forgotten dead. Abdul Sattar Edhi refused no one, and built Pakistan's hope.",
+     "intro": "Compassion. Abandoned babies, the sick, the forgotten dead. Abdul Sattar Edhi refused no one, and built Pakistan’s hope.",
      "quote": {
       "text": "My religion is humanitarianism, which is the basis of every religion in the world.",
       "by": "Abdul Sattar Edhi",
@@ -4458,7 +4458,7 @@
       "F-23",
       "F-36"
      ],
-     "step": "What have you been quietly going along with that you'll stop?"
+     "step": "What have you been quietly going along with that you’ll stop?"
     },
     {
      "id": "dedication",
@@ -4473,7 +4473,7 @@
        "end": 289
       }
      ],
-     "intro": "Dedication. His wife couldn't afford what she needed. For years, people mocked him. Arunachalam Muruganantham found a solution for millions.",
+     "intro": "Dedication. His wife couldn’t afford what she needed. For years, people mocked him. Arunachalam Muruganantham found a solution for millions.",
      "quote": {
       "text": "You cannot control the weather. You can control you.",
       "by": "Ralph Marston",
@@ -4562,7 +4562,7 @@
      ],
      "intro": "Ingenuity. Famine forced William Kamkwamba, fourteen, out of school. With a library book and scrap, he brought electricity home.",
      "quote": {
-      "text": "Trust yourself and believe. Whatever happens, don't give up.",
+      "text": "Trust yourself and believe. Whatever happens, don’t give up.",
       "by": "William Kamkwamba",
       "source": "TED, 2009"
      },
@@ -4710,7 +4710,7 @@
       "F-23",
       "F-24"
      ],
-     "step": "Whose quiet skill have you overlooked that you'll learn from?"
+     "step": "Whose quiet skill have you overlooked that you’ll learn from?"
     },
     {
      "id": "stewardship",
@@ -4725,7 +4725,7 @@
        "end": 294.6
       }
      ],
-     "intro": "Stewardship. Kenya's forests were disappearing, and with them, water and firewood. Wangari Maathai led women to plant millions of trees.",
+     "intro": "Stewardship. Kenya’s forests were disappearing, and with them, water and firewood. Wangari Maathai led women to plant millions of trees.",
      "quote": {
       "text": "Anybody can dig a hole and put a tree inside and water it and nurture it.",
       "by": "Wangari Maathai",
@@ -4843,8 +4843,8 @@
     }
    ],
    "quote": {
-    "text": "Everything can be taken from a man but one thing: the last of the human freedoms—to choose one's attitude in any given set of circumstances, to choose one's own way.",
-    "source": "Man's Search for Meaning",
+    "text": "Everything can be taken from a man but one thing: the last of the human freedoms—to choose one’s attitude in any given set of circumstances, to choose one’s own way.",
+    "source": "Man’s Search for Meaning",
     "by": "Viktor Frankl"
    },
    "code": "QH",
@@ -4915,7 +4915,7 @@
       "F-09",
       "F-11"
      ],
-     "step": "What will you stop 'trying' and simply do today?"
+     "step": "What will you stop ‘trying’ and simply do today?"
     },
     {
      "id": "choice",
@@ -5030,7 +5030,7 @@
       "url": "https://piuli.app/voices/twelve-seeds/freedom.v3.m4a",
       "seconds": 12.1
      },
-     "clue": "Family's only cow",
+     "clue": "Family’s only cow",
      "code": "TS04",
      "channelUrl": "https://www.youtube.com/@piuliapp",
      "loc": "UN01.CA01.TM01.CL03.WD04",
@@ -5124,7 +5124,7 @@
       "F-03",
       "F-11"
      ],
-     "step": "What small leap will you take today, even if you're nervous?"
+     "step": "What small leap will you take today, even if you’re nervous?"
     },
     {
      "id": "legacy",
@@ -5239,7 +5239,7 @@
       "url": "https://piuli.app/voices/twelve-seeds/patience.v3.m4a",
       "seconds": 13.3
      },
-     "clue": "Earth's largest grass",
+     "clue": "Earth’s largest grass",
      "code": "TS09",
      "channelUrl": "https://www.youtube.com/@piuliapp",
      "loc": "UN01.CA01.TM01.CL03.WD09",
@@ -5269,7 +5269,7 @@
       "by": "William Shakespeare",
       "source": "Hamlet, Act 2, Scene 2"
      },
-     "clue": "The farmer's maybe",
+     "clue": "The farmer’s maybe",
      "glyph": [
       "M12 3.3L19.73 7.65L19.73 16.35L12 20.7L4.27 16.35L4.27 7.65L12 3.3",
       "M4.27 7.65L12 12L19.73 7.65",
@@ -5288,7 +5288,7 @@
       "F-15",
       "F-20"
      ],
-     "step": "What looks bad right now that you'll choose to see differently?"
+     "step": "What looks bad right now that you’ll choose to see differently?"
     },
     {
      "id": "responsibility",
@@ -5448,7 +5448,7 @@
       "F-26",
       "F-09"
      ],
-     "step": "Where will you go today that you've never been, even nearby?"
+     "step": "Where will you go today that you’ve never been, even nearby?"
     },
     {
      "id": "brotherhood",
@@ -5595,7 +5595,7 @@
       "source": "El Diario NY, 2014"
      },
      "titleMeaning": "“Live my life”",
-     "clue": "C'est la vie",
+     "clue": "C’est la vie",
      "glyph": [
       "M12 9.99A3.35 2.96-90 1 0 12 3.3A3.35 2.96-90 1 0 12 9.99",
       "M12.1 10.12A3.35 2.96 15 1 0 18.56 11.85A3.35 2.96 15 1 0 12.1 10.12",
@@ -5616,7 +5616,7 @@
       "F-22",
       "F-32"
      ],
-     "step": "What will you enjoy today, even if things aren't perfect?"
+     "step": "What will you enjoy today, even if things aren’t perfect?"
     },
     {
      "id": "light",
@@ -5695,7 +5695,7 @@
       "F-06",
       "F-25"
      ],
-     "step": "Who have you drifted from that you'll take one step toward?"
+     "step": "Who have you drifted from that you’ll take one step toward?"
     },
     {
      "id": "play",
@@ -5710,7 +5710,7 @@
        "end": 247
       }
      ],
-     "intro": "Play. Growing up, we forget it. We worry how we look. In Seoul, PSY doesn't. The world plays along.",
+     "intro": "Play. Growing up, we forget it. We worry how we look. In Seoul, PSY doesn’t. The world plays along.",
      "quote": {
       "text": "Dress classy and dance cheesy.",
       "by": "PSY",
@@ -5782,7 +5782,7 @@
     {
      "id": "rise",
      "word": "Rise",
-     "person": "K'naan",
+     "person": "K’naan",
      "channel": "KnaanVEVO",
      "title": "Wavin’ Flag",
      "youtubeId": "VrurenhpPxE",
@@ -5792,10 +5792,10 @@
        "end": 218
       }
      ],
-     "intro": "Rise. A boy grows up in war. Years later, he sings for that boy. Listen to K'naan.",
+     "intro": "Rise. A boy grows up in war. Years later, he sings for that boy. Listen to K’naan.",
      "quote": {
       "text": "I feel so very lucky. It’s all an incredible dream in motion.",
-      "by": "K'naan",
+      "by": "K’naan",
       "source": "Maclean’s, 2010"
      },
      "clue": "Born into war",
@@ -5832,7 +5832,7 @@
        "end": 230
       }
      ],
-     "intro": "Smile. Nine songs for a children's movie. Nine times rejected. Tired, Pharrell writes number ten.",
+     "intro": "Smile. Nine songs for a children’s movie. Nine times rejected. Tired, Pharrell writes number ten.",
      "quote": {
       "text": "It was like no longer my song.",
       "by": "Pharrell Williams",
@@ -5959,7 +5959,7 @@
    "Piuli is a word I created more than 25 years ago, to show that we can create our own reality.",
    "Piuli is a place for what lifts us up: people who reached greatness, words that change minds, moments that bring joy.",
    "Think of it as a deck of word cards: one word a day, each card a short video, twelve in every collection.",
-   "Because a beautiful life is made of beautiful moments. Here's to your piuli life."
+   "Because a beautiful life is made of beautiful moments. Here’s to your piuli life."
   ],
   "aboutNotes": [
    "Every video plays from the official YouTube channel of its owner, who keeps all rights and credit.",
@@ -5970,7 +5970,7 @@
   "sendWordUnwatched": "Have a look at “{word}” on Piuli: the story of {person}. {link}",
   "shareWord": "I just watched “{word}” on Piuli: the story of {person}. {link}",
   "sendCollection": "Have a look at the “{collection}” collection on Piuli: {tagline}. {link}",
-  "tellFriend": "I think you'll like Piuli: like a deck of word cards, but each card is a short video that lifts you up. One word a day, free, no ads. {link}",
+  "tellFriend": "I think you’ll like Piuli: like a deck of word cards, but each card is a short video that lifts you up. One word a day, free, no ads. {link}",
   "noAppLine": "No Piuli yet? Download it, then tap the link again.",
   "unknownLink": "That word isn’t in Piuli right now. Here is its collection.",
   "unknownLinkHome": "That link isn’t in Piuli right now.",
