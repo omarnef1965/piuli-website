@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Try Piuli — one word a day, in videos</title>
+<meta name="description" content="Try Piuli in your browser: short videos of people who chose greatness, one word at a time. Free, no ads.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12142A">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:title" content="Try Piuli"><meta property="og:description" content="One word a day, in videos. Try it in your browser — no download.">
+<meta property="og:image" content="https://piuli.app/try/icon.png">
+<style>
+@font-face{font-family:Outfit_600SemiBold;src:url(fonts/Outfit_600SemiBold.ttf)}
+@font-face{font-family:Outfit_500Medium;src:url(fonts/Outfit_500Medium.ttf)}
+@font-face{font-family:Outfit_300Light;src:url(fonts/Outfit_300Light.ttf)}
+@font-face{font-family:DMSans_400Regular;src:url(fonts/DMSans_400Regular.ttf)}
+@font-face{font-family:DMSans_500Medium;src:url(fonts/DMSans_500Medium.ttf)}
+@font-face{font-family:DMSans_600SemiBold;src:url(fonts/DMSans_600SemiBold.ttf)}
+html,body{margin:0;height:100%;background:#12142A;overflow:hidden}*{box-sizing:border-box}
+#frame{position:relative;width:100%;height:100%;overflow:hidden}
+#root{display:flex;flex-direction:column;height:100%}
+/* On a computer: Piuli inside a phone, in the middle of the screen (Omar: a great phone experience everywhere). */
+@media (min-width:700px) and (min-height:600px){
+  body{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 30%,#262a5a,#0b0c1c)}
+  #frame{width:min(414px,calc((100vh - 48px) * 0.462));height:min(896px,calc(100vh - 48px));border-radius:44px;border:10px solid #05060f;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 2px #2b2f5e}
+  #side{position:fixed;left:calc(50% + 250px);top:50%;transform:translateY(-50%);color:#cfd2f5;font:16px/1.5 DMSans_400Regular,sans-serif;max-width:260px}
+  #side b{font-family:Outfit_600SemiBold;font-size:28px;color:#E8B85A;display:block;margin-bottom:8px;font-weight:normal}
+}
+@media (max-width:699px),(max-height:599px){#side{display:none}}
+</style></head>
+<body>
+<div id="frame"><div id="root"></div></div>
+<div id="side"><b>piuli</b>One word a day, in videos.<br><br>You are trying the real app in your browser: 3 collections, 3 words each. The full Piuli is free on the App Store, and on Google Play at the end of January.</div>
+<script src="bundle.js"></script>
+</body></html>
